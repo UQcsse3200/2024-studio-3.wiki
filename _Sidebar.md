@@ -56,6 +56,13 @@
 
 [Settings](Settings)
 
+<details>
+  <summary>Design</summary>
+
+  * [Colour Palette](Colour-Palette)
+  * [Map Design](Map-Design)
+</details>
+
 ## Troubleshooting
 
 [MacOS Setup Guide](MacOS-Setup-Guide)
