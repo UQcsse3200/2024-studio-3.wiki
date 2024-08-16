@@ -15,8 +15,13 @@ Now here it is broken down a bit
 ![DocketMockUp — Annotated](https://github.com/user-attachments/assets/5f47a905-d17b-49d6-ab8c-02a1a0b1ae50)
 
 1 - This is the main docket area. Only one docket can be pinned here, and it will (most likely) be the one the player is currently focusing on. When a docket is here, it is enlargened so that the player can more easily read it.
+
 2 - This is the "docket line," where orders will go after the player takes them and if the primary spot is full. These dockets are of a smaller size, both so they're not as big of a focus for the player and so that we can fit more on screen
+
 3 - This is the docket heading, which will help players better keep track of their dockets. Not fully vital and can be removed if need be to save space, but for now is worth consideration
+
 4 - This is where which customer it will be for will be displayed. Ideally, for readability it would contain some sort of image for example a shrunk down sprite of the sprite of the customer who ordered it
+
 5 - The food that the customer has asked for. Again, ideally, in future version it will use some sort of image or sprite as opposed to text for readability
+
 6 - The ingredients to make the food that the customer asked for. The main way for players to learn the recipes for different food items. Again, ideally, in future version it will use some sort of image or sprite as opposed to text for readability
