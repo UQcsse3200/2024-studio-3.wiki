@@ -1,6 +1,56 @@
 # Table of Contents
 [Home](./)
 
+## Game Features
+<details>
+  <summary>Player Inventory</summary>
+
+  * [Player Inventory]()
+</details>
+
+<details>
+  <summary>Food Recipes</summary>
+
+  * [Food Recipes]()
+</details>
+
+<details>
+  <summary>Player Actions</summary>
+
+  * [Player Actions]()
+</details>
+
+<details>
+  <summary>Ordering System</summary>
+
+  * [Ordering System]()
+</details>
+
+<details>
+  <summary>Stations</summary>
+
+  * [Stations]()
+</details>
+
+<details>
+  <summary>Items</summary>
+
+  * [Items]()
+</details>
+
+<details>
+  <summary>Map/Player</summary>
+
+  * [Map]()
+  * [Player]()
+</details>
+
+<details>
+  <summary>Customers</summary>
+
+  * [Customers]()
+</details>
+
 ## Game Engine
 [Getting Started](Getting-Started)
 
