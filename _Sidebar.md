@@ -23,7 +23,7 @@
 <details>
   <summary>Ordering System</summary>
 
-  * [Ordering System](Ordering-System)
+  * [Ordering System](Ordering-System-Overview)
 </details>
 
 <details>
