@@ -11,7 +11,8 @@ In order to move dockets, the player will be able to drag and drop dockets from 
 
 # Design
 
-Here's an ass mockup
+## Introduction
+Here's a mockup of questionable quality
 
 
 ![DocketMockUp](https://github.com/user-attachments/assets/48906524-d4ff-44ba-b854-e799f9befd56)
@@ -31,3 +32,7 @@ Now here it is broken down a bit
 5 - The food that the customer has asked for. Again, ideally, in future version it will use some sort of image or sprite as opposed to text for readability
 
 6 - The ingredients to make the food that the customer asked for. The main way for players to learn the recipes for different food items. Again, ideally, in future version it will use some sort of image or sprite as opposed to text for readability
+
+## Design Justifications
+
+The docket system was heavily inspired by the Papa's flash game series, as it served as one of the original inspirations for the game. For the purposes of this game however, the dockets - and by extension, the orders themselves - have been simplified.
