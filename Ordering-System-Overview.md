@@ -35,4 +35,4 @@ Now here it is broken down a bit
 
 ## Design Justifications
 
-The docket system was heavily inspired by the Papa's flash game series, as it served as one of the original inspirations for the game. For the purposes of this game however, the dockets - and by extension, the orders themselves - have been simplified.
+The docket system was heavily inspired by the Papa's flash game series, as it served as one of the original inspirations for the game. For the purposes of this game however, the dockets - and by extension, the orders themselves - have been simplified. While the dockets and orders in the Papa's series of games had features such as requiring a specific presentation or garnishes, the orders in this game have been heavily simplified due to the overall scope of the game and feasibility.
