@@ -8,6 +8,14 @@ The docket line consists of two parts, a "primary" and "secondary" area. In the 
 In order to move dockets, the player will be able to drag and drop dockets from one area to another, or alternatively press left square bracket ( [ ) and right square bracket ( ] ) to quickly cycle through the docket line.
 
 
+# Coding
+
+## UML
+
+The UML below details the relations between the different classes created to successfully implement the ordering system.
+
+[Here's where a lovely UML would go if I had one yet]
+
 
 # Design
 
