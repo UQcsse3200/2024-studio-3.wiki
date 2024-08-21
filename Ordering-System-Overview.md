@@ -7,16 +7,6 @@ The docket line consists of two parts, a "primary" and "secondary" area. In the 
 
 In order to move dockets, the player will be able to drag and drop dockets from one area to another, or alternatively press left square bracket ( [ ) and right square bracket ( ] ) to quickly cycle through the docket line.
 
-
-# Coding
-
-## UML
-
-The UML below details the relations between the different classes created to successfully implement the ordering system.
-
-[Here's where a lovely UML would go if I had one yet]
-
-
 # Design
 
 ## Introduction
@@ -52,3 +42,11 @@ The docket system was heavily inspired by the Papa's flash game series, as it se
 By having simplified orders and therefore simplified dockets, this presents multiple advantages for both the players and the development team. For players, the design of dockets primarily allows for better readability for a variety of reasons. First of all, since the orders and dockets are simplified, this means that they have less information that needs to be communicated. This, by extension, means that dockets can be smaller in size and therefore less intrusive for players, as they can still comfortably display all their required information in a smaller space. Furthermore, since they don't have as much content they need to display, this means that the dockets themselves will be less cluttered and can therefore more clearly show what information is required. For the development team, an overall simplified system means that the final vision for the game is overall far more reasonable and achievable, especially when considering the limited time frame given for this project.
 
 As heavy inspiration was taken from the Papa's game series, the docket system heavily borrows elements from those games, mainly in terms of presentation. This is extremely advantageous, for reasons detailed in the sixth Nielsen Usability Heuristic, recognition rather than recall (Jakob Nielsen, 1994). As the Papa's games are extremely popular and well established, there is a high likelihood that a player has had experience with one, and therefore would inherently know how the system functions due to recognising its presentation. Furthermore, since the dockets resemble their real life counterparts, it helps completely new users learn and understand the game faster, as they would likely recognise the dockets based off of their presentation and using that pre-existing mental model, fill in the gaps and quickly understand what is being communicated to them and what they need to do.
+
+# Coding
+
+## UML
+
+The UML below details the relations between the different classes created to successfully implement the ordering system.
+
+[Here's where a lovely UML would go if I had one yet]
