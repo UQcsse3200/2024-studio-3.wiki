@@ -1,24 +1,24 @@
 # Table of Contents
 
-[Introduction](#Introduction)
-
-[Design](#Design)
- 
-&nbsp;&nbsp;&nbsp;[Introduction](#introduction-1)
-
-&nbsp;&nbsp;&nbsp;[Design Justifications](#Design-Justifications)
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Inspiration and Theory](#inspiration-and-theory)
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Design Advantages](#design-advantages)
-
-[Coding](#Coding)
-
-&nbsp;&nbsp;&nbsp;[UML](#uml)
-
-&nbsp;&nbsp;&nbsp;[Coding Choices](#coding-choices)
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Design Patterns Used](#design-patterns-used)
+>[Introduction](#Introduction)
+>
+>[Design](#Design)
+> 
+>&nbsp;&nbsp;&nbsp;[Introduction](#introduction-1)
+>
+>&nbsp;&nbsp;&nbsp;[Design Justifications](#Design-Justifications)
+>
+>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Inspiration and Theory](#inspiration-and-theory)
+>
+>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Design Advantages](#design-advantages)
+>
+>[Coding](#Coding)
+>
+>&nbsp;&nbsp;&nbsp;[UML](#uml)
+>
+>&nbsp;&nbsp;&nbsp;[Coding Choices](#coding-choices)
+>
+>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Design Patterns Used](#design-patterns-used)
 
 # Introduction
 NOTE: Docket and ticket are used synonymously throughout this because I am unintelligent and old habits die hard
