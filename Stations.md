@@ -1,4 +1,4 @@
-#Station System
+# Station System
 The stations in the game are the components which the character can interact with items which are held in their inventory. Stations can hold items that the player gives to it, but certain stations can only hold certain items. For now, we have 3 stations, but may add more as development continues
 
 **Bench:**  ![bench](https://github.com/user-attachments/assets/f6550b6a-c415-4a11-896e-3ca9976e1c58)
