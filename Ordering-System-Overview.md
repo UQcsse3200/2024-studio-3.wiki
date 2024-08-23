@@ -57,7 +57,22 @@ Now here it is broken down a bit
 
 ### Inspiration and Theory
 
-The docket system was heavily inspired by the Papa's flash game series, as it served as one of the original inspirations for the game. For the purposes of this game however, the dockets - and by extension, the orders themselves - have been simplified. While the dockets and orders in the Papa's series of games had features such as requiring a specific presentation or garnishes, the orders in this game have been heavily simplified due to the overall scope of the game and feasibility. In terms of scope, while the Papa's game franchise was a large source of inspiration, the concept evolved and Overcooked became a heavy inspiration for the game, which has a greater focus on the chaos of physically moving a character and completing multiple simple orders in a game level that introduces new complications as time goes on. Since it was deemed that an Overcooked style game play loop would be more fun and challenging for players as opposed to a Papa's game play style, orders were simplified in order to better fit in with this vision for the game. With simpler orders, this meant that dockets could be simplified too, containing less information for the player to process. In terms of technical feasibility, having more complicated orders that are closer to what is present in the Papa's franchise would be infeasible, as it would be extremely difficult to develop this on the restricted time frame this project has, especially in conjunction with all other systems and game play features that need to be developed.
+The game as a whole was originally inspired by the [Papa Louie](https://en.wikipedia.org/wiki/Papa_Louie) franchise. The docket system especially was heavily inspired by the [order dockets used in the series](https://fliplinestudios.fandom.com/wiki/Order_Ticket), as it is one of the most significant and recognisible features from the games. For the purposes of this game however, the dockets - and by extension, the orders themselves - have been simplified. While the dockets and orders in the Papa's series of games had features such as requiring a specific presentation or garnishes, the orders in this game have been heavily simplified due to the overall scope of the game and feasibility.
+
+>![PizzeriaTicket](https://static.wikia.nocookie.net/fliplinestudios/images/c/cd/Pizzeria_ticket.jpg/revision/latest?cb=20231025154422)
+>
+>Order ticket from Papa's Pizzeria, displaying the order number, what the customer wanted on their order, how much they wanted and how they wanted their order presented and cooked.
+>
+>Image retrieved from the Flipline Studios fandom wiki.
+
+
+In terms of scope, while the Papa's game franchise was a large source of inspiration, the concept evolved and [Overcooked](https://www.xbox.com/en-AU/games/store/overcooked/BP8WDV3T37N7) became a heavy inspiration for the game, which has a greater focus on the chaos of physically moving a character and completing multiple simple orders in a game level that introduces new complications as time goes on. Since it was deemed that an Overcooked style game play loop would be more fun and challenging for players as opposed to a Papa's game play style, orders were simplified in order to better fit in with this vision for the game. With simpler orders, this meant that dockets could be simplified too, containing less information for the player to process. In terms of technical feasibility, having more complicated orders that are closer to what is present in the Papa's franchise would be infeasible, as it would be extremely difficult to develop this on the restricted time frame this project has, especially in conjunction with all other systems and game play features that need to be developed.
+
+>![OvercookedGameplay](https://store-images.s-microsoft.com/image/apps.25270.68427031618086772.359da8eb-a100-4c64-a66d-c7051a3b1e98.8cbe7ced-662b-41ce-9ca5-6e434aa1115e)
+>
+>Level from Overcooked! which showcases the general layout of an Overcooked level with dockets present in the top left of the screen, showcasing how they are far more simplified and closer to the dockets used in this project.
+>
+>Image retrieved from the Xbox webstore listing for Overcooked
 
 ### Design Advantages 
 
