@@ -1,6 +1,6 @@
 Stations are defined within StationFactory.Java
 
-
+For example to create a new station:
 ```java
   public static Entity createExample() {
     Entity example = new Entity()
@@ -19,5 +19,7 @@ Stations are defined within StationFactory.Java
     return example;
 }
 ```
+1. Start with a standard new entity with 'TextureRenderComponent',`PhysicsComponent`,`ColliderComponent`
+2. Add a 'StationItemHandlerComponent' which allows the station to interact with items
 
 blahblahblah
