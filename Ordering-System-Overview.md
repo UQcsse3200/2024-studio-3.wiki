@@ -76,3 +76,5 @@ The UML below details the relations between the different classes created to suc
 ## Coding Choices
 
 ### Design Patterns Used
+
+I dunno probably factory
