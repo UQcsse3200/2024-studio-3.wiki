@@ -32,12 +32,7 @@ For example to create a new station:
 1. Start with a standard new entity with `TextureRenderComponent`,`PhysicsComponent`,`ColliderComponent`
 2. Add a `StationItemHandlerComponent` which allows the station to interact with items
 
-
-
-
-
-
-StationFactory is the file which handles the creation of Station's. In here, we have functions which creates stations such as createStove() & createOven() which is called in a spawnStations function in the java file spawning in entities (ForestGameArea.java)
+This creation code is called in the ForestGameArea.java, which is where we spawn our entities. 
 
 How interacting with the station will work will depend on what other teams have decided to do, but we have implemented the core components for these teams to utilize and decide for themselves.
  
