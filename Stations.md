@@ -1,3 +1,4 @@
+#Station System
 The stations in the game are the components which the character can interact with items which are held in their inventory. Stations can hold items that the player gives to it, but certain stations can only hold certain items. For now, we have 3 stations, but may add more as development continues
 
 **Bench:**  ![bench](https://github.com/user-attachments/assets/f6550b6a-c415-4a11-896e-3ca9976e1c58)
@@ -6,7 +7,7 @@ The stations in the game are the components which the character can interact wit
 
 **Stove:**  ![stove](https://github.com/user-attachments/assets/ff691f59-32c8-4f21-8cfd-635e35ff129b)
 
-**StationFactory**
+## StationFactory
 Stations are defined within StationFactory.Java
 
 For example to create a new station:
@@ -34,7 +35,7 @@ For example to create a new station:
 This creation code is called in the ForestGameArea.java, which is where we spawn our entities. 
 
 
-**StationItemHandlerComponent**
+## **StationItemHandlerComponent**
 
 This is where interaction with the station & items will work. Ultimately the core functionality of how this will be implemented will be up to other teams, but the core components for manipulating and tracking items stations are present here. 
  
