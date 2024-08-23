@@ -1,3 +1,11 @@
+# Table of Contents
+
+[Introduction](#Introduction)
+
+[Design](#Design)
+
+[Coding](#Coding)
+
 # Introduction
 NOTE: Docket and ticket are used synonymously throughout this because I am unintelligent and old habits die hard
 
