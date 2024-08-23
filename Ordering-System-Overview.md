@@ -4,11 +4,17 @@
 
 [Design](#Design)
  
-&nbsp;&nbsp;&nbsp;[Introduction](##Introduction)
+&nbsp;&nbsp;&nbsp;[Introduction](#introduction-1)
 
-&nbsp;&nbsp;&nbsp;[Design Justifications](##Design-Justifications)
+&nbsp;&nbsp;&nbsp;[Design Justifications](#Design-Justifications)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Inspiration and Theory](#inspiration-and-theory)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Design Advantages](#design-advantages)
 
 [Coding](#Coding)
+
+&nbsp;&nbsp;&nbsp;[UML](#uml)
 
 # Introduction
 NOTE: Docket and ticket are used synonymously throughout this because I am unintelligent and old habits die hard
