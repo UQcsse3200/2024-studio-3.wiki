@@ -16,6 +16,10 @@
 
 &nbsp;&nbsp;&nbsp;[UML](#uml)
 
+&nbsp;&nbsp;&nbsp;[Coding Choices](#coding-choices)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Design Patterns Used](#design-patterns-used)
+
 # Introduction
 NOTE: Docket and ticket are used synonymously throughout this because I am unintelligent and old habits die hard
 
@@ -68,3 +72,7 @@ As heavy inspiration was taken from the Papa's game series, the docket system he
 The UML below details the relations between the different classes created to successfully implement the ordering system.
 
 [Here's where a lovely UML would go if I had one yet]
+
+## Coding Choices
+
+### Design Patterns Used
