@@ -6,8 +6,7 @@ The stations in the game are the components which the character can interact wit
 
 **Stove:**  ![stove](https://github.com/user-attachments/assets/ff691f59-32c8-4f21-8cfd-635e35ff129b)
 
-
-
+**StationFactory**
 Stations are defined within StationFactory.Java
 
 For example to create a new station:
@@ -34,8 +33,10 @@ For example to create a new station:
 
 This creation code is called in the ForestGameArea.java, which is where we spawn our entities. 
 
-How interacting with the station will work will depend on what other teams have decided to do, but we have implemented the core components for these teams to utilize and decide for themselves.
+**StationItemHandlerComponent**
+
+This is where interaction with the station & items will work. Ultimately the core functionality of how this will be implemented will be up to other teams, but the core components for manipulating and tracking items stations are present here. 
  
-StationItemHandlerComponent, which extends on the StationInventoryComponent, handles items being handled with stations. This is called in stationFactory so that created stations have an itemHandler component associated with it that can be called when interacted with. The StationItemHandler considers particular items interacting with the station (modifying and returning the current item stored), with each station having a list of acceptable items. 
+The StationItemHandler considers particular items interacting with the station (modifying and returning the current item stored), with each station having a list of acceptable items. 
 
 TODO: Still need to update the StationItemHandlerComponent to consider items after a certain time has passed to handle when food has been cooked or overcooked. 
