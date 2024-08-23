@@ -106,12 +106,7 @@
 
 [Settings](Settings)
 
-<details>
-  <summary>Design</summary>
-
-  * [Colour Palette](Colour-Palette)
-  * [Map Design](Map-Design)
-</details>
+[Map Design](Map-Design)
 
 ## Troubleshooting
 
