@@ -19,7 +19,7 @@ For example to create a new station:
     return example;
 }
 ```
-1. Start with a standard new entity with 'TextureRenderComponent',`PhysicsComponent`,`ColliderComponent`
-2. Add a 'StationItemHandlerComponent' which allows the station to interact with items
+1. Start with a standard new entity with `TextureRenderComponent`,`PhysicsComponent`,`ColliderComponent`
+2. Add a `StationItemHandlerComponent` which allows the station to interact with items
 
 blahblahblah
