@@ -3,6 +3,10 @@
 [Introduction](#Introduction)
 
 [Design](#Design)
+ 
+&nbsp;&nbsp;&nbsp;[Introduction](##Introduction)
+
+&nbsp;&nbsp;&nbsp;[Design Justifications](##Design-Justifications)
 
 [Coding](#Coding)
 
