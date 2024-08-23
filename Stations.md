@@ -33,10 +33,11 @@ For example to create a new station:
 
 This creation code is called in the ForestGameArea.java, which is where we spawn our entities. 
 
+
 **StationItemHandlerComponent**
 
 This is where interaction with the station & items will work. Ultimately the core functionality of how this will be implemented will be up to other teams, but the core components for manipulating and tracking items stations are present here. 
  
-The StationItemHandler considers particular items interacting with the station (modifying and returning the current item stored), with each station having a list of acceptable items. 
+Each station utilizes this component to have a corresponding list of acceptable items, as well as return values for what the station is currently holding, or modifying what is being held. 
 
-TODO: Still need to update the StationItemHandlerComponent to consider items after a certain time has passed to handle when food has been cooked or overcooked. 
+TODO: Still need to update the StationItemHandlerComponent to consider items after a certain time has passed to handle when food has been cooked or overcooked, but this timer is being coded by other teams. 
