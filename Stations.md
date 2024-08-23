@@ -1,6 +1,12 @@
 The stations in the game are the components which the character can interact with items which are held in their inventory. Stations can hold items that the player gives to it, but certain stations can only hold certain items.
 ![image](https://github.com/user-attachments/assets/b88febac-2fc3-4576-8d04-f286a7bfd408)
 
+![bench](https://github.com/user-attachments/assets/f6550b6a-c415-4a11-896e-3ca9976e1c58)
+![oven](https://github.com/user-attachments/assets/3750d4da-835f-4183-898c-5d3069be36ab)
+![stove](https://github.com/user-attachments/assets/ff691f59-32c8-4f21-8cfd-635e35ff129b)
+
+
+
 How interacting with the station will work will depend on what other teams have decided to do, but we have implemented the core components for these teams to utilize and decide for themselves.
 
 Stations are defined within StationFactory.Java
