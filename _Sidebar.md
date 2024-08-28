@@ -55,6 +55,9 @@
   <summary>Customers</summary>
 
   * [Customers](Customers)
+  * [Customer Config](Customer-Config)
+  * [Customer Component](Customer-Component)
+
 </details>
 
 
