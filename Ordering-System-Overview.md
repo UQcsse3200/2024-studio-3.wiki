@@ -84,7 +84,9 @@ As heavy inspiration was taken from the Papa's game series, the docket system he
 
 ## UML
 
-The UML below details the relations between the different classes created to successfully implement the ordering system.
+The UML below details the relations between the different classes created to successfully implement the ordering system. 
+
+NOTE: this is out of date, but is still included as it gives a good outline of what is applicable
 
 ![image](https://github.com/user-attachments/assets/5080016f-0415-4ba4-b4bc-da8407a38548)
 
