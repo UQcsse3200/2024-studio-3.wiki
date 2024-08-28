@@ -42,7 +42,7 @@ The following customer types have been implemented: Gorilla, Goose, Wolf, Monkey
 
 
 # **Spawning and Movement**
-Each sprite for the customer will be spawned at the entrance door of the restaurant as per given by Team 7 (maps) - see [Maps Design](https://github.com/UQcsse3200/2024-studio-3/wiki/Map-Design) wiki. 
+Each sprite for the customer will be spawned at the entrance door of the restaurant as per given by Team 7 (maps) - see [Maps Design](https://github.com/UQcsse3200/2024-studio-3/wiki/Map-Design).
 
 ![Image 28-8-2024 at 7 47 pm](https://github.com/user-attachments/assets/c4e63e55-5629-47dc-ba6e-8647830f5525)
 
