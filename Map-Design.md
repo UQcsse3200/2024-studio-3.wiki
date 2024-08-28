@@ -2,7 +2,7 @@
 
 This wiki will outline the design decisions involved with the map layout. 
 
-   - [1. Map Layout Inspiration](https://github.com/UQcsse3200/2024-studio-3/wiki/Map-Design/map-layout-inspiration)
+   - [1. Map Layout Inspiration](https://github.com/UQcsse3200/2024-studio-3/wiki/Map-Design/#map-layout-inspiration)
    - [2. Development of tile design](https://github.com/UQcsse3200/2024-studio-3/wiki/Map-Design/development-of-tile-design)
    - [3. Development of map layout (Map design and player sprite)](https://github.com/UQcsse3200/2024-studio-3/wiki/Map-Design/development-of-map-layout) 
    - [4. Implementation in the codebase](https://github.com/UQcsse3200/2024-studio-3/wiki/Map-Design/_edit#implementation-in-the-codebase)
