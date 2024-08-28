@@ -42,7 +42,7 @@
 <details>
   <summary>Map Design</summary>
 
-  * [Map](Map-Design)
+  * [Map Design](Map-Design)
 </details>
 
 <details>
