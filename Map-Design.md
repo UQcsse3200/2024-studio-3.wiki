@@ -117,10 +117,10 @@ Map looks more dynamic and angled due to addition of shadows to benches. Map per
 <img width="636" alt="Screenshot 2024-08-27 at 2 02 16 pm" src="https://github.com/user-attachments/assets/d6f2bf89-fe7e-44f7-addc-7e0ace788419">
 
 ## Player sprite
-We looked for a player sprite, a chef that had a pixel design that was pretty simplistic. We wanted to design our own but really liked one we found online. We liked the following one
 <img width="93" alt="Screenshot 2024-08-28 at 5 13 41 PM" src="https://github.com/user-attachments/assets/9cb2e96d-8348-4c2b-904b-1a74ffbdf154">
-Taken from https://opengameart.org/content/chef-animated-classic-hero-edit. There are also multiple movements for this sprite which is very useful when wanting to implement player movements in later sprints. 
+
+We looked for a player sprite, a chef that had a pixel design that was pretty simplistic. 
+We wanted to design our own but really liked one we found online. We liked the one above taken from https://opengameart.org/content/chef-animated-classic-hero-edit. There are also multiple movements for this sprite which is very useful when wanting to implement player movements in later sprints. We didn't find any options we liked so it was pretty easy picking the player sprite. It fit in well with out theme as well. 
 
 # Implementation in the codebase
-
 
