@@ -15,7 +15,7 @@ If you want to add some items together to make a meal which will be servable to 
 ![image](https://github.com/user-attachments/assets/2d2cc7cb-70e7-421c-ba24-f8a9cde06b46)
 The item you want to create will either be a meal or ingredient for the meal. 
 ### ItemComponent
-The item components is a template class which has very basic functionality and is utilized by meal and ingredients for it's simplicity.
+The item components is a template class which has very basic functionality and is utilized by meal and ingredients for it's simplicity. It consist of a randomly generated ID, a name, weight and type. There are getter for all these however no setter as these function should not be changed after initialized. 
 ### IngredientComponent
 The IngredientComponent is a child of the ItemComponent which will be used for all individual food items which will be used within the game. It can be defined to be chopped and/or/neither cooked and can be altered through the many methods available. Refer to UML for full list
 ### MealComponent
