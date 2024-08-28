@@ -3,7 +3,7 @@ Customers created by Team 8
 # **Description**
 Sprites from: https://deepdivegamestudio.itch.io/animalassetpack
 
-![Image 28-8-2024 at 7 47 pm](https://github.com/user-attachments/assets/c4e63e55-5629-47dc-ba6e-8647830f5525)
+
 
 
 
@@ -38,3 +38,10 @@ The sprites for the customers were downloaded from DeepDiveStudio's [Animal Asse
 ![HulkingGorillaIdleSide](https://github.com/user-attachments/assets/5f55fb9a-4201-4600-9d60-6aa77050bc37)
 
 The following customer types have been implemented: Gorilla, Goose, Wolf, Monkey, Goat
+
+
+
+# **Movement**
+![Image 28-8-2024 at 7 47 pm](https://github.com/user-attachments/assets/c4e63e55-5629-47dc-ba6e-8647830f5525)
+
+1, 2, 3, 4, 5 represent the positions that the customers can move to in order to place their order
