@@ -118,6 +118,9 @@
 
 [Map Design](Map-Design)
 
+## Test Plans
+[Sensor Component](Test Plan for Sensor Component)
+
 ## Troubleshooting
 
 [MacOS Setup Guide](MacOS-Setup-Guide)
