@@ -18,7 +18,7 @@
   <summary>Player Actions</summary>
 
   * [Player Actions]()
-  * [Player Interactions]()
+  * [Player Interactions](Player-Interactions)
 </details>
 
 <details>
