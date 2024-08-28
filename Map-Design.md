@@ -123,12 +123,12 @@ We wanted to design our own but really liked one we found online. We liked the o
 
 # Implementation in the codebase
 We modified a few files in order to create the above layout described. We modified the:
-- `ForestGameArea`
-- `MainGameScreen`
-- `TerrainFactory`
-- Created `Bench` class in `game.entities.benches`
-- `PlayerFactory`
-- `assets/images folder`
-- `GdxGame`
-- `PlayerStatsDisplay`
+- `ForestGameArea`: Added the `spawnBenches` and `spawnBench` function that creates benches using the functions/functionality of the `Bench.java` file created. We added the `spawnDoor` function that adds the doors to the map. We also added the `spawnWall` function to create the walls around the game area, this goes with the `makeBorder` function. We modified the `spawnPlayer` function and also had to make changes to the coordinates for the `spawnStations`.
+- `MainGameScreen`: Change the camera coordinates `CAMERA_POSITION` to change how the map is viewed on the computer window. 
+- `TerrainFactory`: This class was modified quite a lot. The variables and functions were renamed to include `KITCHEN` instead of `FOREST`. Additionally, the `fillTilesRandom` was replaced with fillTiles. No functions were added the same names were used as the original code provided to us, hence this is way not much javadoc is included since the functions stayed the same except for the blueTiles to create the customer area and a comment was included to describe its use. 
+- Created `Bench` class in `game.entities.benches`: This creates the benches (setting width, height and scaling) as well as a collision function that handles collisions `createBench`. However no testing was done for this function this is because collisions was not meant to be implemented in this sprint, was not included in our feature ticket hence we just added it for a better understanding of if the player could move enough when looking at the layout created. 
+- `PlayerFactory`:  Just modified the player sprite 
+- `assets/images folder`: Added any images and created additional folders `frame` and `benches` in the `stations` folder as well as the tiles and other necessary images for the creation of the map.
+- `GdxGame`: Modified the background colour to replace the pale yellow to an almond colour
+We made some very minor changes that were not mentioned here since this wiki only includes the main changes/additions made to the code. 
 
