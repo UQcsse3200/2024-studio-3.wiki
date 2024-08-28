@@ -46,4 +46,4 @@ Each sprite for the customer will be spawned at the entrance door of the restaur
 
 ![Image 28-8-2024 at 7 47 pm](https://github.com/user-attachments/assets/c4e63e55-5629-47dc-ba6e-8647830f5525)
 
-1, 2, 3, 4, 5 represent the positions that the customers can move to in order to place their order
+**1, 2, 3, 4, 5** represent the positions that the customers can move to in order to place their order. They will stay in their position until their order is fulfilled or until their countDown/patience timer has reached 0 seconds - this result will impact the customer's patience and reputation for the next time that they respawn to order. 
