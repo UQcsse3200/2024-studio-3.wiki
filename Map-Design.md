@@ -38,8 +38,7 @@ Provides a greater focus on the kitchen/ cooking and food preparation experience
 # Development of tile design
 
 ## Initial tile design
-We started with designing the floor tiles. We decided on a checkered pattern for the floor. We designed a 2:2 tile design. Usage of white colours too jarring and bright when implemented into the map. It was not pleasant to look at. We played with different colours.
-Adds to the cooking theme environment 
+We started with designing the floor tiles. We decided on a checkered pattern for the floor since it adds to the cooking theme environment. We designed a 2:2 tile design. Usage of white colours too jarring and bright when implemented into the map. It was not pleasant to look at. We played with different colours. 
 
 ### Blue tile hexcodes
 - Blue: #8fbbba
@@ -123,4 +122,5 @@ We looked for a player sprite, a chef that had a pixel design that was pretty si
 We wanted to design our own but really liked one we found online. We liked the one above taken from https://opengameart.org/content/chef-animated-classic-hero-edit. There are also multiple movements for this sprite which is very useful when wanting to implement player movements in later sprints. We didn't find any options we liked so it was pretty easy picking the player sprite. It fit in well with out theme as well. 
 
 # Implementation in the codebase
-
+We modified a few files in order to create the above layout described. We first modified the
+`ForestGameArea`
