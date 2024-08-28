@@ -122,5 +122,13 @@ We looked for a player sprite, a chef that had a pixel design that was pretty si
 We wanted to design our own but really liked one we found online. We liked the one above taken from https://opengameart.org/content/chef-animated-classic-hero-edit. There are also multiple movements for this sprite which is very useful when wanting to implement player movements in later sprints. We didn't find any options we liked so it was pretty easy picking the player sprite. It fit in well with out theme as well. 
 
 # Implementation in the codebase
-We modified a few files in order to create the above layout described. We first modified the
-`ForestGameArea`
+We modified a few files in order to create the above layout described. We modified the:
+- `ForestGameArea`
+- `MainGameScreen`
+- `TerrainFactory`
+- Created `Bench` class in `game.entities.benches`
+- `PlayerFactory`
+- `assets/images folder`
+- `GdxGame`
+- `PlayerStatsDisplay`
+
