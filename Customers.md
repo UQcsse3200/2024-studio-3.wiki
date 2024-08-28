@@ -18,13 +18,13 @@ Each customer will contain information rooted from a Customer.JSON file, within 
     "texture": "images/animal_images/gorilla.png"
   },`
 
-**name**: customers will have unique names for players to have easy identification
-**countDown**: -
-**patience**: timers to reflect each customers patience levels that will be unique to each animal type
-**spawnTimer**: timers to reflect the frequency that each customer appears in the game per “level”/”day cycle”
-**preference**: specific food preferences for each customer which will influence their orders
-**reputation**: unseen reputation meter that tracks customer satisfaction and influences their behaviour in future interactions with the player
-**texture**: placeholder images will be used to represent the design of each customer, allowing for future updates with actual character art and animation
+* **name**: customers will have unique names for players to have easy identification
+* **countDown**: -
+* **patience**: timers to reflect each customers patience levels that will be unique to each animal type
+* **spawnTimer**: timers to reflect the frequency that each customer appears in the game per “level”/”day cycle”
+* **preference**: specific food preferences for each customer which will influence their orders
+* **reputation**: unseen reputation meter that tracks customer satisfaction and influences their behaviour in future interactions with the player
+* **texture**: placeholder images will be used to represent the design of each customer, allowing for future updates with actual character art and animation
 
 
 
