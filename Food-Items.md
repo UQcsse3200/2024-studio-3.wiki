@@ -1,8 +1,9 @@
 ## General Outline
 All food items follow the same basic framework to allow for easier implementation and best comply with the ECS model. All food items stem from a basic template `ItemComponent` which holds the key variables that all food items share, then they have unique variables based on if they are an ingredient or meal item. This allows them all to use a shared factory and reduces complexity if edits have to be made to individual items.
-![ItemComponent](https://github.com/user-attachments/assets/1c061b21-407e-4ee1-a7d7-87bf465a4bcb)
+![ItemComponent](https://github.com/user-attachments/assets/e9175087-70dd-4004-93f8-f06cafc1cfb3)
 
 ## Ingredients
+Each ingredient is initialised in `IngredientComponent` which extends `ItemComponent`
 ### lettuce
 raw -- https://www.shutterstock.com/da/image-vector/green-cabbage-pixel-art-icon-kale-2127640361
 
