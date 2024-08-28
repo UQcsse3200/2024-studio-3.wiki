@@ -21,3 +21,5 @@ We chose to use JSON files to represent the customer data as it is a future-proo
 # **Sprites**
 The sprites for the customers were downloaded from DeepDiveStudio's [Animal Asset Pack](https://deepdivegamestudio.itch.io/animalassetpack). For example, the sprite sheet of the Gorilla (Hank) is seen below:
 ![HulkingGorillaIdleSide](https://github.com/user-attachments/assets/5f55fb9a-4201-4600-9d60-6aa77050bc37)
+
+The following customer types have been implemented: Gorilla, Goose, Wolf, Monkey, Goat
