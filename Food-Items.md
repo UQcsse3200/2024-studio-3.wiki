@@ -3,7 +3,7 @@ All food items follow the same basic framework to allow for easier implementatio
 ![ItemComponent](https://github.com/user-attachments/assets/e9175087-70dd-4004-93f8-f06cafc1cfb3)
 
 ## Ingredients
-Each ingredient is initialised in `IngredientComponent` which extends `ItemComponent`
+Each ingredient is initialised in `IngredientComponent` which extends `ItemComponent` and provides unique variables for the ingredient type items. The current ingredients are as follows:
 ### lettuce
 raw -- https://www.shutterstock.com/da/image-vector/green-cabbage-pixel-art-icon-kale-2127640361
 
