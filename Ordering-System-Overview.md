@@ -29,7 +29,7 @@ The ordering system involves getting an order from a customer, generating a dock
 
 The docket line consists of two parts, a "primary" and "secondary" area. In the primary area, only one docket can be stored here at a time. The docket stored here will be enlarged so the player can more easily read it and so that they can organise themselves and focus on it. The secondary area contains all other dockets that they player currently has active. Dockets stored in the secondary area are not enlarged, so as to fit more on screen and so that the player's attention is better focused on their pinned docket.
 
-In order to move dockets, the player will be able to drag and drop dockets from one area to another, or alternatively press left square bracket ( [ ) and right square bracket ( ] ) to quickly cycle through the docket line.
+In order to move dockets, the player will be able to drag and drop dockets from one area to another, or alternatively press left square bracket ( `[` ) and right square bracket ( `]` ) to quickly cycle through the docket line.
 
 # Coding
 
