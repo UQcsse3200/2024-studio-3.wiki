@@ -26,6 +26,7 @@
 
   * [Ordering System Overview](Ordering-System-Overview)
   * [Ordering System Test Plan](Ordering-System-Test-Plan)
+  * [Test Plan for MainGameOrderTicketDisplay](Test-Plan-for-MainGameOrderTicketDisplay)
 </details>
 
 <details>
