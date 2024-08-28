@@ -24,6 +24,9 @@ The CookingAndServingHandler class is a component responsible for managing the c
 
 - updateState(): Updates the state of the ingredient based on elapsed cooking time. Checks if the cooking duration has passed and updates the ingredient's state to "cooked" or "burnt" as appropriate. Calls updateTexture() to update the visual representation of the ingredient. Stops cooking if the item has burnt.
 
+![Screenshot 2024-08-29 013218](https://github.com/user-attachments/assets/fa2e7db4-b063-4084-ab70-4c1df6225a09)
+![Screenshot 2024-08-29 013223](https://github.com/user-attachments/assets/622ae38c-e1c5-4901-938a-6dabfe39bafe)
+
 # Example:
 
 Scenario: Cooking a Fish
