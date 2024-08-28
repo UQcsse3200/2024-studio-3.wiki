@@ -1,0 +1,31 @@
+# Description
+The CookingAndServingHandler class is a component responsible for managing the cooking and serving logic of ingredients within the game. It handles the state transitions of ingredients as they are cooked, updates their visual representation, and manages the serving and disposal of meals. The class operates within an entity-component-system (ECS) architecture, where it interacts with other components such as IngredientComponent and TextureRenderComponent.
+
+# Core Mechanics
+1. Cooking management: Starts and stops the cooking process, updating the state of the ingredient based on the elapsed time. 
+2. Texture management: Updates visual representation of the ingredient based on its state.
+3. Serving and Disposal: Manages the serving of the meal and its disposal once served.
+
+# Key Methods:
+
+- create(): Initializes the handler by retrieving the 'IngredientComponent' and 'TextureRenderComponent' from the entity. It updates the texture based on the initial state of the ingredient.
+
+- updateTexture(): Updates the texture of the ingredient based on its current state (raw, cooked, burnt). It sets the appropriate texture path and applies it using the 'TextureRenderComponent'.
+
+-serveMeal(): Serves the meal if the ingredient is cooked. It sets the 'isServed' flag to true and prints a message indicating that the meal has been served.
+
+-deleteMeal(): Disposes of the meal entity if it has been served. It removes the entity from the game and prints a message indicating that the meal has been removed.
+
+# Example:
+
+Scenario: Cooking a Fish
+Initialization: A CookingAndServingHandler is created with a GameTime instance and attached to a fish entity that has IngredientComponent and TextureRenderComponent.
+Start Cooking: Call startCooking(). If the fish is raw, the cooking process begins and the texture is updated to reflect cooking status.
+Update State: As time progresses, updateState() is called to check if the fish should be cooked or burnt.
+Serve Meal: Once cooked, call serveMeal() to mark the fish as served.
+Dispose: After serving, call deleteMeal() to remove the fish entity from the game.
+
+# Dependencies
+IngredientComponent: Must be present on the entity to provide information about the ingredient's state and cooking time.
+TextureRenderComponent: Must be present on the entity to update the visual representation of the ingredient.
+GameTime: Provides the current time for managing cooking durations.
