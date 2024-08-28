@@ -1,0 +1,28 @@
+**Ingredients
+acai
+lettuce 0 1 C
+raw -- https://www.shutterstock.com/da/image-vector/green-cabbage-pixel-art-icon-kale-2127640361
+
+sliced -- https://stock.adobe.com/au/images/pixel-art-lettuce-icon-vegetables-vector-sign-for-for-web-mobile-design-and-pixel-games/269812229
+
+cucumber 0 1 C
+raw -- https://www.istockphoto.com/vector/pixel-cucumber-vector-illustration-pixel-art-vegetable-cucumber-icon-gm1345130139-423289788
+
+sliced -- https://www.alamy.com/vector-pixel-art-cucumber-isolated-cartoon-image362520433.html
+
+tomato 0 1 C
+raw -- https://www.vecteezy.com/vector-art/21587303-pixel-art-illustration-tomato-pixelated-tomato-red-tomato-pixelated-for-the-pixel-art-game-and-icon-for-website-and-video-game-old-school-retro
+
+sliced -- https://pngtree.com/freepng/pixel-game-fruit-cut-tomatoes_6363035.html
+
+
+strawberry 0 1 C
+raw -- https://www.megavoxels.com/learn/how-to-make-a-pixel-art-strawberry/
+
+sliced -- https://stock.adobe.com/images/seamless-pattern-with-8-bit-pixel-art-strawberry-uncut-cut-in-half-sliced-isolated-on-white-background-berry-print-for-menu-fabric-jam-juice-perfume-product-cosmetics-package-design/308785964
+
+
+chocolate 0
+raw -- https://www.vecteezy.com/png/19040585-an-8-bit-retro-styled-pixel-art-illustration-of-chocolate
+
+**Meals
