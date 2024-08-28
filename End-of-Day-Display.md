@@ -8,6 +8,7 @@ The end of day screen is to provide players with a comprehensive overview of the
 
 write about code here!
 
+please add screenshot of the end of day screen!
 
 # **UML**
 UML diagram of EndDayDisplay
