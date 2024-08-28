@@ -43,7 +43,7 @@ public static class Settings {
 ```
 
 ### SettingsMenuDisplay
-The makeSettingsTable method generates a table structure that contains the different fields on the settings page. Create new labels and text fields and place these elements within the table as seen.
+The makeSettingsTable method generates a table structure that contains the different fields on the settings page. Create new labels and text fields and place these elements within the table as seen. You can adjust the size of the field or select a specific type of field eg. textbox, to match your needs.
 ```java
 private Table makeSettingsTable() {
     UserSettings.Settings settings = UserSettings.get();
