@@ -52,6 +52,15 @@
   * [Customers](Customers)
 </details>
 
+
+<details>
+  <summary>End of Day Display</summary>
+
+  * [End of Day Display](End-of-Day-Display)
+</details>
+
+
+
 ## Game
 [Getting Started](Getting-Started)
 
