@@ -56,5 +56,36 @@ Chocolate is one of the ingredients which can be chopped and is used to create m
 ![raw_chocolate](https://github.com/user-attachments/assets/7866b80a-50f0-4dbb-aec5-8ccf4d811066)<br/>
 _Source:_ https://www.vecteezy.com/png/19040585-an-8-bit-retro-styled-pixel-art-illustration-of-chocolate<br/>
 
+**chopped**<br/>
+![chopped_chocolate](https://github.com/user-attachments/assets/59489e5f-9c0d-41b3-afa3-c8969549dea1)<br/>
+_Source:_ https://www.alamy.com/vector-pixel-art-chocolate-bar-snack-isolated-cartoon-image362293584.html<br/>
+
+### beef
+
+**raw**<br/>
+![raw_beef](https://github.com/user-attachments/assets/d701ff96-50c7-4357-941e-f997a833c0b6)<br/>
+_Source:_ https://www.vectorstock.com/royalty-free-vector/pixel-raw-meat-isolated-vector-38080351<br/>
+
+**cooked**<br/>
+![cooked_beef](https://github.com/user-attachments/assets/04ca30be-2333-4717-bcc3-e576be1235ba)<br/>
+_Source:_ https://www.freepik.com/premium-vector/pixel-art-illustration-steak-pixelated-steak-steak-meat-food-icon-pixelated-pixel_80324805.htm<br/>
+
+**burnt**<br/>
+![burnt_beef](https://github.com/user-attachments/assets/8a81fc1b-d254-4228-bf3c-89bdc3bf5d16)<br/>
+_Source:_ Team 6<br/>
+
+
+### fish
+
+**raw**<br/>
+![raw_fish](https://github.com/user-attachments/assets/c1c3866f-9164-4780-bb8a-db0350c026ba)<br/>
+_Source:_ https://www.vectorstock.com/royalty-free-vector/pixel-raw-meat-isolated-vector-38080351<br/>
+
+**cooked**<br/>
+![cooked_fish](https://github.com/user-attachments/assets/16a14cc1-b951-4c20-884c-3b819ac7bd59)<br/>
+_Source:_ https://www.vecteezy.com/vector-art/23330805-fried-fish-in-pixel-art-style<br/>
+
+
+
 ## Meals
 Each meal is initialised in `MealComponent` which extends `ItemComponent` and provides unique variables for the meal type items. The current meals are as follows:
