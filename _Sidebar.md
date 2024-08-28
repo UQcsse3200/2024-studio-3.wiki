@@ -30,6 +30,7 @@
   * [Test Plan for MainGameOrderBtnDisplay](Test-Plan-for-MainGameOrderBtnDisplay)
   * [Test Plan for Docket](Test-Plan-for-Docket)
   * [Test Plan for DocketLineDisplay](Test-Plan-for-DocketLineDisplay)
+  * [Test Plan for OrderActions](Test-Plan-for-OrderActions)
 </details>
 
 <details>
