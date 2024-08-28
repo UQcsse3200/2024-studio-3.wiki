@@ -18,6 +18,7 @@
   <summary>Player Actions</summary>
 
   * [Player Actions]()
+  * [Player Interactions]()
 </details>
 
 <details>
