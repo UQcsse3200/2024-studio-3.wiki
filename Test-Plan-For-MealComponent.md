@@ -26,12 +26,12 @@ Purpose: Verify that the MealComponent is properly constructed with the correct 
 Setup: Create a list of three ingredients (Tomato, Cucumber, Beef) and use them to construct a MealComponent representing a "steakMeal."
 
 # Assertions:
-Assert that the meal name is set correctly to "steakMeal".
-Assert that the item type is ItemType.STEAKMEAL.
-Assert that the weight of the meal is correctly set to 32.
-Assert that the list of ingredients matches the expected list (Tomato, Cucumber, Beef).
-Assert that the price is correctly set to 20.
-Assert that the calculated quality of the meal is correct (33).
+- Assert that the meal name is set correctly to "steakMeal".
+- Assert that the item type is ItemType.STEAKMEAL.
+- Assert that the weight of the meal is correctly set to 32.
+- Assert that the list of ingredients matches the expected list (Tomato, Cucumber, Beef).
+- Assert that the price is correctly set to 20.
+- Assert that the calculated quality of the meal is correct (33).
 
 # Expected Outcome:
 The test should pass if the MealComponent constructor correctly initializes all the fields based on the provided ingredients and the meal's attributes.
