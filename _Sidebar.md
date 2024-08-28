@@ -5,7 +5,7 @@
 <details>
   <summary>Player Inventory</summary>
 
-  * [Player Inventory]()
+  * [Player Inventory](Inventory System)
 </details>
 
 <details>
