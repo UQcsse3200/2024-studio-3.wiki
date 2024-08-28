@@ -18,7 +18,7 @@ Objective: Verify that createTemplateItem() creates an Entity with the correct c
 2. createFish() method
 Objective: Testing the ItemFactory.createFish(String state) method for creating a fish item with the "raw" state. Asserts that the item type is ItemType.FISH and verifies the presence of base components. 
 
-**This testing method is the repeated for all food items in list.**
+**This testing method is then repeated for all food items in list.**
 
 Additionally we test to:
 
