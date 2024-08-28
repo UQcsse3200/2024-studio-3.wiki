@@ -12,5 +12,5 @@ If you want to create an item, you would create a method (example: createFish())
 If you want to add some items together to make a meal which will be servable to the customer, you will do the same thing as an item however use a meal component to give the functionality a meal requires. To get more info on how meal and ingredient component differ, refer to the UML diagram furthur below in the document
 ![image](https://github.com/user-attachments/assets/ebc34d83-3665-4472-aa04-2882ffbcc25f)
 ## Components
-![image](https://github.com/user-attachments/assets/ac457441-314e-4263-833f-90bfca1b6895)
+![image](https://github.com/user-attachments/assets/2d2cc7cb-70e7-421c-ba24-f8a9cde06b46)
 The item you want to create will either be a meal or ingredient for the meal. The item components is a template class which has very basic functionality and is utilized by meal and ingredients for it's simplicity.
