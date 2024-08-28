@@ -18,3 +18,25 @@ The purpose of the settings menu is to let you adjust your graphics to keep the 
 - Lowering your resolution (if running in fullscreen).
 
 ## Update Key Binds
+Default settings are defined in the Settings class
+```java
+public static class Settings {
+    /**
+     * FPS cap of the game. Independant of screen FPS.
+     */
+    public int fps = 60;
+    public boolean fullscreen = true;
+    public boolean vsync = true;
+    /**
+     * ui Scale. Currently unused, but can be implemented.
+     */
+    public float uiScale = 1f;
+    public DisplaySettings displayMode = null;
+    /**
+     * Play input key binds
+     */
+    public String interact = "E";
+    public String recipeNavLeft = "[";
+    public String recipeNavRight = "]";
+  }
+```
