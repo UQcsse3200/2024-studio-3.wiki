@@ -123,6 +123,8 @@
 
 [Interaction Component](Test-Plan-for-Interaction-Component)
 
+[Inventory Component](Test-Plan-for-Inventory-Component)
+
 ## Troubleshooting
 
 [MacOS Setup Guide](MacOS-Setup-Guide)
