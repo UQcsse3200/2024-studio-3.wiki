@@ -12,7 +12,7 @@ The CookingAndServingHandler class is a component responsible for managing the c
 
 ![Screenshot 2024-08-29 001840](https://github.com/user-attachments/assets/7b103f74-d21a-41c1-8c55-1324bee19e17)
 
-- updateTexture(): Updates the texture of the ingredient based on its current state (raw, cooked, burnt). It sets the appropriate texture path and applies it using the 'TextureRenderComponent'.
+- updateTexture(): Updates the texture of the ingredient based on its state and name. Uses a switch statement to determine the correct texture path based on the ingredient's name. Adjusts the texture path depending on the item’s cooking state (raw, cooked, or burnt). Sets the updated texture on the 'TextureRenderComponent'.
 
 - serveMeal(): Serves the meal if the ingredient is cooked. It sets the 'isServed' flag to true and prints a message indicating that the meal has been served.
 
@@ -21,6 +21,8 @@ The CookingAndServingHandler class is a component responsible for managing the c
 - deleteMeal(): Disposes of the meal entity if it has been served. It removes the entity from the game and prints a message indicating that the meal has been removed.
 
 ![Screenshot 2024-08-29 005855](https://github.com/user-attachments/assets/a4c7d3db-4014-422b-a9bd-1b831f1737ec)
+
+- updateState(): Updates the state of the ingredient based on elapsed cooking time. Checks if the cooking duration has passed and updates the ingredient's state to "cooked" or "burnt" as appropriate. Calls updateTexture() to update the visual representation of the ingredient. Stops cooking if the item has burnt.
 
 # Example:
 
