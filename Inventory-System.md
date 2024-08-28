@@ -28,7 +28,15 @@ The InventoryComponent has many methods. We do not expect all of them to be used
 
 The above methods will throw errors if illegal or out of range inputs are provided. More information is provided in the Javadocs in InventoryComponent.java.
 
+# Player Inventory Component
+The player uses an InventoryComponent to keep track of the item/s held. Currently, the studio seems to be divided on how many item slots the player's inventory should. The initial plan was to have 2 slots - one for each hand. However, some teams have said they prefer just having a single slot, similar to Overcooked, which is what many of the gameplay mechanics are based off of. Currently, the player inventory is implemented to have just 1 slot. Regardless of what is chosen, the InventoryComponent can handle both options since it was designed to be a flexible size.
 
+## Displaying the Inventory
+To display the player's inventory, an InventoryDisplay component is used, which extends UIComponent. Currently, the display is quite limited, only displaying the name of the currently held item as text in the bottom left corner of the screen:
+
+![image](https://github.com/user-attachments/assets/f7387f3f-762b-4ea5-bd57-c34051697f6c)
+
+Certain actions in the game will add/remove items from the player's inventory, but this has not been implemented yet, thus only null is displayed above as the currently selected item. Further collaboration with the station team in particular will be required to effectively handle adding items from stations to the player's inventory and vice versa. Additionally, collaboration with the items team will be required to make the inventory display more advanced, such as displaying a box instead with an image of the currently selected item in it.
 
 
 
