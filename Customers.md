@@ -2,11 +2,7 @@ Customers created by Team 8
 
 # **Description**
 Sprites from: https://deepdivegamestudio.itch.io/animalassetpack
-
-
-
-
-
+The customer system is designed to seamlessly integrate customers into the gameplay experience, allowing players to interact with a variety of customer profiles. Different customer types carry distinct features which are all included within the Customer.json file. The customer area is designed to encourage players to prioritise their attention on the customer while still maintaining an overview of the kitchen. This design allows for players to efficiently manage the customer’s needs and ensure their satisfaction. 
 
 # **Customer.JSON**
 Each customer will contain information rooted from a Customer.JSON file, within core/assets/images. Each customer contains several characteristics such as patience/wait time, food preferences (i.e. what the player will need to cook up to satisfy them), and a reputation meter. An example of one such customer file is seen below
