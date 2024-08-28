@@ -18,6 +18,7 @@ The purpose of the settings menu is to let you adjust your graphics to keep the 
 - Lowering your resolution (if running in fullscreen).
 
 ## Update Key Binds
+### UserSettings
 Default settings are defined in the Settings class
 ```java
 public static class Settings {
