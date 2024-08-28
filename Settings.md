@@ -16,3 +16,5 @@ You can manually make changes in the file, or delete it to revert to default set
 The purpose of the settings menu is to let you adjust your graphics to keep the game running smoothly. Try:
 - Lowering the FPS cap to 30. This controls how fast the game tries to run.
 - Lowering your resolution (if running in fullscreen).
+
+## Update Key Binds
