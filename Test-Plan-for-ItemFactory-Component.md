@@ -13,13 +13,44 @@ Each test method in 'ItemFactoryTest' verifies the creation of a specific type o
 A helper method used by multiple test cases to assert that an entity has essential components: PhysicsComponent, HitboxComponent, and ColliderComponent. This method is called after the entity is created to ensure it has all necessary components.
 
 # Test Cases 
-1. createTemplateItem() method
+1. `createTemplateItem()` method:
 Objective: Verify that createTemplateItem() creates an Entity with the correct components. Should verify that the created template item has the required physics components and is not 'null'.
 
-2. createFish() method
+2. `createFish()` method:
 Objective: Testing the ItemFactory.createFish(String state) method for creating a fish item with the "raw" state. Asserts that the item type is ItemType.FISH and verifies the presence of base components. 
 
-**This testing method is then repeated for all food items in list.**
+3. `createBeef(String cookedLevel)` method:
+- Objective: Verify that createBeef(String cookedLevel) creates a beef entity with the correct attributes based on cookedLevel.
+
+- Input: "raw", "cooked", "burnt"
+
+- Expected Output:
+- The entity should have IngredientComponent with the name "Beef" and the appropriate cooked level.
+- The `TextureRenderComponent `should use the correct path based on cookedLevel.
+- `ColliderComponent`should have a density of 1.5f.
+
+4.  Testing createBanana(String chopLevel) Method
+- Objective: Verify that createBanana(String chopLevel) creates a banana entity with the correct attributes based on chopLevel.
+
+- Input: "raw", "chopped"
+
+Expected Output:
+- The entity should have `IngredientComponent` with the name "Banana" and the appropriate chop level.
+- The `TextureRenderComponent` should use the correct path based on chopLevel.
+- `ColliderComponent` should have a density of 1.5f.
+
+Call `ItemFactory.createBanana("raw")`.
+Verify that the entity has IngredientComponent with name "Banana" and chop level "raw".
+Verify that `TextureRenderComponent` uses path "images/ingredients/raw_banana.png".
+Repeat for "chopped" level.
+
+5. Testing `createMeal()` Methods
+Objective: Verify that each meal creation method (e.g., createFruitSalad, createAcaiBowl, createSalad, createSteakMeal, createBananaSplit) creates the correct meal entity with the appropriate components and ingredients.
+
+Expected Output:
+- The entity should have `MealComponent` with the correct name, item type, and ingredients.
+- `TextureRenderComponent` should use the correct path for the meal image.
+- `ColliderComponent` should have a density of 1.5f.
 
 Additionally we test to:
 
