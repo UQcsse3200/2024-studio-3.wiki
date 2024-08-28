@@ -1,5 +1,9 @@
 This component allows the player to interact with objects within the game. It utilises 'SensorComponent' to determine whether the player is in the chosen radius for them to be able to interact with this object. Currently, the key bind is set to 'E' for the player to interact, where an 'interact' event is triggered to be used with the relevant station. 
 
+<div style="text-align: center;">
+    <img src="https://github.com/user-attachments/assets/4e94a784-a30b-4801-8380-febaed6a2407" alt="UML class (1)" width="600"/>
+</div>
+
 ## SensorComponent
 
 ### create() Method
