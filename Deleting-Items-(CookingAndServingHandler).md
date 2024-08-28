@@ -19,10 +19,15 @@ The CookingAndServingHandler class is a component responsible for managing the c
 # Example:
 
 Scenario: Cooking a Fish
+
 Initialization: A CookingAndServingHandler is created with a GameTime instance and attached to a fish entity that has IngredientComponent and TextureRenderComponent.
+
 Start Cooking: Call startCooking(). If the fish is raw, the cooking process begins and the texture is updated to reflect cooking status.
+
 Update State: As time progresses, updateState() is called to check if the fish should be cooked or burnt.
+
 Serve Meal: Once cooked, call serveMeal() to mark the fish as served.
+
 Dispose: After serving, call deleteMeal() to remove the fish entity from the game.
 
 # Dependencies
