@@ -1,5 +1,3 @@
-# MainGameOrderTicketDisplay Test Plan
-
 ### Test Environment
 
 - **Framework:** JUnit 5
