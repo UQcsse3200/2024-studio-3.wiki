@@ -55,3 +55,9 @@ Here is a breakdown of the UML Diagram:
 - `Ingredient`: A class that represents the ingredients required to produce a specific dish. For example, eggs to bake a cake.
 - `CookingStation`: A class that represents the cooking appliances that are required to produce a specific dish. For example, an oven to bake pies.
 - `Food`: A class that represents the prepared food items as a result of following the recipe guides. For example, french fries after deep-frying potatoes.
+
+This UML Diagram provides a grounded structure for a cooking game in the sense that:
+- The player can hold and use ingredients and utensils to prepare the food.
+- Recipes can specify the ingredients, utensils and cooking stations that are needed to produce a specific dish.
+- The cooking stations can store their own items including foods, ingredients, and utensils.
+- Foods can only be created through following the requirements and procedures listed on the recipes.
