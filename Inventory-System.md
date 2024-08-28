@@ -1,3 +1,14 @@
 # Introduction
 The inventory system for this game mainly involves the player inventory and implements an InventoryComponent class used to handle storage and retrieval of Items to and from the Inventory. However, this component has been designed to be a flexible general component that can be used for any entity requiring an inventory or storage component of some sort (i.e. stations). Both the general functionality of the InventoryComponent and how it is used specifically for the player inventory are detailed below. 
 
+# General Functionality
+InventoryComponent provides similar functionality to an ArrayList of Items, but with additional features, such keeping track of a selected item. Items are stored in an ArrayList in the InventoryComponent, with each element being be initialised to null, which represents empty slots of the inventory.
+
+## Initialising the component
+To create a new InventoryComponent, use the following:
+`InventoryComponent variable = new InventoryComponent(capacity);`
+
+The capacity parameter specifies the maximum number of Items this component can hold. This will initialise the InventoryComponent to have this many slots, with all of them being initialised to null (empty)
+
+
+
