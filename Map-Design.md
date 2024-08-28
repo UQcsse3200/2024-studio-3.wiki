@@ -50,27 +50,29 @@ Lower focus on customer satisfaction, food service and ordering
 # Development of tile design
 
 ## Initial tile design
-### Blue tile  
-<img width="500" alt="Screenshot 2024-08-27 at 1 41 54 pm" src="https://github.com/user-attachments/assets/306ca62a-cf28-46a0-8b98-858b2e7524b8">
-
-### Purple tile
-<img width="500" alt="Screenshot 2024-08-27 at 1 50 01 pm" src="https://github.com/user-attachments/assets/6a766df6-e42d-4bee-9637-2b6579c2bf8f">
-
-## Evaluation
 2:2 tile design 
 
 Usage of white colours too jarring and bright when implemented into the map. 
 
 Adds to the cooking theme environment 
 
+### Blue tile hexcodes
+Blue: #8fbbba
+
+White: #ffffff
+
+### Blue tile design
+<img width="500" alt="Screenshot 2024-08-27 at 1 41 54 pm" src="https://github.com/user-attachments/assets/306ca62a-cf28-46a0-8b98-858b2e7524b8">
+
+### Purple tile hexcodes
+Purple: #9b848c
+
+White: #ffffff
+
+### Purple tile design
+<img width="500" alt="Screenshot 2024-08-27 at 1 50 01 pm" src="https://github.com/user-attachments/assets/6a766df6-e42d-4bee-9637-2b6579c2bf8f">
+
 ## Final tile design
-### Blue customer tile
-<img width="500" alt="Screenshot 2024-08-27 at 1 33 35 pm" src="https://github.com/user-attachments/assets/f290ed33-aa4a-4996-84cf-d8193a836b5b">
-
-## Orange kitchen tile 
-<img width="500" alt="Screenshot 2024-08-27 at 1 33 51 pm" src="https://github.com/user-attachments/assets/8b79cab7-b093-47f8-a771-a3b23522e311">
-
-## Evaluation
 4:2 tile design adds to more angled look of map 
 
 Customer ordering section and kitchen cooking area more distinct from one another 
@@ -78,6 +80,22 @@ Customer ordering section and kitchen cooking area more distinct from one anothe
 Visually appealing and less jarring with the absence of white colours
 
 Implementation of shadows made tiles look more dynamic and interesting
+
+### Blue customer tile hexcodes
+Light blue: #9db7d2
+
+Dark blue: #7da1bf
+
+### Blue customer tile design
+<img width="500" alt="Screenshot 2024-08-27 at 1 33 35 pm" src="https://github.com/user-attachments/assets/f290ed33-aa4a-4996-84cf-d8193a836b5b">
+
+## Orange kitchen tile hexcodes
+Light orange: #fcc996
+
+Dark orange: #eda66a
+
+### Orange kitchen tile design
+<img width="500" alt="Screenshot 2024-08-27 at 1 33 51 pm" src="https://github.com/user-attachments/assets/8b79cab7-b093-47f8-a771-a3b23522e311">
 
 # Development of map layout
 ## Option 1: Single quadrant map centric
