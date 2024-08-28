@@ -94,7 +94,7 @@ In order to add a new docket on the screen, using the following statement will a
 
 `entity.getEvents().trigger("createOrder");`
 
-Calling this event - as previously outlined - will create a fresh docket and automatically position it. The docket automatically handles updating its position when another docket is removed from the screen.
+Calling this event - as previously outlined - will create a fresh docket and automatically position it. The docket automatically handles updating its position when another docket is either removed from or added to the screen.
 
 ## Description
 
