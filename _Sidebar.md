@@ -119,7 +119,7 @@
 [Map Design](Map-Design)
 
 ## Test Plans
-[Sensor Component](Test-Plan-for-SensorComponent)
+[Sensor Component](Test-Plan-for-Sensor-Component)
 
 [Interaction Component](Test-Plan-for-Interaction-Component)
 
