@@ -46,41 +46,21 @@ public static class Settings {
 The makeSettingsTable method generates a table structure that contains the different fields on the settings page. Create new labels and text fields and place these elements within the table as seen.
 ```java
 private Table makeSettingsTable() {
-    // Get current values
     UserSettings.Settings settings = UserSettings.get();
-
-    // Create components
-    
     //...
 
     Label interactLabel = new Label("Interact:", skin);
     interactText = new TextField(settings.interact, skin);
-
-    Label recipeNavLeftLabel = new Label("Recipe Navigate Left:", skin);
-    recipeNavLeftText = new TextField(settings.recipeNavLeft, skin);
-
-    Label recipleNavRightLabel = new Label("Recipe Navigate Right:", skin);
-    recipeNavRightText = new TextField(settings.recipeNavRight, skin);
-
-    // Position Components on table
+    
+    //...
     Table table = new Table();
-
     //...
 
     table.row().padTop(10f);
     table.add(interactLabel).right().padRight(15f);
     table.add(interactText).width(30).left();
 
-    table.row().padTop(10f);
-    table.add(recipeNavLeftLabel).right().padRight(15f);
-    table.add(recipeNavLeftText).width(30).left();
-
-    table.row().padTop(10f);
-    table.add(recipleNavRightLabel).right().padRight(15f);
-    table.add(recipeNavRightText).width(30).left();
-
     //...
-
     return table;
   }
 ```
