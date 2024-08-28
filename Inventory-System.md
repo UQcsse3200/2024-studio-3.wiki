@@ -43,3 +43,15 @@ The UML Class Diagram provides a visual guide to understanding the conceptual de
 
 ![image](https://github.com/user-attachments/assets/5082d120-6bf2-406c-a9ef-c4a16f9a251c)
 
+Here is a breakdown of the UML Diagram:
+
+- `GameObject`: A class that refers to any general object in the game. This is the base class for all in-game objects, which provide basic identification without specialising into any particular attributes or operations.
+- `InventoryOwner`: An abstract class which inherits from GameObject. This class refers to any object which contains an inventory that allows the storage of certain items.
+- `Player`: A class which inherits from `InventoryOwner`. This class represents the player character in the game.
+- `Recipe`: An object class that is used to define the requirements and processes to produce certain foods. In the game, the `Player` is expected to use the `Recipe` to provide guidance on how to cook dishes. The `Recipe` is to provide the necessary requirements on the `Ingredient`, `CookingStation` and the `CookingUtensil` in order to produce a specific dish.
+- `Inventory`: A class that stores and manages the items for the `InventoryOwner`. The relationship indicates that an `Inventory` class cannot exist without its `InventoryOwner` class, and each `InventoryOwner` class is only entitled to one `Inventory` class.
+- `Item`: A class that refers to accessible in-game items, for example, a knife or a carrot. This class serves as the base class for all such items in the game.
+- `CookingUtensil`: A class that represents the kitchen tools and utensils required to produce a specific dish. For example, a knife to chop onions.
+- `Ingredient`: A class that represents the ingredients required to produce a specific dish. For example, eggs to bake a cake.
+- `CookingStation`: A class that represents the cooking appliances that are required to produce a specific dish. For example, an oven to bake pies.
+- `Food`: A class that represents the prepared food items as a result of following the recipe guides. For example, french fries after deep-frying potatoes.
