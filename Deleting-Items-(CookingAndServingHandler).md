@@ -16,7 +16,11 @@ The CookingAndServingHandler class is a component responsible for managing the c
 
 - serveMeal(): Serves the meal if the ingredient is cooked. It sets the 'isServed' flag to true and prints a message indicating that the meal has been served.
 
+![Screenshot 2024-08-29 005851](https://github.com/user-attachments/assets/09d8fe34-6dde-4470-bedf-eb0271fd4cfc)
+
 - deleteMeal(): Disposes of the meal entity if it has been served. It removes the entity from the game and prints a message indicating that the meal has been removed.
+
+![Screenshot 2024-08-29 005855](https://github.com/user-attachments/assets/a4c7d3db-4014-422b-a9bd-1b831f1737ec)
 
 # Example:
 
