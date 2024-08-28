@@ -59,3 +59,19 @@ UML of customer spawning onto map
 UML of which customers are spawned and movement of customer
 
 <img width="968" alt="Screenshot 2024-08-28 at 9 36 50 pm" src="https://github.com/user-attachments/assets/4f63c202-0d7a-43e1-a620-2b4658dfda3b">
+
+
+## Customer Movement 
+
+The `PathFollowTask` class is intended to manage an NPC's movements within a game. The objective of this task is to move the NPC, step by step, in a horizontal, vertical, or vice versa manner to a designated target place on the screen. Once it arrives at its destination, the NPC will cease its actions.
+
+This task is a component of a larger AI system that manages and prioritises tasks to provide NPCs dynamic behaviours. The PathFollowTask effortlessly integrates with the AI task management system by extending DefaultTask and implementing PriorityTask.
+
+### Key Components and Fields
+
+* `targetPos`: The last location to which the NPC must travel.
+* `currentTarget`: The NPC's current target position, which it is traveling toward both horizontally and vertically.
+* `movementTask`: A MovementTask instance responsible for managing the mechanics of movement.
+* `currentTask`: The task that is being performed at the moment (movementTask by default).
+* `predefinedTargetPos`: A fixed target location that the NPC may travel to in response to a certain event.
+
