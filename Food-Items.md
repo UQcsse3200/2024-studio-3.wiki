@@ -52,3 +52,4 @@ Chocolate is one of the ingredients which can be chopped and is used to create m
 _Source:_ https://www.vecteezy.com/png/19040585-an-8-bit-retro-styled-pixel-art-illustration-of-chocolate<br/>
 
 ## Meals
+Each meal is initialised in `MealComponent` which extends `ItemComponent` and provides unique variables for the meal type items. The current meals are as follows:
