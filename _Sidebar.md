@@ -133,6 +133,8 @@
 
 [Inventory Component](Test-Plan-for-Inventory-Component)
 
+[Keyboard Input Component](KeyboardInputComponent)
+
 ## Troubleshooting
 
 [MacOS Setup Guide](MacOS-Setup-Guide)
