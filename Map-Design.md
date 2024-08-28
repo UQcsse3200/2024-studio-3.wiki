@@ -6,7 +6,7 @@ This wiki will outline the design decisions involved with the map layout.
 3. Where the stations would be located
 4. Where customers will line up
 
-# Map layout inspiration
+# Map layout inspiration 
 ## Option 1: Dining area centric
 ### Overview
 Customer queue visible on the left
@@ -38,11 +38,9 @@ Would need to keep all 4 quadrants accessible as only one player
 3d - top down (angled)
 
 ### Evaluation 
-Provides a greater focus on the kitchen/ cooking and food preparation experience
+Provides a greater focus on the kitchen/ cooking and food preparation experience. Lower focus on customer satisfaction, food service and ordering 
 
-Lower focus on customer satisfaction, food service and ordering 
-
-3d map design as dimension to the map and adds to realism 
+3d map design as dimension to the map and adds to realism. 
 
 ### Example/ inspiration
 <img width="609" alt="Screenshot 2024-08-23 at 2 59 29 pm" src="https://github.com/user-attachments/assets/5494ba31-9d2c-4f48-b8a4-8f1020dce1c9">
@@ -50,9 +48,7 @@ Lower focus on customer satisfaction, food service and ordering
 # Development of tile design
 
 ## Initial tile design
-2:2 tile design 
-
-Usage of white colours too jarring and bright when implemented into the map. 
+We started with designing the floor tiles. We decided on a checkered pattern for the floor. We designed a 2:2 tile design. Usage of white colours too jarring and bright when implemented into the map. It was not pleasant to look at. We played with different colours.
 
 Adds to the cooking theme environment 
 
@@ -73,13 +69,11 @@ White: #ffffff
 <img width="500" alt="Screenshot 2024-08-27 at 1 50 01 pm" src="https://github.com/user-attachments/assets/6a766df6-e42d-4bee-9637-2b6579c2bf8f">
 
 ## Final tile design
-4:2 tile design adds to more angled look of map 
-
-Customer ordering section and kitchen cooking area more distinct from one another 
+After reflecting on the harshness of the white, we decided to go for something that was a bit more pastel while including pastel. And rather than including white, we decided to go for lighter shades of the colour. Additionally, instead of going for squares, we design our tiles to include rectangular areas which made it more pleasant to look at. We settled on orange and blue. The 4:2 tile design adds to more angled look of map . Customer ordering section and kitchen cooking area more distinct from one another. This helps distinguish where the customers would be waiting.
 
 Visually appealing and less jarring with the absence of white colours
 
-Implementation of shadows made tiles look more dynamic and interesting
+Implementation of texture made tiles look more dynamic and interesting
 
 ### Blue customer tile hexcodes
 Light blue: #9db7d2
