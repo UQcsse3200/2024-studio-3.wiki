@@ -43,17 +43,17 @@ Now here it is broken down a bit
 
 ![DocketMockUp — Annotated](https://github.com/user-attachments/assets/5f47a905-d17b-49d6-ab8c-02a1a0b1ae50)
 
-1 - This is the main docket area. Only one docket can be pinned here, and it will (most likely) be the one the player is currently focusing on. When a docket is here, it is enlargened so that the player can more easily read it.
+**1** - This is the main docket area. Only one docket can be pinned here, and it will (most likely) be the one the player is currently focusing on. When a docket is here, it is enlargened so that the player can more easily read it.
 
-2 - This is the "docket line," where orders will go after the player takes them and if the primary spot is full. These dockets are of a smaller size, both so they're not as big of a focus for the player and so that we can fit more on screen
+**2** - This is the "docket line," where orders will go after the player takes them and if the primary spot is full. These dockets are of a smaller size, both so they're not as big of a focus for the player and so that we can fit more on screen
 
-3 - This is the docket heading, which will help players better keep track of their dockets. Not fully vital and can be removed if need be to save space, but for now is worth consideration
+**3** - This is the docket heading, which will help players better keep track of their dockets. Not fully vital and can be removed if need be to save space, but for now is worth consideration
 
-4 - This is where which customer it will be for will be displayed. Ideally, for readability it would contain some sort of image for example a shrunk down sprite of the sprite of the customer who ordered it
+**4** - This is where which customer it will be for will be displayed. Ideally, for readability it would contain some sort of image for example a shrunk down sprite of the sprite of the customer who ordered it
 
-5 - The food that the customer has asked for. Again, ideally, in future version it will use some sort of image or sprite as opposed to text for readability
+**5** - The food that the customer has asked for. Again, ideally, in future version it will use some sort of image or sprite as opposed to text for readability
 
-6 - The ingredients to make the food that the customer asked for. The main way for players to learn the recipes for different food items. Again, ideally, in future version it will use some sort of image or sprite as opposed to text for readability
+**6** - The ingredients to make the food that the customer asked for. The main way for players to learn the recipes for different food items. Again, ideally, in future version it will use some sort of image or sprite as opposed to text for readability
 
 ## Design Justifications
 
@@ -68,7 +68,7 @@ The game as a whole was originally inspired by the [Papa Louie](https://en.wikip
 >Image retrieved from the Flipline Studios fandom wiki.
 
 
-In terms of scope, while the Papa's game franchise was a large source of inspiration, the concept evolved and [Overcooked](https://www.xbox.com/en-AU/games/store/overcooked/BP8WDV3T37N7) became a heavy inspiration for the game, which has a greater focus on the chaos of physically moving a character and completing multiple simple orders in a game level that introduces new complications as time goes on. Since it was deemed that an Overcooked style game play loop would be more fun and challenging for players as opposed to a Papa's game play style, orders were simplified in order to better fit in with this vision for the game. With simpler orders, this meant that dockets could be simplified too, containing less information for the player to process. In terms of technical feasibility, having more complicated orders that are closer to what is present in the Papa's franchise would be infeasible, as it would be extremely difficult to develop this on the restricted time frame this project has, especially in conjunction with all other systems and game play features that need to be developed.
+In terms of scope, while the Papa's game franchise was a large source of inspiration, the concept evolved and [Overcooked](https://www.xbox.com/en-AU/games/store/overcooked/BP8WDV3T37N7) became another heavy inspiration for the game, which has a greater focus on the chaos of physically moving a character and completing multiple simple orders in a game level that introduces new complications as time goes on. Since it was deemed that an Overcooked style game play loop would be more fun and challenging for players as opposed to a Papa's game play style, orders were simplified in order to better fit in with this vision for the game. With simpler orders, this meant that dockets could be simplified too, containing less information for the player to process. In terms of technical feasibility, having more complicated orders that are closer to what is present in the Papa's franchise would be infeasible, as it would be extremely difficult to develop this on the restricted time frame this project has, especially in conjunction with all other systems and game play features that need to be developed.
 
 >![OvercookedGameplay](https://store-images.s-microsoft.com/image/apps.25270.68427031618086772.359da8eb-a100-4c64-a66d-c7051a3b1e98.8cbe7ced-662b-41ce-9ca5-6e434aa1115e)
 >
