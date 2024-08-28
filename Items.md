@@ -2,7 +2,7 @@
 ## Overview
 The items are one of the most fundamental part to most videos games. Within our game, these items will be used to display ingredient and used to make meals and give them to customers. These items are built through the entity-component system using an entity with multiple components which allows the functionality that we need. 
 ## How to create your own item
-Everything starts with a template Item creator which will add the component shown in the image to the empty entity 
+All of the spawning of the items should occur in ItemFactory where all items including meals and ingredients are spawned individually. Everything starts with a template Item creator which will add the component shown in the image to the empty entity 
 ![image](https://github.com/user-attachments/assets/916a68de-ebab-4dc5-9175-95f485ccb561)
 
 If you want to create an item, you would create a method (example: createFish()) where you will need to call that template item creator function and add a texture render to load the image and Ingredient Component to give it some functionality. 
