@@ -2,26 +2,20 @@
 
 This wiki will outline the design decisions involved with the map layout. 
 
-                 1. Map Layout Inspiration
-                 2. Development of tile design
-                 3. Development of map layout (Map design and player sprite)
-                 4. Implementation in the codebase
+                ** 1. Map Layout Inspiration**
+                 **2. Development of tile design**
+                 **3. Development of map layout (Map design and player sprite)**
+                 **4. Implementation in the codebase**
 
 # Map layout inspiration 
 ## Option 1: Dining area centric
 ### Overview
-Customer queue visible on the left
-
-Large dining area with multiple customers, customers showing their order 
-
-Smaller food/ kitchen area at the top 
-
-2d - top down
-
+- Customer queue visible on the left. 
+- Large dining area with multiple customers, customers showing their order.
+- Smaller food/ kitchen area at the top 
+**2d - top down**
 ### Evaluation 
-Endorses gameplay that is more focused on the waiter/ waitress experience
-
-Lower emphasis and space to design a comprehensive cooking experience
+Endorses gameplay that is more focused on the waiter/ waitress experience. Lower emphasis and space to design a comprehensive cooking experience. 2D top down is feasible and usually good the cooking type game. 
 
 ### Example/ inspiration 
 Inspiration from [craftpix](https://craftpix.net/product/cafeteria-game-assets/?num=1&count=1685&sq=restaurant%202d%20game%20map&pos=5)
@@ -30,18 +24,13 @@ Inspiration from [craftpix](https://craftpix.net/product/cafeteria-game-assets/?
 
 ## Option 2: Kitchen centric
 ### Overview 
-4 separate quadrants
-
-2 cooking areas, 2 plating areas, vegetable boxes, sinks, garbage bins, order station, cutting boards, stoves, pots
-
-Would need to keep all 4 quadrants accessible as only one player
-
-3d - top down (angled)
+- 4 separate quadrants
+- 2 cooking areas, 2 plating areas, vegetable boxes, sinks, garbage bins, order station, cutting boards, stoves, pots
+- Would need to keep all 4 quadrants accessible as only one player
+**3d - top down (angled)**
 
 ### Evaluation 
-Provides a greater focus on the kitchen/ cooking and food preparation experience. Lower focus on customer satisfaction, food service and ordering 
-
-3d map design as dimension to the map and adds to realism. 
+Provides a greater focus on the kitchen/ cooking and food preparation experience. Lower focus on customer satisfaction, food service and ordering. 3d map design as dimension to the map and adds to realism. However would be very difficult to implement.
 
 ### Example/ inspiration
 <img width="609" alt="Screenshot 2024-08-23 at 2 59 29 pm" src="https://github.com/user-attachments/assets/5494ba31-9d2c-4f48-b8a4-8f1020dce1c9">
@@ -50,21 +39,18 @@ Provides a greater focus on the kitchen/ cooking and food preparation experience
 
 ## Initial tile design
 We started with designing the floor tiles. We decided on a checkered pattern for the floor. We designed a 2:2 tile design. Usage of white colours too jarring and bright when implemented into the map. It was not pleasant to look at. We played with different colours.
-
 Adds to the cooking theme environment 
 
 ### Blue tile hexcodes
-Blue: #8fbbba
-
-White: #ffffff
+- Blue: #8fbbba
+- White: #ffffff
 
 ### Blue tile design
 <img width="500" alt="Screenshot 2024-08-27 at 1 41 54 pm" src="https://github.com/user-attachments/assets/306ca62a-cf28-46a0-8b98-858b2e7524b8">
 
 ### Purple tile hexcodes
-Purple: #9b848c
-
-White: #ffffff
+- Purple: #9b848c
+- White: #ffffff
 
 ### Purple tile design
 <img width="500" alt="Screenshot 2024-08-27 at 1 50 01 pm" src="https://github.com/user-attachments/assets/6a766df6-e42d-4bee-9637-2b6579c2bf8f">
@@ -72,22 +58,19 @@ White: #ffffff
 ## Final tile design
 After reflecting on the harshness of the white, we decided to go for something that was a bit more pastel while including pastel. And rather than including white, we decided to go for lighter shades of the colour. Additionally, instead of going for squares, we design our tiles to include rectangular areas which made it more pleasant to look at. We settled on orange and blue. The 4:2 tile design adds to more angled look of map . Customer ordering section and kitchen cooking area more distinct from one another. This helps distinguish where the customers would be waiting.
 
-Visually appealing and less jarring with the absence of white colours
-
-Implementation of texture made tiles look more dynamic and interesting
+- Visually appealing and less jarring with the absence of white colours
+- Implementation of texture made tiles look more dynamic and interesting
 
 ### Blue customer tile hexcodes
-Light blue: #9db7d2
-
-Dark blue: #7da1bf
+- Light blue: #9db7d2
+- Dark blue: #7da1bf
 
 ### Blue customer tile design
 <img width="500" alt="Screenshot 2024-08-27 at 1 33 35 pm" src="https://github.com/user-attachments/assets/f290ed33-aa4a-4996-84cf-d8193a836b5b">
 
 ## Orange kitchen tile hexcodes
-Light orange: #fcc996
-
-Dark orange: #eda66a
+- Light orange: #fcc996
+- Dark orange: #eda66a
 
 ### Orange kitchen tile design
 <img width="500" alt="Screenshot 2024-08-27 at 1 33 51 pm" src="https://github.com/user-attachments/assets/8b79cab7-b093-47f8-a771-a3b23522e311">
@@ -134,10 +117,10 @@ Map looks more dynamic and angled due to addition of shadows to benches. Map per
 <img width="636" alt="Screenshot 2024-08-27 at 2 02 16 pm" src="https://github.com/user-attachments/assets/d6f2bf89-fe7e-44f7-addc-7e0ace788419">
 
 ## Player sprite
-We looked for a player sprite, a chef that had a pixel design that was pretty simplistic. We liked the following one
+We looked for a player sprite, a chef that had a pixel design that was pretty simplistic. We wanted to design our own but really liked one we found online. We liked the following one
 <img width="93" alt="Screenshot 2024-08-28 at 5 13 41 PM" src="https://github.com/user-attachments/assets/9cb2e96d-8348-4c2b-904b-1a74ffbdf154">
 Taken from https://opengameart.org/content/chef-animated-classic-hero-edit. There are also multiple movements for this sprite which is very useful when wanting to implement player movements in later sprints. 
 
-##
+# Implementation in the codebase
 
 
