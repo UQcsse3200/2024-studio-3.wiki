@@ -1,5 +1,3 @@
-# Test Plan for Inventory Component
-
 ## 1. Introduction
 This test plan outlines the test cases for the InventoryComponent class. The InventoryComponent is responsible for managing a player's inventory in the game, including adding, removing, and manipulating items.
 
