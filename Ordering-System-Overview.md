@@ -20,7 +20,7 @@
 >
 >&nbsp;&nbsp;&nbsp;[Description](#description)
 >
->>&nbsp;&nbsp;&nbsp;[Coding Choices](#coding-choices)
+>&nbsp;&nbsp;&nbsp;[Coding Choices](#coding-choices)
 
 # Introduction
 NOTE: Docket and ticket are used synonymously throughout this because I am unintelligent and old habits die hard
