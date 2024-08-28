@@ -6,6 +6,7 @@ Base Customer or Customer's without reputation building.
 * `spawnTimer`: In seconds, frequency of spawn
 * `pref`: Defaults to 0 now. Base Customer not having Preferences.
 * `reputation`: Defaults to -1. Base Customer cannot have Reputation.
+* `texture`: Texture file of the sprite.
 
 # **Personality Customer Config**
 Personality Customers have a Config file. (source/core/assets/configs/Customer.json)
@@ -15,4 +16,5 @@ Personality Customers have a Config file. (source/core/assets/configs/Customer.j
 * `patience`: Seconds the NPC waits for food on the counter
 * `spawnTimer`: In seconds, frequency of spawn
 * `pref`: Defaults to 0 now. (To be changed with List of Ingredients)
+* `texture`: Texture file of the sprite.
 * `reputation`: Picks from JSON
