@@ -65,3 +65,29 @@ private Table makeSettingsTable() {
   }
 ```
 #### Stuff
+To save any changes made to the settings they must be applied in the applyChanges function. For keybinds specifically, the helper method setKey is used to validate whether keys can be selected for an action and will reject changes that are invalid.
+```java
+private void applyChanges() {
+    UserSettings.Settings settings = UserSettings.get();
+    //...
+    Set<String> keys = new HashSet<>();
+
+    settings.interact = setKey(keys, interactText.getText(), settings.interact);
+    settings.recipeNavLeft = setKey(keys, recipeNavLeftText.getText(), settings.recipeNavLeft);
+    settings.recipeNavRight = setKey(keys, recipeNavRightText.getText(), settings.recipeNavRight);
+
+    UserSettings.set(settings, true);
+  }
+```
+For keybinds specifically, the helper method setKey is used to validate whether keys can be selected for an action and will reject changes that are invalid.
+```java
+private String setKey(Set<String> keys, String newKey, String oldKey) {
+    if (newKey != null && newKey.length() == 1 && keys.add(newKey)) {
+      return newKey;
+    }
+    else {
+      keys.add(oldKey);
+      return oldKey;
+    }
+  }
+```
