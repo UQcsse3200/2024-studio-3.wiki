@@ -56,6 +56,6 @@ UML of customer spawning onto map
 
 
 
-UML of which customers are spawned
+UML of which customers are spawned and movement of customer
 
 <img width="968" alt="Screenshot 2024-08-28 at 9 36 50 pm" src="https://github.com/user-attachments/assets/4f63c202-0d7a-43e1-a620-2b4658dfda3b">
