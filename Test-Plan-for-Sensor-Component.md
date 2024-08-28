@@ -1,6 +1,6 @@
 # Test Environment
 * **Framework:** JUnit 4
-* _Objects Used:_ SensoreComponent, InteractionComponent, Entity (mocked)
+* _Objects Used:_ SensorComponent, InteractionComponent, Entity (mocked)
 
 # Test Cases - Testing SensorComponent Methods
 1. Sensor Component Initialisation: To verify that the SensorComponent is properly initialized and its interaction component is correctly set up. 
@@ -31,7 +31,7 @@
 6. Not detecting far objects: To verify that objects out of range are not able to be interacted with. 
     Purpose: To ensure that if an interactable object is out of range of the sensor component, it is not added to the list of interactable objects and thus cannot be interacted with.
     Expected Results: After colliding with an object out of range, the closest interactable object should be null
-7. Not detecting a bad target: TO verify that only interactable objects are detected by the sensor. 
+7. Not detecting a bad target: To verify that only interactable objects are detected by the sensor. 
     Purpose: To ensure that the player can not call interactable functions on an object that is unable to be interacted with. 
     Expected Results: After colliding with an non-interactable object, the closest interactable object should be null
 
