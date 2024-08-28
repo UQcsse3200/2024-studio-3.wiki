@@ -88,8 +88,13 @@ The UML below details the relations between the different classes created to suc
 
 ![image](https://github.com/user-attachments/assets/5080016f-0415-4ba4-b4bc-da8407a38548)
 
-## Coding Choices
+## Usage summary
 
-### Design Patterns Used
+In order to add a new docket on the screen, using the following statement will add a fresh docket on screen with currently place holder information, include an order number, a recipe name, ingredient names, a timer and a bar on the bottom that acts as the status indicator :
 
-I dunno probably factory
+`entity.getEvents().trigger("createOrder");`
+
+## Description
+
+In order to display dockets on screen, in the class MainGameActions a new entity was created, and had the component MainGameTicketDisplay added to it. It was then immediately registered in the entity service. An event listener is then created, registering an event called "createOrder", which calls the method onCreateOrder(). This method then calls the addActors method in the MainGameTicketDisplay component.
+
