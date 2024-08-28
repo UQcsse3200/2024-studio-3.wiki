@@ -22,7 +22,7 @@ Each customer will contain information rooted from a Customer.JSON file, within 
   },`
 
 * **name**: customers will have unique names for players to have easy identification
-* **countDown**: -
+* **countDown**: timers to reflect how long each customer will stay that will be unique to each animal type. this is based on each customers patience level ie. countDown is the countdown of the patience level to 0
 * **patience**: timers to reflect each customers patience levels that will be unique to each animal type (this will be impacted if the player does not keep up with the order and/or if the player makes a moral decision)
 * **spawnTimer**: timers to reflect the frequency that each customer appears in the game per “level”/”day cycle”
 * **preference**: specific food preferences for each customer which will influence their orders
