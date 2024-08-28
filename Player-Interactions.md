@@ -73,6 +73,28 @@ public void update() {
   }
 }
 ```
+## KeyboardPlayerInputComponent
+
+### public boolean keyDown(int keycode)
+
+Checks if the player wants to interact with an object by clicking 'E'. If the interaction button is pressed, the 'isInteracting' flag is used freeze the player's movement whilst they are interacting with a station. The player becomes unfrozen 'interactionEnd' is triggered, either by manually pressing E again or the desired item is added to their inventory.
+
+```java
+@Override
+public boolean keyDown(int keycode) {
+  if (keycode == Keys.E) {
+    if (isInteracting) {
+      entity.getEvents().trigger("interactionEnd");
+    } else {
+      isInteracting = true;
+      entity.getEvents().trigger("interact");
+    }
+    return true;
+  }
+  return false;
+}
+```
+
 
 
 
