@@ -94,58 +94,44 @@ Dark orange: #eda66a
 # Development of map layout
 ## Option 1: Single quadrant map centric
 ### Overview
-One kitchen quadrant
-
-Ingredients on the right, preparation on the left, cooking and plating in the middle and customer orders at the top
+One kitchen quadrant: Ingredients on the right, preparation on the left, cooking and plating in the middle and customer orders at the top.
 
 ### Evaluation
-Player able to cook meals quicker and navigate through the map easier due to closer quarters 
-
-Smaller map layout limits future implementations
+Player able to cook meals quicker and navigate through the map easier due to closer quarters. Smaller map layout limits future implementations. Based on the design document and discussions had in the studio with the other teams, it seems that we were thinking a layout that allows for more space and implementation of different stations. 
 
 ### Mockup design
 <img width="451" alt="Screenshot 2024-08-23 at 2 58 51 pm" src="https://github.com/user-attachments/assets/48163906-dc52-498e-a678-2545942f4686">
 
 ## Option 2: Multi quadrant map centric
 ### Overview
-Two kitchen quadrants
-
-Ingredients and preparation in right kitchen quadrant, cooking, plating and orders on the left kitchen quadrant
+Two kitchen quadrants: Ingredients and preparation in right kitchen quadrant, cooking, plating and orders on the left kitchen quadrant.
 
 ### Evaluation
-Larger map to allow for more creative future implementations
+Larger map to allow for more creative future implementations. It helps with the ability to serve more customers due to increased customer area section as well as increased distance between sections also decreases cooking speed.
 
-Ability to serve more customers due to increased customer area section
-
-Increased distance between sections also decreases cooking speed
+This allows for the implementation of different stations and items to be added as well as the player to move around more when having to manage different tasks that need to be completed.
 
 ### Mockup design
 <img width="540" alt="Screenshot 2024-08-23 at 3 02 22 pm" src="https://github.com/user-attachments/assets/091e8af9-aeef-418c-87dc-40e02d64282b">
 
-## Final map design
+## Final map design and player 
 ### Overview
-Border added to line the outside of the building
+After drawing and making the above prototype we decided to design a high-level prototype that we would be able to replicate in the game by filling in the map area with the tiles we designed. Hence we decided to go for a 2d top down look for feasibility since 3d would be very difficult to implement. We added benches to seperate the stations that would be added in future sprints. Shadows added to bench designs to have a better look.
 
-Shadows added to bench designs
-
-Doors added at the top left and bottom left side of the map
+We also decided to add a border added to line the outside of the building. Doors added at the top left and bottom left side of the map to allow for customers to come in and out in future implementations. 
 
 ### Evaluation 
-Map looks more dynamic and angled due to addition of shadows to benches 
-
-Map perimeters are clearer and map looks more cohesive
-
-Customer entry and exit clear through addition of doors
+Map looks more dynamic and angled due to addition of shadows to benches. Map perimeters are clearer and map looks more cohesive. Customer entry and exit clear through addition of doors. The final design uses a colour palette that matches the design discussed with others as well as the theme of the game. The layout allows for the implementation of future features discussed. 
 
 ### Developed final map design
 <img width="490" alt="Screenshot 2024-08-23 at 3 01 50 pm" src="https://github.com/user-attachments/assets/89d732d0-c588-4b6d-8adc-8203bc713ce1">
 
-# Bench creation 
-6 different types of benches will be added which includes a vertical left and right bench, vertical centered top and centered bottom bench and  horizontal top and bottom benches.
+## Bench creation 
+6 different types of benches will be added which includes a vertical left and right bench, vertical centered top and centered bottom bench and  horizontal top and bottom benches. We designed our own benches since no assets we liked were found on the internet. Hence we decided to create our own similarly to the tiles as well as the map layout we designed. 
 
-## Bench layout
+### Bench layout
 <img width="636" alt="Screenshot 2024-08-27 at 2 02 16 pm" src="https://github.com/user-attachments/assets/d6f2bf89-fe7e-44f7-addc-7e0ace788419">
 
-
+## Player sprite
 
 
