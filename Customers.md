@@ -49,18 +49,6 @@ Each customer sprite for the customer will be spawned at the entrance door of th
 ![Image 28-8-2024 at 7 47 pm](https://github.com/user-attachments/assets/c4e63e55-5629-47dc-ba6e-8647830f5525)
 
 
-# **UML**
-UML of customer spawning onto map 
-
-<img width="611" alt="Screenshot 2024-08-28 at 9 36 07 pm" src="https://github.com/user-attachments/assets/6eecccd9-3566-4ef8-a142-4803b43e6575">
-
-
-
-UML of which customers are spawned and movement of customer
-
-<img width="968" alt="Screenshot 2024-08-28 at 9 36 50 pm" src="https://github.com/user-attachments/assets/4f63c202-0d7a-43e1-a620-2b4658dfda3b">
-
-
 ## Customer Movement 
 
 The `PathFollowTask` class is intended to manage an NPC's movements within a game. The objective of this task is to move the NPC, step by step, in a horizontal, vertical, or vice versa manner to a designated target place on the screen. Once it arrives at its destination, the NPC will cease its actions.
@@ -74,4 +62,30 @@ This task is a component of a larger AI system that manages and prioritises task
 * `movementTask`: A MovementTask instance responsible for managing the mechanics of movement.
 * `currentTask`: The task that is being performed at the moment (movementTask by default).
 * `predefinedTargetPos`: A fixed target location that the NPC may travel to in response to a certain event.
+
+### Methods
+The `PathFollowTask` uses a number of methods that defines it's functionality.
+* `getPriority()`: Returns the task's priority. This task has a low priority (1), which means it will be done when higher-priority tasks are not engaged.
+* `start()`: Sets up the initial conditions for the task for when it begins. It also triggers a `wanderStart` event which can be used to notify other systems of the start of the customer's movement.
+* `update()`: If currentTask is not active (i.e., it has finished its current movement step), the task determines if the target has been met. The current task ends if the NPC reaches the ultimate target position (targetPos).
+* `startMoving()`: generates a debug message that indicates when the subsequent movement step begins and also updates the `movementTask` with the new `currentTarget`. Finally, calls `swapTask` to switch to the new movement.
+* `swapTask(Task newTask`: It stops the active `currentTask` and sets the `newTask` as the `currentTask` and starts it.
+* `triggerMoveToPredefinedPosition()`: records a debug message that shows the NPC has moved to a designated location and puts `targetPos` (predefinedTargetPos) to the predefined position.
+* `handleEvent(String event)`: Responds to custom events that are triggered within the game so if the `moveToPredefined` event is triggered,
+`triggerMoveToPredefinedPosition()` is used by the NPC to start movement toward the predetermined position.
+
+
+# **UML**
+UML of customer spawning onto map 
+
+<img width="611" alt="Screenshot 2024-08-28 at 9 36 07 pm" src="https://github.com/user-attachments/assets/6eecccd9-3566-4ef8-a142-4803b43e6575">
+
+
+
+UML of which customers are spawned and movement of customer
+
+<img width="968" alt="Screenshot 2024-08-28 at 9 36 50 pm" src="https://github.com/user-attachments/assets/4f63c202-0d7a-43e1-a620-2b4658dfda3b">
+
+
+
 
