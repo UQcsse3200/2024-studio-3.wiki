@@ -12,9 +12,9 @@ The CookingAndServingHandler class is a component responsible for managing the c
 
 - updateTexture(): Updates the texture of the ingredient based on its current state (raw, cooked, burnt). It sets the appropriate texture path and applies it using the 'TextureRenderComponent'.
 
--serveMeal(): Serves the meal if the ingredient is cooked. It sets the 'isServed' flag to true and prints a message indicating that the meal has been served.
+- serveMeal(): Serves the meal if the ingredient is cooked. It sets the 'isServed' flag to true and prints a message indicating that the meal has been served.
 
--deleteMeal(): Disposes of the meal entity if it has been served. It removes the entity from the game and prints a message indicating that the meal has been removed.
+- deleteMeal(): Disposes of the meal entity if it has been served. It removes the entity from the game and prints a message indicating that the meal has been removed.
 
 # Example:
 
