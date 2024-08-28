@@ -19,6 +19,8 @@
 >&nbsp;&nbsp;&nbsp;[Usage Summary](#usage-summary)
 >
 >&nbsp;&nbsp;&nbsp;[Description](#description)
+>
+>>&nbsp;&nbsp;&nbsp;[Coding Choices](#coding-choices)
 
 # Introduction
 NOTE: Docket and ticket are used synonymously throughout this because I am unintelligent and old habits die hard
@@ -101,4 +103,6 @@ Calling this event - as previously outlined - will create a fresh docket and aut
 ## Description
 
 In order to display dockets on screen, in the class `MainGameActions` a new entity was created, and had the component `MainGameTicketDisplay` added to it. It was then immediately registered in the entity service. An event listener is then created, registering an event called "createOrder", which calls the method `onCreateOrder()`. This method then calls the `addActors()` method in the `MainGameTicketDisplay` component. The `addActors()` method then creates a new `Table` object, which contains all appropriate UI elements. The `Table` object is added to an array, alongside other important variables for updating the Docket background.
+
+## Coding Choices
 
