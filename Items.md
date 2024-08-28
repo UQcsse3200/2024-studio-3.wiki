@@ -1,4 +1,3 @@
-# Items
 ## Components
 ### Item
 
