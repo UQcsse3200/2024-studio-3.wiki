@@ -12,9 +12,7 @@ Expected Result: All assertions should pass, confirming that the constructor cor
 
 2. Test Structure:
 - No specific setup is required. The test directly initializes an instance of ItemComponent in the test method.
-
 3. Individual Test Methods:
 - The test case is focused on validating the constructor, ensuring that each attribute is initialized correctly.
-
 4. Assertions:
 - The test uses assertEquals to validate the values of itemName, itemType, and weight against the expected values.
