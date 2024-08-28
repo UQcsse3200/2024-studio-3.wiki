@@ -121,7 +121,7 @@
 ## Test Plans
 [Sensor Component](Test-Plan-for-SensorComponent)
 
-[Interaction Component](Test-Plan-for-InteractionComponent)
+[Interaction Component](Test-Plan-for-Interaction-Component)
 
 ## Troubleshooting
 
