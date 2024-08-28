@@ -18,7 +18,7 @@ Ingredients Setup:
 Three IngredientComponent instances are created to simulate different types of ingredients used in meals:
 - Tomato: Raw state with specific quality attributes.
 - Cucumber: Cooked state with specific quality attributes.
--Beef: Burnt state with specific quality attributes.
+- Beef: Burnt state with specific quality attributes.
 
 # Test Cases:
 Test Case: MealComponent Constructor Test
