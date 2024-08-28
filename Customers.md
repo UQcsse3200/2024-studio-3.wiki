@@ -48,3 +48,12 @@ Each customer sprite for the customer will be spawned at the entrance door of th
 
 ![Image 28-8-2024 at 7 47 pm](https://github.com/user-attachments/assets/c4e63e55-5629-47dc-ba6e-8647830f5525)
 
+
+# **UML**
+
+UML of customer spawning onto map 
+<img width="611" alt="Screenshot 2024-08-28 at 9 36 07 pm" src="https://github.com/user-attachments/assets/6eecccd9-3566-4ef8-a142-4803b43e6575">
+
+
+UML of which customers are spawned
+<img width="968" alt="Screenshot 2024-08-28 at 9 36 50 pm" src="https://github.com/user-attachments/assets/4f63c202-0d7a-43e1-a620-2b4658dfda3b">
