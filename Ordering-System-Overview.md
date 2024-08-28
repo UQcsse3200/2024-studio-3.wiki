@@ -2,16 +2,6 @@
 
 >[Introduction](#Introduction)
 >
->[Design](#Design)
-> 
->&nbsp;&nbsp;&nbsp;[Introduction](#introduction-1)
->
->&nbsp;&nbsp;&nbsp;[Design Justifications](#Design-Justifications)
->
->&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Inspiration and Theory](#inspiration-and-theory)
->
->&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Design Advantages](#design-advantages)
->
 >[Coding](#Coding)
 >
 >&nbsp;&nbsp;&nbsp;[UML](#uml)
@@ -21,6 +11,16 @@
 >&nbsp;&nbsp;&nbsp;[Description](#description)
 >
 >&nbsp;&nbsp;&nbsp;[Coding Choices](#coding-choices)
+>
+>[Design](#Design)
+> 
+>&nbsp;&nbsp;&nbsp;[Introduction](#introduction-1)
+>
+>&nbsp;&nbsp;&nbsp;[Design Justifications](#Design-Justifications)
+>
+>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Inspiration and Theory](#inspiration-and-theory)
+>
+>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Design Advantages](#design-advantages)
 
 # Introduction
 NOTE: Docket and ticket are used synonymously throughout this because I am unintelligent and old habits die hard
@@ -30,6 +30,32 @@ The ordering system involves getting an order from a customer, generating a dock
 The docket line consists of two parts, a "primary" and "secondary" area. In the primary area, only one docket can be stored here at a time. The docket stored here will be enlarged so the player can more easily read it and so that they can organise themselves and focus on it. The secondary area contains all other dockets that they player currently has active. Dockets stored in the secondary area are not enlarged, so as to fit more on screen and so that the player's attention is better focused on their pinned docket.
 
 In order to move dockets, the player will be able to drag and drop dockets from one area to another, or alternatively press left square bracket ( [ ) and right square bracket ( ] ) to quickly cycle through the docket line.
+
+# Coding
+
+## UML
+
+The UML below details the relations between the different classes created to successfully implement the ordering system. 
+
+NOTE: this is out of date, but is still included as it gives a good outline of what is applicable
+
+![image](https://github.com/user-attachments/assets/5080016f-0415-4ba4-b4bc-da8407a38548)
+
+## Usage summary
+
+In order to add a new docket on the screen, using the following statement will add a fresh docket on screen with currently place holder information, include an order number, a recipe name, ingredient names, a timer and a bar on the bottom that acts as the status indicator :
+
+`entity.getEvents().trigger("createOrder");`
+
+Calling this event - as previously outlined - will create a fresh docket and automatically position it. The docket automatically handles updating its position when another docket is either removed from or added to the screen.
+
+## Description
+
+In order to display dockets on screen, in the class `MainGameActions` a new entity was created, and had the component `MainGameTicketDisplay` added to it. It was then immediately registered in the entity service. An event listener is then created, registering an event called "createOrder", which calls the method `onCreateOrder()`. This method then calls the `addActors()` method in the `MainGameTicketDisplay` component. The `addActors()` method then creates a new `Table` object, which contains all appropriate UI elements. The `Table` object is added to an array, alongside other important variables for updating the docket background and the docket contents.
+
+## Coding Choices
+
+The [Entity Component System](https://github.com/UQcsse3200/2024-studio-3/wiki/Entity-Component-System-(ECS)) was heavily utilised for both the front-end of the UI - i.e. the code responsible for showing the docket on screen - and the back end - e.g. registering and triggering events, updating graphics and labels. This is because making the required classes as an extension of a `Component` allowed for it to be added to an `Entity` directly using the inbuilt `addComponent()` method, with said `Entity` then being registered to the `EntityService`, which handles the vast majority of complicated tasks such as rendering
 
 # Design
 
@@ -81,29 +107,3 @@ In terms of scope, while the Papa's game franchise was a large source of inspira
 By having simplified orders and therefore simplified dockets, this presents multiple advantages for both the players and the development team. For players, the design of dockets primarily allows for better readability for a variety of reasons. First of all, since the orders and dockets are simplified, this means that they have less information that needs to be communicated. This, by extension, means that dockets can be smaller in size and therefore less intrusive for players, as they can still comfortably display all their required information in a smaller space. Furthermore, since they don't have as much content they need to display, this means that the dockets themselves will be less cluttered and can therefore more clearly show what information is required. For the development team, an overall simplified system means that the final vision for the game is overall far more reasonable and achievable, especially when considering the limited time frame given for this project.
 
 As heavy inspiration was taken from the Papa's game series, the docket system heavily borrows elements from those games, mainly in terms of presentation. This is extremely advantageous, for reasons detailed in the sixth [Nielsen Usability Heuristic](https://www.nngroup.com/articles/ten-usability-heuristics/), recognition rather than recall (Jakob Nielsen, 1994). As the Papa's games are extremely popular and well established, there is a high likelihood that a player has had experience with one, and therefore would inherently know how the system functions due to recognising its presentation. Furthermore, since the dockets resemble their real life counterparts, it helps completely new users learn and understand the game faster, as they would likely recognise the dockets based off of their presentation and using that pre-existing mental model, fill in the gaps and quickly understand what is being communicated to them and what they need to do.
-
-# Coding
-
-## UML
-
-The UML below details the relations between the different classes created to successfully implement the ordering system. 
-
-NOTE: this is out of date, but is still included as it gives a good outline of what is applicable
-
-![image](https://github.com/user-attachments/assets/5080016f-0415-4ba4-b4bc-da8407a38548)
-
-## Usage summary
-
-In order to add a new docket on the screen, using the following statement will add a fresh docket on screen with currently place holder information, include an order number, a recipe name, ingredient names, a timer and a bar on the bottom that acts as the status indicator :
-
-`entity.getEvents().trigger("createOrder");`
-
-Calling this event - as previously outlined - will create a fresh docket and automatically position it. The docket automatically handles updating its position when another docket is either removed from or added to the screen.
-
-## Description
-
-In order to display dockets on screen, in the class `MainGameActions` a new entity was created, and had the component `MainGameTicketDisplay` added to it. It was then immediately registered in the entity service. An event listener is then created, registering an event called "createOrder", which calls the method `onCreateOrder()`. This method then calls the `addActors()` method in the `MainGameTicketDisplay` component. The `addActors()` method then creates a new `Table` object, which contains all appropriate UI elements. The `Table` object is added to an array, alongside other important variables for updating the docket background and the docket contents.
-
-## Coding Choices
-
-The [Entity Component System](https://github.com/UQcsse3200/2024-studio-3/wiki/Entity-Component-System-(ECS)) was heavily utilised for both the front-end of the UI - i.e. the code responsible for showing the docket on screen - and the back end - e.g. registering and triggering events, updating graphics and labels. This is because making the required classes as an extension of a `Component` allowed for it to be added to an `Entity` directly using the inbuilt `addComponent()` method, with said `Entity` then being registered to the `EntityService`, which handles the vast majority of complicated tasks such as rendering
