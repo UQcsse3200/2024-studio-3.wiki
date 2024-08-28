@@ -1,6 +1,6 @@
 # Test Environment
 * **Framework:** JUnit 4
-* _Objects Used:_ SensorComponent, InteractionComponent, Entity (mocked)
+* _Objects Used:_ SensorComponent, InteractionComponent, Entity (mocked), Interactable Target (mocked), non-Interactable Target (mocked)
 
 # Test Cases - Testing SensorComponent Methods
 1. Sensor Component Initialisation: To verify that the SensorComponent is properly initialized and its interaction component is correctly set up. 
