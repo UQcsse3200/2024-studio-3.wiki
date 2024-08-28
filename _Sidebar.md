@@ -25,6 +25,7 @@
   <summary>Ordering System</summary>
 
   * [Ordering System Overview](Ordering-System-Overview)
+  * [Ordering System Test Plan](Ordering-System-Test-Plan)
 </details>
 
 <details>
