@@ -4,8 +4,8 @@ The 'ItemFactoryTest' class is designed to test the functionality of the 'ItemFa
 # Test Methods
 Each test method in 'ItemFactoryTest' verifies the creation of a specific type of item or meal entity. The general structure of the tests includes:
 
-Entity Creation: Calls the appropriate factory method to create an entity.
-Assertions: Verifies that the entity is not null and contains the expected components. It also checks specific attributes to ensure the correct type is assigned to the item.
+- Entity Creation: Calls the appropriate factory method to create an entity.
+- Assertions: Verifies that the entity is not null and contains the expected components. It also checks specific attributes to ensure the correct type is assigned to the item.
 
 # Common method
 
