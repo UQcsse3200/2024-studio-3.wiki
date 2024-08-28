@@ -10,6 +10,8 @@ The CookingAndServingHandler class is a component responsible for managing the c
 
 - create(): Initializes the handler by retrieving the 'IngredientComponent' and 'TextureRenderComponent' from the entity. It updates the texture based on the initial state of the ingredient.
 
+![Screenshot 2024-08-29 001840](https://github.com/user-attachments/assets/7b103f74-d21a-41c1-8c55-1324bee19e17)
+
 - updateTexture(): Updates the texture of the ingredient based on its current state (raw, cooked, burnt). It sets the appropriate texture path and applies it using the 'TextureRenderComponent'.
 
 - serveMeal(): Serves the meal if the ingredient is cooked. It sets the 'isServed' flag to true and prints a message indicating that the meal has been served.
