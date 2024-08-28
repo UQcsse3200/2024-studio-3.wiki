@@ -106,3 +106,4 @@ In order to display dockets on screen, in the class `MainGameActions` a new enti
 
 ## Coding Choices
 
+The [Entity Component System](https://github.com/UQcsse3200/2024-studio-3/wiki/Entity-Component-System-(ECS)) was heavily utilised for both the front-end of the UI - i.e. the code responsible for showing the docket on screen - and the back end - e.g. registering and triggering events, updating graphics and labels. This is because making the required classes as an extension of a `Component` allowed for it to be added to an `Entity` directly using the inbuilt `addComponent()` method, with said `Entity` then being registered to the `EntityService`, which handles the vast majority of complicated tasks such as rendering
