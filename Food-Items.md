@@ -12,17 +12,20 @@ _Source_ https://www.shutterstock.com/da/image-vector/green-cabbage-pixel-art-ic
 
 **chopped**<br/>
 ![chopped_image](https://github.com/user-attachments/assets/eca9bb2d-3557-4357-aaf1-ec50cbdb7d46)<br/>
-_Source:_ https://stock.adobe.com/au/images/pixel-art-lettuce-icon-vegetables-vector-sign-for-for-web-<br/>mobile-design-and-pixel-games/269812229<br/>
+_Source:_ Created by team 6, inspired by:<br/>
+https://stock.adobe.com/au/images/pixel-art-lettuce-icon-vegetables-vector-sign-for-for-web-<br/>mobile-design-and-pixel-games/269812229<br/>
 
 ### cucumber
 Cucumber is one of the ingredients which can be chopped and is used to create meals.<br/>
 **raw** <br/>
 ![raw_cucumber](https://github.com/user-attachments/assets/b24136c6-a34a-4ab7-a7f3-b3639ccdca64)<br/>
-_Source:_ https://www.istockphoto.com/vector/pixel-cucumber-vector-illustration-pixel-art-vegetable-<br/>cucumber-icon-gm1345130139-423289788<br/>
+_Source:_ 
+https://www.istockphoto.com/vector/pixel-cucumber-vector-illustration-pixel-art-vegetable-<br/>cucumber-icon-gm1345130139-423289788<br/>
 
 **chopped** <br/>
 ![chopped_cucumber](https://github.com/user-attachments/assets/45ae4cec-2ead-4f1a-be4c-9f2a3c9fbc3d)<br/>
-_Source:_ https://www.alamy.com/vector-pixel-art-cucumber-isolated-cartoon-image362520433.html<br/>
+_Source:_ Created by team 6, inspired by: <br/>
+https://www.alamy.com/vector-pixel-art-cucumber-isolated-cartoon-image362520433.html<br/>
 
 ### tomato
 Tomato is one of the ingredients which can be chopped and is used to create meals.<br/>
@@ -32,7 +35,8 @@ _Source:_ https://www.vecteezy.com/vector-art/21587303-pixel-art-illustration-to
 
 **sliced** <br/>
 ![chopped_tomato](https://github.com/user-attachments/assets/e13f7399-9e66-4bee-8742-d307d4229c86)<br/>
-_Source:_ https://pngtree.com/freepng/pixel-game-fruit-cut-tomatoes_6363035.html<br/>
+_Source:_ Created by team 6, inspired by: <br/>
+https://pngtree.com/freepng/pixel-game-fruit-cut-tomatoes_6363035.html<br/>
 
 ### strawberry
 Strawberry is one of the ingredients which can be chopped and is used to create meals.<br/>
@@ -42,7 +46,8 @@ _Source:_ https://www.megavoxels.com/learn/how-to-make-a-pixel-art-strawberry/<b
 
 **chopped**<br/>
 ![chopped_strawberry](https://github.com/user-attachments/assets/d80d7533-2501-42eb-8aac-a72ae29ca0e5)<br/>
-_Source:_ https://stock.adobe.com/images/seamless-pattern-with-8-bit-pixel-art-strawberry-uncut-cut-in-half-sliced-isolated-on-white-background-berry-print-for-menu-fabric-jam-juice-perfume-product-cosmetics-package-design/308785964<br/>
+_Source:_ Created by team 6, inspired by: <br/>
+https://stock.adobe.com/images/seamless-pattern-with-8-bit-pixel-art-strawberry-uncut-cut-in-half-sliced-isolated-on-white-background-berry-print-for-menu-fabric-jam-juice-perfume-product-cosmetics-package-design/308785964<br/>
 
 
 ### chocolate
