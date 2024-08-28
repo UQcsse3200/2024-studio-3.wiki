@@ -102,7 +102,7 @@ Calling this event - as previously outlined - will create a fresh docket and aut
 
 ## Description
 
-In order to display dockets on screen, in the class `MainGameActions` a new entity was created, and had the component `MainGameTicketDisplay` added to it. It was then immediately registered in the entity service. An event listener is then created, registering an event called "createOrder", which calls the method `onCreateOrder()`. This method then calls the `addActors()` method in the `MainGameTicketDisplay` component. The `addActors()` method then creates a new `Table` object, which contains all appropriate UI elements. The `Table` object is added to an array, alongside other important variables for updating the Docket background.
+In order to display dockets on screen, in the class `MainGameActions` a new entity was created, and had the component `MainGameTicketDisplay` added to it. It was then immediately registered in the entity service. An event listener is then created, registering an event called "createOrder", which calls the method `onCreateOrder()`. This method then calls the `addActors()` method in the `MainGameTicketDisplay` component. The `addActors()` method then creates a new `Table` object, which contains all appropriate UI elements. The `Table` object is added to an array, alongside other important variables for updating the docket background and the docket contents.
 
 ## Coding Choices
 
