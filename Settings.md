@@ -18,8 +18,8 @@ The purpose of the settings menu is to let you adjust your graphics to keep the 
 - Lowering your resolution (if running in fullscreen).
 
 ## Update Key Binds
-### UserSettings
-Default settings are defined in the Settings class
+### UserSettings 
+Default settings are defined in the Settings class.
 ```java
 public static class Settings {
     /**
@@ -39,5 +39,48 @@ public static class Settings {
     public String interact = "E";
     public String recipeNavLeft = "[";
     public String recipeNavRight = "]";
+  }
+```
+
+### SettingsMenuDisplay
+The makeSettingsTable method generates a table structure that contains the different fields on the settings page. 
+```java
+private Table makeSettingsTable() {
+    // Get current values
+    UserSettings.Settings settings = UserSettings.get();
+
+    // Create components
+    
+    //...
+
+    Label interactLabel = new Label("Interact:", skin);
+    interactText = new TextField(settings.interact, skin);
+
+    Label recipeNavLeftLabel = new Label("Recipe Navigate Left:", skin);
+    recipeNavLeftText = new TextField(settings.recipeNavLeft, skin);
+
+    Label recipleNavRightLabel = new Label("Recipe Navigate Right:", skin);
+    recipeNavRightText = new TextField(settings.recipeNavRight, skin);
+
+    // Position Components on table
+    Table table = new Table();
+
+    //...
+
+    table.row().padTop(10f);
+    table.add(interactLabel).right().padRight(15f);
+    table.add(interactText).width(30).left();
+
+    table.row().padTop(10f);
+    table.add(recipeNavLeftLabel).right().padRight(15f);
+    table.add(recipeNavLeftText).width(30).left();
+
+    table.row().padTop(10f);
+    table.add(recipleNavRightLabel).right().padRight(15f);
+    table.add(recipeNavRightText).width(30).left();
+
+    //...
+
+    return table;
   }
 ```
