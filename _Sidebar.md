@@ -40,10 +40,9 @@
 </details>
 
 <details>
-  <summary>Map/Player</summary>
+  <summary>Map Design</summary>
 
-  * [Map]()
-  * [Player]()
+  * [Map](Map-Design)
 </details>
 
 <details>
