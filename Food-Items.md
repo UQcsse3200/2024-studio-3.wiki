@@ -1,4 +1,4 @@
-#Ingredients
+# Ingredients
 acai
 lettuce 0 1 C
 raw -- https://www.shutterstock.com/da/image-vector/green-cabbage-pixel-art-icon-kale-2127640361
@@ -25,4 +25,4 @@ sliced -- https://stock.adobe.com/images/seamless-pattern-with-8-bit-pixel-art-s
 chocolate 0
 raw -- https://www.vecteezy.com/png/19040585-an-8-bit-retro-styled-pixel-art-illustration-of-chocolate
 
-#Meals
+# Meals
