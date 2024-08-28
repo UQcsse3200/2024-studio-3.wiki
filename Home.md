@@ -8,6 +8,7 @@ You can use the navigation bar on the right to find the page you're looking for.
   * [Entity Component System (ECS)](Entity-Component-System-(ECS))
   * [Entities](Entities)
   * [Components](Components)
+  * [Customers](Customers)
   * [Configuring Entities](Configuring-Entities)
   * [Events](Event-System)
 * [Service Locator](Service-Locator)
