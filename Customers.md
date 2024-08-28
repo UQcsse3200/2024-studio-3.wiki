@@ -3,6 +3,9 @@ Customers created by Team 8
 # **Description**
 Sprites from: https://deepdivegamestudio.itch.io/animalassetpack
 
+![Image 28-8-2024 at 7 47 pm](https://github.com/user-attachments/assets/c4e63e55-5629-47dc-ba6e-8647830f5525)
+
+
 
 
 # **Customer.JSON**
