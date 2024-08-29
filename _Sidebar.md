@@ -14,9 +14,9 @@
   * [Food Recipes]()
   * [Recipe](Recipe)
   * [CookingComponent](CookingComponent)
+  * [testplan](testplan)
   * [Cooking Ingredients](https://github.com/UQcsse3200/2024-studio-3/wiki/Cooking-Ingredients)
 </details>
-  * [Test Plan For](Test)
 
 <details>
   <summary>Player Actions</summary>
