@@ -8,10 +8,10 @@ The end of day screen is to provide players with a comprehensive overview of the
 
 write about code here!
 
-please add screenshot of the end of day screen!
+<img width="1277" alt="Screenshot 2024-08-29 at 11 40 18 am" src="https://github.com/user-attachments/assets/dbc9924b-2c1f-4e76-aa44-1ea69762aa7a">
 
 # **UML**
 UML diagram of EndDayDisplay
 
-<img width="476" alt="Screenshot 2024-08-29 at 11 29 18 am" src="https://github.com/user-attachments/assets/95020557-f5da-42c4-9e99-3763f39393fe">
+<img width="476" alt="Screenshot 2024-08-29 at 11 41 01 am" src="https://github.com/user-attachments/assets/6c882fd7-9ac3-4bbe-93a7-dfd563e00932">
 
