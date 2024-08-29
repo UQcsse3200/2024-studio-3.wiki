@@ -13,4 +13,5 @@ please add screenshot of the end of day screen!
 # **UML**
 UML diagram of EndDayDisplay
 
-<img width="479" alt="Screenshot 2024-08-28 at 11 48 24 pm" src="https://github.com/user-attachments/assets/e1048f96-3fec-464b-a1b4-d439eaa8cfc2">
+<img width="476" alt="Screenshot 2024-08-29 at 11 29 18 am" src="https://github.com/user-attachments/assets/95020557-f5da-42c4-9e99-3763f39393fe">
+
