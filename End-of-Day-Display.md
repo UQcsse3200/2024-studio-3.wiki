@@ -6,6 +6,8 @@ The end of day screen is to provide players with a comprehensive overview of the
 
 # **EndDayDisplay**
 
+The EndDayDisplay class is intended to display to the player their end of day summary in which a moral decision will also be made. The objective of this task is to stop the player from moving and display a screen once 'p' is pressed. This task extends UIComponent. 
+
 Key components and fields
 
 layout
