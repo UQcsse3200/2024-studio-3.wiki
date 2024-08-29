@@ -1,11 +1,11 @@
-### Test Plans
+# Test Plans
 
 ## Load recipe.json file
-# Purpose
+### Purpose
 * Ensure the recipe can be retrieved when associated ingredients are given
-# Setup
+### Setup
 * Load the recipe.json into CookingCofing.class
-# Expected Outcome
+### Expected Outcome
 * The ingredients, stations, making time, burned time should be the same as the json file 
 * When associated ingredient/s are given, the recipe that includes those ingredients should be returned. If the ingredient/s are not part of the recipe then it should return an empty list. 
 
