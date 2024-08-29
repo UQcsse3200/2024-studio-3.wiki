@@ -101,6 +101,61 @@ public boolean keyDown(int keycode) {
 
 
 
+## TooltipsDisplay
 
+The `TooltipsDisplay` component provides visual feedback to the player when they are near an interactable object. It displays a tooltip indicating the key to press and the item or object name, ensuring clear interaction cues for players.
+
+### `create()` Method
+
+Initializes the `TooltipsDisplay` component and sets up event listeners for showing and hiding the tooltip.
+
+```java
+@Override
+public void create() {
+    super.create();
+    addActors();
+    entity.getEvents().addListener("showTooltip", this::showTooltip);
+    entity.getEvents().addListener("hideTooltip", this::hideTooltip);
+}
+
+### `showTooltip(String tooltipText)` Method
+
+Displays the tooltip with the given text when the player approaches an interactable object.
+
+```java
+private void showTooltip(String tooltipText) {
+    tooltipLabel.setText(tooltipText);
+    table.setVisible(true);
+}
+```
+
+### `hideTooltip()` Method
+
+Hides the tooltip when no interactable objects are nearby.
+
+```java
+private void hideTooltip() {
+    tooltipLabel.setText("");
+    table.setVisible(false);
+}
+```
+ ### Integration with PlayerActions
+
+The tooltip is triggered in the PlayerActions component based on the player's proximity to interactable objects. When the player is near an interactable object, the tooltip is displayed.
+
+```java
+
+private void updateInteraction() {
+    interactionSensor.update();
+    Fixture interactable = interactionSensor.getClosestFixture();
+    if (interactable != null) {
+        String interactionKey = "Press E "; 
+        String itemName = "Some Item";  
+        entity.getEvents().trigger("showTooltip", interactionKey + ": " + itemName);
+    } else {
+        entity.getEvents().trigger("hideTooltip");
+    }
+}
+```
 
 
