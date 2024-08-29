@@ -12,11 +12,11 @@ In order to function, CookingComponent requires an instance of StationInventoryC
  newEntity.create();`
 
 ## Methods
-* create()
-* update()
-* addItem(item)
-* removeItem()
-* isCooking() - returns true if the station is currently cooking items
-* getCookingTime() - gets the time remaining until the recipe is cooked
-* getTargetRecipe() - gets the recipe being cooked
+* `create()`
+* `update()`
+* `addItem(item)`
+* `removeItem()`
+* `isCooking(`) - returns true if the station is currently cooking items
+* `getCookingTime()` - gets the time remaining until the recipe is cooked
+* `getTargetRecipe()` - gets the recipe being cooked
 
