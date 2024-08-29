@@ -14,7 +14,6 @@
   * [Food Recipes]()
   * [Recipe](Recipe)
   * [CookingComponent](CookingComponent)
-  * [Cooking Ingredients](Cooking Ingredients)
 </details>
 
 <details>
@@ -44,7 +43,7 @@
 <details>
   <summary>Items</summary>
 
-  * [Items]()
+  * [Items](Items)
 </details>
 
 <details>
