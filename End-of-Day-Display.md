@@ -8,35 +8,37 @@ The end of day screen is to provide players with a comprehensive overview of the
 
 The EndDayDisplay class is intended to display to the player their end of day summary in which a moral decision will also be made. The objective of this task is to stop the player from moving and display a screen once 'p' is pressed. This task extends UIComponent. 
 
-Key components and fields
+Key Components and Fields
 
-layout
+layout (Table): This is the primary layout manager for this UI component, holding and organizing all the sub-components like labels, buttons, and lists in a structured form.
 
-isVisible
+isVisible (boolean): A flag to track the visibility state of this component, used to show or hide the UI dynamically based on game events or user interactions.
 
-game
+game (MainGameScreen): A reference to the main game screen, which allows this component to interact with broader game controls like pausing and resuming the game when this display is shown or hidden.
 
-dayEndImage
+dayEndImage (Image): Holds the graphical representation for the day end, such as an image summarizing the events or achievements of the day.
 
-Methods
+Constructor
 
-EndDayDisplay(MainGameScreen): 
+EndDayDisplay(MainGameScreen game): Initializes a new instance of the EndDayDisplay with a reference to the MainGameScreen. This is crucial for integrating with the game’s main functionalities like screen management and inter-component communications.
 
-create()
+Method
 
-initializeUI()
+create(): Sets up the initial UI elements within the layout including the background, images, labels, and lists. It also configures the stage and adds the layout to it, making this component ready for display.
 
-setupInputListener()
+initializeUI(): Configures the UI components like labels for day summaries and lists for customer statuses, adds them to the layout, and sets up interactions like button clicks. It styles and organizes these elements within the layout.
 
-show()
+setupInputListener(): Adds input processing to handle user interactions, such as key presses. This is used to toggle the visibility of this UI component through specific key events.
 
-hide()
+show(): Makes the EndDayDisplay visible and pauses the game, indicating that the end-of-day summary is being displayed. This changes the isVisible state and updates the layout's visibility correspondingly.
 
-toggleVisibility()
+hide(): Hides the EndDayDisplay and resumes the game, reflecting that the gameplay is continuing after closing the day’s summary. This toggles the isVisible state and updates the layout's visibility.
 
-draw(SpriteBatch): Overridden from UIComponent
+toggleVisibility(): Toggles between showing and hiding this UI component, useful for quickly switching its visible state based on user interaction or game events.
 
-setStage(Stage): Overridden from UIComponent
+draw(SpriteBatch batch): A method that would handle the drawing of this component if manual drawing was needed. In this setup, drawing is delegated to the stage, so this method might simply ensure integration into the rendering pipeline.
+
+setStage(Stage stage): Overridden to set the stage for this component, which could be used for testing or when changing the stage context in which this component operates.
 
 <img width="1277" alt="Screenshot 2024-08-29 at 11 40 18 am" src="https://github.com/user-attachments/assets/dbc9924b-2c1f-4e76-aa44-1ea69762aa7a">
 
