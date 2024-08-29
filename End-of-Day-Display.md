@@ -6,6 +6,35 @@ The end of day screen is to provide players with a comprehensive overview of the
 
 # **EndDayDisplay**
 
+Key components and fields
+
+layout
+
+isVisible
+
+game
+
+dayEndImage
+
+Methods
+
+EndDayDisplay(MainGameScreen): 
+
+create()
+
+initializeUI()
+
+setupInputListener()
+
+show()
+
+hide()
+
+toggleVisibility()
+
+draw(SpriteBatch): Overridden from UIComponent
+
+setStage(Stage): Overridden from UIComponent
 
 <img width="1277" alt="Screenshot 2024-08-29 at 11 40 18 am" src="https://github.com/user-attachments/assets/dbc9924b-2c1f-4e76-aa44-1ea69762aa7a">
 
