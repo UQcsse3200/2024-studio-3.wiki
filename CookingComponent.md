@@ -25,3 +25,12 @@ In order to function, CookingComponent requires an instance of StationInventoryC
 * `getCookingTime()` - gets the time remaining until the recipe is cooked
 * `getTargetRecipe()` - gets the recipe being cooked
 
+## Attributes
+| Attribute            | Type                        | Description                                                               |
+|----------------------|-----------------------------|---------------------------------------------------------------------------|
+| `inventoryComponent` | `StationInventoryComponent` | Tracks the `StationInventoryComponent` attached to this component’s entity. |
+| `gameTime`           | `GameTime`                  | Used for timing.                                                          |
+| `cookingTime`        | `long`                      | The time (in seconds) remaining until the recipe is cooked.                |
+| `isCooking`          | `boolean`                   | A flag to tell whether the station is currently cooking food or not.       |
+| `targetRecipe`       | `String`                    | The name of the dish to be made once cooking is complete.                  |
+
