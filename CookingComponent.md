@@ -34,3 +34,10 @@ In order to function, CookingComponent requires an instance of StationInventoryC
 | `isCooking`          | `boolean`                   | A flag to tell whether the station is currently cooking food or not.       |
 | `targetRecipe`       | `String`                    | The name of the dish to be made once cooking is complete.                  |
 
+## Events
+CookingComponent uses the same event names as StationItemHandlerComponent for adding and removing items from the station respectively. This is so that calling either event triggers the respective method in both components.
+
+## Timing
+A countdown timer system was used so that the remaining cooking time can be accessed publicly for future use - eg a UI progress bar or for tracking how cooked each item is.
+
+
