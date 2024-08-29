@@ -12,7 +12,7 @@
   <summary>Food Recipes</summary>
 
   * [Food Recipes]()
-  * [Recipe] (Recipe)
+  * [Recipe](Recipe)
 </details>
 
 <details>
