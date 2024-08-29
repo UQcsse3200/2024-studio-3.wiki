@@ -40,6 +40,6 @@ CookingComponent uses the same event names as StationItemHandlerComponent for ad
 ## Timing
 A countdown timer system was used so that the remaining cooking time can be accessed publicly for future use - eg a UI progress bar or for tracking how cooked each item is.
 
-## UML
+## UML Class Diagram
 ![image](https://github.com/user-attachments/assets/bc734fc7-7c6a-428c-b006-d00d89fb7edb)
 
