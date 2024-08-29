@@ -33,7 +33,7 @@ Tomato is one of the ingredients which can be chopped and is used to create meal
 ![raw_tomato](https://github.com/user-attachments/assets/e50cf1fc-c4dc-461a-be42-64729881b445) <br/>
 _Source:_ https://www.vecteezy.com/vector-art/21587303-pixel-art-illustration-tomato-pixelated-tomato-red-tomato-pixelated-for-the-pixel-art-game-and-icon-for-website-and-video-game-old-school-retro<br/>
 
-**sliced** <br/>
+**chopped** <br/>
 ![chopped_tomato](https://github.com/user-attachments/assets/e13f7399-9e66-4bee-8742-d307d4229c86)<br/>
 _Source:_ Created by team 6, inspired by: <br/>
 https://pngtree.com/freepng/pixel-game-fruit-cut-tomatoes_6363035.html<br/>
@@ -85,7 +85,50 @@ _Source:_ https://www.vectorstock.com/royalty-free-vector/pixel-raw-meat-isolate
 ![cooked_fish](https://github.com/user-attachments/assets/16a14cc1-b951-4c20-884c-3b819ac7bd59)<br/>
 _Source:_ https://www.vecteezy.com/vector-art/23330805-fried-fish-in-pixel-art-style<br/>
 
+### acai
+
+
+**raw**<br/>
+![raw_acai](https://github.com/user-attachments/assets/481e2def-ee72-4f54-bd51-81fa90a328d9)<br/>
+_Source:_ https://www.vectorstock.com/royalty-free-vector/pixel-raw-meat-isolated-vector-38080351<br/>
+
+
+**chopped**<br/>
+![chopped_acai](https://github.com/user-attachments/assets/e0c19ce6-f423-4527-963b-760b84a53630)
+_Source:_ https://www.freepik.com/premium-vector/pixel-art-bowl-with-acai-brazilian-food-vector-icon-8bit-game-white-background_35493646.htm<br/>
+
+### banana
+
+**raw**<br/>
+![raw_banana](https://github.com/user-attachments/assets/1bf16cc6-4cdf-448d-bb17-13120f308f29)
+_Source:_ https://www.megavoxels.com/learn/how-to-make-a-pixel-art-banana/
+
+
+**chopped**<br/>
+![chopped_banana](https://github.com/user-attachments/assets/a9bef657-b0a5-4e3f-b49e-230b2ecc0477)
+_Source:_ Team 6
+
 
 
 ## Meals
 Each meal is initialised in `MealComponent` which extends `ItemComponent` and provides unique variables for the meal type items. The current meals are as follows:
+
+### Fruit Salad
+![fruit_salad](https://github.com/user-attachments/assets/b06d2b96-0b83-48ef-8c2c-c98b3da87498)<br/>
+_Source:_ https://au.pinterest.com/pin/fruit-salad--666814288574232575/<br/>
+
+### Acai Bowl
+![acai_bowl](https://github.com/user-attachments/assets/5fb36696-9010-4ddf-9808-8c188531cdae)<br/>
+_Source:_ https://www.freepik.com/premium-vector/pixel-art-bowl-with-acai-brazilian-food-vector-icon-8bit-game-white-background_35493646.htm<br/>
+
+### Salad
+![salad](https://github.com/user-attachments/assets/3749b9c3-6fa1-4a68-8922-8e7a80d92a7e)<br/>
+_Source:_ https://www.alamy.com/vector-pixel-art-mix-salad-isolated-cartoon-image362292890.html<br/>
+
+### Steak Meal
+![steak_meal](https://github.com/user-attachments/assets/af782270-ff80-4a93-99ea-c0dcb51d8b2e)
+_Source:_ https://www.alamy.com/vector-pixel-art-steak-isolated-image360548322.html
+
+### Banana Split
+![banana_split](https://github.com/user-attachments/assets/74e1c8e4-a0dd-4b18-bc5f-333ef544c61f)
+_Source:_ https://www.redbubble.com/i/sticker/Pixel-Banana-split-ice-cream-pixel-food-art-by-LittleFoodShop/146978062.EJUG5
