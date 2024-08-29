@@ -16,7 +16,7 @@
   * [CookingComponent](CookingComponent)
   * [Cooking Ingredients](https://github.com/UQcsse3200/2024-studio-3/wiki/Cooking-Ingredients)
   * [Test plan for json file](load-recipe.json)
-  * [Test plan for getting recipe](Test Plan For GetRecipe)
+  * [Test plan for getting recipe](Test Plan for getRecipe)
 </details>
 
 <details>
