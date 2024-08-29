@@ -129,6 +129,7 @@ The GameTime class is responsible for managing the in-game time, tracking how lo
 - The StationItemHandlerComponent acts as the bridge between game stations and these components, triggering the appropriate actions based on the station type and item provided.
 - ChopIngredientConfig and CookIngredientConfig provide the necessary configurations for chopping and cooking times, ensuring that the ingredients are processed according to their specific properties as defined in IngredientsChopTimes.json and ingredientCookTimes.json.
 
+![UML_Cooking_Ingredients](https://github.com/user-attachments/assets/20556cb3-d844-474b-9c3d-209d4b49d592)
 
 
 
