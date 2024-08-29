@@ -14,7 +14,7 @@
   * [Food Recipes]()
   * [Recipe](Recipe)
   * [CookingComponent](CookingComponent)
-  * [Cooking Ingredients](Cooking Ingredients)
+  * [Cooking Ingredients](https://github.com/UQcsse3200/2024-studio-3/wiki/Cooking-Ingredients)
 </details>
 
 <details>
