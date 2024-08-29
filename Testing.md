@@ -1,5 +1,4 @@
-# Test Plan for PathFollowTask
-## Dependencies
+# Dependencies
 * `PathFollowTask`: The test's primary class.
 * `GameTime`: A service that mimics and controls the time of the game.
 * `AITaskComponent`, `Entity`, `PhysicsMovementComponent`: These components simulate in-game entities and their behaviors.
@@ -7,7 +6,7 @@
 * `ServiceLocator`: Registers services used in the game to isolate the class being tested.
 * `GameExtension`, `MockitoExtension`: These are JUnit extensions that allow for game-specific configuration and Mockito functionality.
 
-## Implementation
+# Implementation
 The `shouldTriggerEvent()` method contains the main logic of the test. This function is in charge of confirming that the PathFollowTask initiates the "wanderStart" event:
 
 * Target Position Setup: The target position (5, 5) is represented by a Vector2 object that is generated. The PathFollowTask is initialized using this position.
