@@ -77,6 +77,7 @@ The `PathFollowTask` uses a number of methods that defines it's functionality.
 UML of customer spawning onto map 
 
 <img width="611" alt="Screenshot 2024-08-28 at 9 36 07 pm" src="https://github.com/user-attachments/assets/6eecccd9-3566-4ef8-a142-4803b43e6575">
+<img width="503" alt="Screenshot 2024-08-29 at 11 41 37 am" src="https://github.com/user-attachments/assets/dc9b8136-7e7d-4620-98ce-38c42d128d70">
 
 
 
@@ -85,5 +86,6 @@ UML of which customers are spawned and movement of customer
 <img width="968" alt="Screenshot 2024-08-28 at 9 36 50 pm" src="https://github.com/user-attachments/assets/4f63c202-0d7a-43e1-a620-2b4658dfda3b">
 
 
+<img width="971" alt="Screenshot 2024-08-29 at 11 41 53 am" src="https://github.com/user-attachments/assets/2b9a551b-0ec5-4a72-a930-994b9c8deeab">
 
 
