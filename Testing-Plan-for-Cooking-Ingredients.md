@@ -8,7 +8,7 @@
 - Ensure ingredient becomes burnt if 15 seconds pass after the cook time.
 - Ensure that stop cooking working properly.
 
-## What was'nt tested:
+## What wasn't tested:
 - Specific calculations and edge cases for the `cookEndTime` calculation in `CookIngredientComponent.cookIngredient()` method based on different station types and/or different station states weren't tested. It only tested based on a "NORMAL" station state and the station type set to "COOK_TOP" (CookIngredientComponent.cookIngredient(station_station="NORMAL", oven_multiplier=1)
 
 ## Setup
