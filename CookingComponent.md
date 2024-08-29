@@ -4,7 +4,7 @@ The CookingComponent class is an integral part of the cooking functionality of t
 ## Initialising the Component
 In order to function, CookingComponent requires an instance of StationInventoryComponent to be attached to the same entity.
 
-`newEntity = new Entity();
+ `newEntity = new Entity();
  inventoryComponent = new StationInventoryComponent();
  newEntity.addComponent(inventoryComponent);
  cookingComponent = new CookingComponent();
