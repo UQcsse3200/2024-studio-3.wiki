@@ -13,6 +13,7 @@ In order to function, CookingComponent requires an instance of StationInventoryC
 `cookingComponent = new CookingComponent();`
 
 `newEntity.addComponent(cookingComponent);`
+
 `newEntity.create();`
 
 ## Methods
