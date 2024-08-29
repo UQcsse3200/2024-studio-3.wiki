@@ -18,6 +18,8 @@
   * [Test plan for json file](load-recipe.json)
   * [Test plan for getting recipe](GetRecipe)
   * [Test plan for CookingComponent](CookingComponenttest)
+  * [Test plan for Cooking Ingredient]
+
 </details>
 
 <details>
