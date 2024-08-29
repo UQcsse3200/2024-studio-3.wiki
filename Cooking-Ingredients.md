@@ -27,9 +27,21 @@ The CookIngredientComponent is responsible for managing the entire cooking proce
 ### Key Methods: 
 
 - create(): Initializes the CookIngredientComponent when the game entity is created. This method sets up the necessary event listeners that respond to in-game events, such as starting or stopping the cooking process.
-![alt text](http://url/to/img.png)
-- update(): This method is called every frame to check the current state of the cooking process. It calculates the elapsed time since the cooking started using GameTime, and updates the ingredient's state accordingly. If the cooking time has passed, the ingredient's state is updated to "cooked". If additional time passes, the ingredient may be marked as "burnt".
-- cookIngredient(String stationState, int oven_multiplier): This method initiates the cooking process for the ingredient. It calculates the cookEndTime by adding the ingredient’s cooking duration to the current time, factoring in the stationState (e.g., "HOT", "NORMAL", "WARM") and the oven_multiplier if the cooking is being done in an oven. For example, a "HOT" station with a higher oven multiplier will cook the ingredient faster.
+ <br><br>
+![create()](https://github.com/user-attachments/assets/b85cff1b-d310-4ad4-928e-5db7e4e58dfb)
+<br><br>
+
+- update(): This method is called every frame to check the current state of the cooking process. It calculates the elapsed time since the cooking started using GameTime, and updates the ingredient's state accordingly. If the cooking time has passed, the ingredient's state is updated to "cooked". If additional time passes, the ingredient may be marked as "burnt".<br><br>
+![ci_update()](https://github.com/user-attachments/assets/9ca556a4-e397-4996-b526-8926a908ccbe)<br><br>
+
+
+- cookIngredient(String stationState, int oven_multiplier): This method initiates the cooking process for the ingredient. It calculates the cookEndTime by adding the ingredient’s cooking duration to the current time, factoring in the stationState (e.g., "HOT", "NORMAL", "WARM") and the oven_multiplier if the cooking is being done in an oven. For example, a "HOT" station with a higher oven multiplier will cook the ingredient faster.<br><br>
+![CookIngredient()](https://github.com/user-attachments/assets/14a0071a-57c5-43ee-854f-e718d67ddfcc)
+<br><br>
+
+- stopCookingIngredient(): Stops the cooking process by setting the isCooking flag to false. This method is typically called when the ingredient is removed from the cooking station or when the cooking is manually stopped.
+
+
 - getIsCooking(): boolean: Returns the current status of the cooking process. It checks whether the ingredient is still being cooked or if the process has been stopped.
 <br><br>
 
@@ -50,9 +62,17 @@ Similar to the CookIngredientComponent, ChopIngredientComponent is a crucial com
 
 ### Key Methods
 
-- create(): This method is called when the ChopIngredientComponent is first initialized as part of the entity's creation process. It sets up the necessary event listeners that will respond to in-game events, such as when an ingredient is placed on a chopping station or when chopping should start or stop. The create() method ensures that the component is properly integrated into the game’s event system.
-- update(): The update() method is called every frame to monitor the chopping process. It checks whether the current game time has reached or exceeded the chopEndTime. If the chopping time has been met, the method triggers the chopItem() function on the IngredientComponent, changing the ingredient's state to "chopped." This method is critical for ensuring that the chopping process is accurately timed and that the ingredient's state is updated as soon as the chopping is complete.
-- chopIngredient(): This method begins the chopping process for the ingredient. It calculates the chopEndTime based on the current time provided by the GameTime class and the chopping duration specified for the ingredient. The duration is usually retrieved from the ChopIngredientConfig, which holds the chopping times for different ingredients. Once the chopEndTime is set, the isChopping flag is set to true, and the update() method takes over to monitor the process.
+- create(): This method is called when the ChopIngredientComponent is first initialized as part of the entity's creation process. It sets up the necessary event listeners that will respond to in-game events, such as when an ingredient is placed on a chopping station or when chopping should start or stop. The create() method ensures that the component is properly integrated into the game’s event system.<br><br>
+![chop_create()](https://github.com/user-attachments/assets/a80ec5cf-c58c-4816-8c3c-84a1492ffbf7)<br><br>
+
+- update(): The update() method is called every frame to monitor the chopping process. It checks whether the current game time has reached or exceeded the chopEndTime. If the chopping time has been met, the method triggers the chopItem() function on the IngredientComponent, changing the ingredient's state to "chopped." This method is critical for ensuring that the chopping process is accurately timed and that the ingredient's state is updated as soon as the chopping is complete.<br><br>
+![chop_update()](https://github.com/user-attachments/assets/7b0dc7f7-24b9-4735-a02d-18545c9678a5)<br><br>
+
+
+- chopIngredient(): This method begins the chopping process for the ingredient. It calculates the chopEndTime based on the current time provided by the GameTime class and the chopping duration specified for the ingredient. The duration is usually retrieved from the ChopIngredientConfig, which holds the chopping times for different ingredients. Once the chopEndTime is set, the isChopping flag is set to true, and the update() method takes over to monitor the process.<br><br>
+![chopIngredient()](https://github.com/user-attachments/assets/d3ff44d2-f807-4759-8d63-68140760d042)<br><br>
+
+
 - stopChoppingIngredient(): This method halts the chopping process by setting the isChopping flag to false. It is typically invoked when the ingredient is removed from the chopping station before the process is complete or when chopping is manually stopped. By stopping the chopping process, this method ensures that the ingredient's state remains unchanged if it is not fully chopped.
 <br><br>
 
@@ -60,7 +80,7 @@ Similar to the CookIngredientComponent, ChopIngredientComponent is a crucial com
 
 ### Description
 
-This configuration class defines the chopping times for various ingredients. The times are stored in a JSON file (IngredientsChopTimes.json) and are loaded into the game to determine how long each ingredient needs to be chopped.
+This configuration class defines the chopping times for various ingredients. The times are stored in a JSON file (IngredientsChopTimes.json) and are loaded into the game to determine how long each ingredient needs to be chopped. 
 <br><br>
 
 ### Key Attributes
@@ -124,6 +144,11 @@ The StationItemHandlerComponent facilitates the interaction between game station
 - Triggers chopIngredient() in ChopIngredientComponent for the CUTTING_BOARD station.
 - Manages the addition and removal of items from stations.
 <br><br>
+![giveItem()](https://github.com/user-attachments/assets/88e5ba93-6d40-414d-8635-7287dc199ad5)
+<br><br>
+![takeItem()](https://github.com/user-attachments/assets/09f58ba9-1233-4d10-bb85-029f5e7334c7)
+<br><br>
+
 
 ## IngredientComponent
 
