@@ -65,6 +65,7 @@
   * [Customers](Customers)
   * [Customer Config](Customer-Config)
   * [Customer Component](Customer-Component)
+  * [Testing](Testing)
 
 </details>
 
