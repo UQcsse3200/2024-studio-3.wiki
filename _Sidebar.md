@@ -44,6 +44,7 @@
   <summary>Stations</summary>
 
   * [Stations](Stations)
+  * [Fire Extinguisher](Fire-Extinguisher)
 </details>
 
 <details>
