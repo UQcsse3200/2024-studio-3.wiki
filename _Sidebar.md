@@ -25,7 +25,7 @@
 <details>
   <summary>Level System</summary>
 
-*[Level System Overview](Level-System-Overview)
+  * [Level System Overview](Level-System-Overview)
 </details>
 
 <details>
