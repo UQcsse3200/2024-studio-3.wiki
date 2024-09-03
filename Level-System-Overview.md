@@ -30,7 +30,7 @@ Speaking of, here is the `toggleNowSpawning()` method
 
 ![image](https://github.com/user-attachments/assets/7b902e3e-bddd-4f87-a75f-2e7c5fd68fbb)
 
-Now the reason why I use a `Component` in the first place is because the `Entity` class has a very nice method which is create for asynchronous code which can be called constantly (I didn't know about `scheduledEvents`)
+Now the reason why I use a `Component` in the first place is because the `Entity` class has a very nice method which is `update()` for asynchronous code which can be called constantly (I didn't know about `scheduledEvents`)
 
 ![image](https://github.com/user-attachments/assets/d02e8d85-fc23-4d28-8e76-4f6c16274acc)
 
