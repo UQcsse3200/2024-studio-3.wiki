@@ -2,6 +2,8 @@
 
 # Coding Overview
 
+## NOTE: The spawning stuff is temporary for now, until proper customer spawning code is provided
+
 So we got `LevelService`, which has some private variables and public methods
 
 Below is the constructor for the LevelService, which initialise some private variables, and most importantly registers some listeners.
