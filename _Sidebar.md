@@ -57,6 +57,7 @@
   <summary>Items</summary>
 
   * [Items](Items)
+  * [PlateComponent](PlateComponent)
   * [ItemComponent Tests](Test-Plan-for-Item-Component)
   * [InventoryComponent Tests](Test-Plan-for-ItemFactory-Component)
   * [MealComponent Tests](Test-Plan-for-MealComponent)
