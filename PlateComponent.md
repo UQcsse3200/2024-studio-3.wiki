@@ -40,11 +40,7 @@ Here and there will update soon
 
 Here and there will update soon
 
-## Introduction
-
-Here and there will update soon
-
-### Inspiration and Theory
+## Inspiration and Theory
 
 Here and there will update soon
 - Papas Pizzeria && Overcooked
