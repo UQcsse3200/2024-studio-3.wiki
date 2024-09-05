@@ -48,5 +48,13 @@ Here and there will update soon
 
 ## Inspiration and Theory
 
+The design of the PlateComponent is inspired by the game Overcooked, where players must wash, serve and work around the limit of the plates. Plates are interactable in Overcooked.
+
+The PlateComponent follows the ECS pattern, where behavior is defined by components attached to entities. This decouples functionality and allows for flexible and reusable game mechanics.
+
+The plate’s state transitions between DIRTY, CLEAN, IN_USE, and BEING_WASHED, each state triggering different interactions and constraints.
+
+The PlateComponent also uses GameTime via ServiceLocator for some tasks such as washing duration;
+
 Here and there will update soon
 - Papas Pizzeria && Overcooked
