@@ -18,7 +18,13 @@
 >
 
 # Introduction
-All about PlatesComponent
+The PlateComponent is a core game component designed to manage the behavior of plates within the game environment, inspired by mechanics from games like Overcooked. This component allows plates to be picked up, washed, and used to hold items, mimicking Overcook plates behavior. The PlateComponent is interactable.
+
+Key functionalities include:
+
+	•	Handling the state of the plate (clean, dirty, in use, being washed).
+	•	Managing the addition and removal of items on the plate.
+	•	Integrating time-based actions like washing with the game’s GameTime service.
 
 Here and there will update soon
 
