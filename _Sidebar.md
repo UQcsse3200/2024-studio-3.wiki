@@ -87,6 +87,13 @@
   * [End of Day Display](End-of-Day-Display)
 </details>
 
+<details>
+  <summary>Moral System</summary>
+
+  * [Moral System](Moral-System)
+</details>
+
+
 
 
 ## Game
