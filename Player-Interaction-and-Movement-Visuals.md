@@ -1,11 +1,11 @@
 This wiki will outline the design decisions involved with the visualisation of the player movement and interactions. 
 
-- [1. SECTION1](https://github.com/UQcsse3200/2024-studio-3/wiki/Player-Interaction-and-Movement-Visuals/#redesigning-the-player-model)
-- [2. SECTION2](https://github.com/UQcsse3200/2024-studio-3/wiki/Player-Interaction-and-Movement-Visuals/#rendering-item-holding)
+- [1. Redesigning the player model](https://github.com/UQcsse3200/2024-studio-3/wiki/Player-Interaction-and-Movement-Visuals/#redesigning-the-player-model)
+- [2. Rendering item holding](https://github.com/UQcsse3200/2024-studio-3/wiki/Player-Interaction-and-Movement-Visuals/#rendering-item-holding)
 
 
-#Redesigning the player model
-##Overview
+# Redesigning the player model
+## Overview
 - Redesign the current sprite
 - Redraw the sprite in each moving motion
 
