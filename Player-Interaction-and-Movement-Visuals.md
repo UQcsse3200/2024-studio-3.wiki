@@ -33,6 +33,7 @@ The new sprite model will use an atlas style function to run through the image a
 ## Overview
 - Drawing the sprite holding each item in a certain manner
 - The decisions made to draw the sprite holding it in this manner
+- What items will be rendered on the player
 
 ### Option 1
 Show image of sprite holding it in front
@@ -40,4 +41,45 @@ Show image of sprite holding it in front
 ### Option 2
 Show image of sprite holding it on top of head
 
+List of items that will be drawn/rendered on top of the sprite:
+Ingredients:
+Acai
+Raw
+Chopped
+Beef
+Raw
+Cooked
+Burnt
+Banana
+Raw
+Chopped
+Lettuce
+Raw
+Chopped
+Cucumber
+Raw
+Chopped
+Tomato
+Raw
+Chopped
+Strawberry
+Raw
+Chopped
+Chocolate
+Raw
+Chopped
+Fish
+Raw
+Cooked
+
+Meals:
+Acai Bowl
+Banana Split
+Fruit Salad
+Salad
+Steak
+
+Other Items:
+Fire Extinguisher
+Plates (Empty)
 
