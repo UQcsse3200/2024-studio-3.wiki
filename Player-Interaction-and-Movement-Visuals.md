@@ -11,6 +11,7 @@ This wiki will outline the design decisions involved with the implementation of 
 - Choosing what size to render the sprite as
 
 Image of the new sprite
+
 ![image](https://github.com/user-attachments/assets/5dd2939b-aebf-49ba-a1dc-d38395cdb9a8)
 
 Talk about what height we chose the sprite to be
