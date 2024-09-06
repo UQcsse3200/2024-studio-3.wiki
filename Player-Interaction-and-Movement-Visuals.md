@@ -14,7 +14,7 @@ How the image will be uploaded to the game:
 
 The new sprite model will use an atlas style function to run through the image and identify each 32x32 sprite within the image.
 
-#Rendering item holding
-##Overview
+# Rendering item holding
+## Overview
 - Drawing the sprite holding each item in a certain manner
 
