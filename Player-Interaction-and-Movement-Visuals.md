@@ -34,10 +34,10 @@ The new sprite model will use an atlas style function to run through the image a
 - Drawing the sprite holding each item in a certain manner
 - The decisions made to draw the sprite holding it in this manner
 
-# Option 1
+### Option 1
 Show image of sprite holding it in front
 
-# Option 2
+### Option 2
 Show image of sprite holding it on top of head
 
 
