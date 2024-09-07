@@ -8,6 +8,8 @@ The Level System is mostly the combination of a
 
 ## NOTE: The spawning stuff is temporary for now, until proper customer spawning code is provided
 
+## Summary
+
 So we got `LevelService`, which has some private variables and public methods
 
 Below is the constructor for the LevelService, which initialise some private variables, and most importantly registers some listeners.
