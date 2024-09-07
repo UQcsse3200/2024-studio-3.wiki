@@ -1,5 +1,15 @@
 # Table of Contents
 
+>[Introduction](#Introduction)
+>
+>[Coding Overview](#Coding-Overview)
+>
+>&nbsp;&nbsp;&nbsp;[Summary](#summary)
+>
+>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Rationale](#rationale)
+>
+>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Implementation Summary](#implementation-summary)
+
 # Introduction
 
 The Level System is what defines the number of customers spawning depending on the level, and how 'difficult' each level should be - with 'difficulty' being defined as the number of interactions required to successfully get through the day, meaning levels with a 'higher difficulty' require more interactions in order for the player to get complete the day.
