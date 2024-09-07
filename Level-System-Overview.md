@@ -15,6 +15,8 @@
 >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Accessing LevelService](#accessing-levelservice)
 >
 >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Accessing the EventHandler](#accessing-the-eventhandler)
+>
+>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Triggering a New Level](#triggering-a-new-level)
 
 # Introduction
 
@@ -106,6 +108,17 @@ In order to access the `EventHandler`, use `.getEvents();`, which returns the `E
 EventHandler eventHandler = levelService.getEvents();
 eventHandler.addListener("exampleEvent", this::exampleMethod);
 eventHandler.trigger("exampleEvent");
+```
+
+#### Triggering a new level
+
+As previously outlined, in order to go to a new level, the event `startLevel` must be triggered. To trigger this event, an integer between 0 and 10 (inclusive) must be parsed. This event requires the existence of an `Entity` with the `LevelComponent` added to it, otherwise, no event will be triggered.
+
+<ins>Example:</ins>
+
+```
+Entity spawnController = LevelFactory.createSpawnControllerEntity();
+eventHandler.trigger("startLevel", 1);
 ```
 
 [To Top](#table-of-contents)
