@@ -9,6 +9,8 @@
 >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Rationale](#rationale)
 >
 >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Implementation Summary](#implementation-summary)
+>
+>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Usage Summary](#usage-summary)
 
 # Introduction
 
@@ -28,7 +30,9 @@ The `LevelComponent` when added to an `Entity` makes it (the `Entity`) act as a 
 
 ### Rationale
 
-In order to make a spawn controller, it was decided the best course of action would be to create a class that extends `Component`, as the `update()` method could be overwritten, which, when an instance of `LevelComponent` is added to an `Entity`, allows for easy asynchronous checks due to the `EntityService`. To be completely honest, I also had no other ideas of what possibly I could do and I had no idea about scheduling events. Oh well. 
+In order to make a spawn controller, it was decided the best course of action would be to create a class that extends `Component`, as the `update()` method could be overwritten, which, when an instance of `LevelComponent` is added to an `Entity`, allows for easy asynchronous checks due to the `EntityService`. To be completely honest, I also had no other ideas of what possibly I could do and I had no idea about scheduling events. Oh well. Additionally, using a `Component` allowed for a factory design pattern to be used to instantiate a "spawning controller `Entity`."
+
+Creating a new type of service for use with the `ServiceLocator` was done because it is a very robust and preexisting method of global access, with several other services already being implemented for similar purposes.
 
 ### Implementation Summary
 
@@ -68,4 +72,27 @@ And this is what the `spawnCustomer()` method looks like, again, in the `ForestG
 
 ![image](https://github.com/user-attachments/assets/01b085c4-0449-4f55-ba02-4f603a43c279)
 
+### Usage Summary
+
+#### Accessing LevelService
+
+In order to access the `LevelService` then `ServiceLocator.getLevelService();` must be used, which returns the `LevelService`.
+
+<ins>Example:</ins>
+
+```
+LevelService levelService = ServiceLocator.getLevelService();
+```
+
+#### Accessing the EventHandler
+
+In order to access the `EventHandler`, use `.getEvents();`, which returns the `EventHandler` stored in `LevelService`. When accessed, the `EventHandler` has the standard methods, most importantly, `trigger()` and `addListener()`.
+
+<ins>Example:</ins>
+
+```
+EventHandler eventHandler = levelService.getEvents();
+eventHandler.addListener("exampleEvent", this::exampleMethod);
+eventHandler.trigger("exampleEvent");
+```
 
