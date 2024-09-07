@@ -2,7 +2,9 @@
 
 # Introduction
 
-The Level System is mostly the combination of a 
+The Level System is what defines the number of customers spawning depending on the level, and how 'difficult' each level should be - with 'difficulty' being defined as the number of interactions required to successfully get through the day, meaning levels with a 'higher difficulty' require more interactions in order for the player to get complete the day.
+
+The back-end of the Level System is comprised of two parts, a `LevelService` and a `LevelComponent`. The `LevelService` acts as a way of globally handling and tracking events related to levels - mainly for triggering them. The `LevelComponent` acts as sort of spawn controller which is added to an `Entity` in order to control when and what customers are spawned on screen. 
 
 # Coding Overview
 
