@@ -11,6 +11,10 @@
 >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Implementation Summary](#implementation-summary)
 >
 >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Usage Summary](#usage-summary)
+>
+>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Accessing LevelService](#accessing-levelservice)
+>
+>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Accessing the EventHandler](#accessing-the-eventhandler)
 
 # Introduction
 
