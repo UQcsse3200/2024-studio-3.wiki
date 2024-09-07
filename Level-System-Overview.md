@@ -12,7 +12,9 @@ The back-end of the Level System is comprised of two parts, a `LevelService` and
 
 ## Summary
 
-So we got `LevelService`, which has some private variables and public methods
+The Level System as a whole consists of two separate classes, `LevelService` and `LevelComponent`. The `LevelService` acts as a globally accessible service which can be registered to the `ServiceLocator` and allows for the control - triggering a levels spawning pattern and other related events - and tracking of various level related variables - e.g. what the current level is. This is done by having `LevelService` store an `EventHandler` as well as several private variables and methods. The two most important events that the `EventHandler` has listeners for is the `startLevel` and `startSpawning` events. The `startLevel` event calls the `levelControl()` method in the registered `LevelService` object. When `levelControl()` is called, it calculates what the spawn cap of the level should be, and then triggers the `startSpawning` event, which is parsed the spawn cap variable. The `startSpawning` event is related heavily to the `LevelComponent` class. 
+
+The `LevelComponent` when added to an `Entity` makes it (the `Entity`) act as a spawn controller, controlling when customers spawn on screen and which customer spawns on screen. When the `startSpawning` event is triggered, the method `initSpawning()` is called. When called, this method 
 
 ### Implementation Summary
 
