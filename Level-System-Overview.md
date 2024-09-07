@@ -14,6 +14,8 @@ The back-end of the Level System is comprised of two parts, a `LevelService` and
 
 So we got `LevelService`, which has some private variables and public methods
 
+### Implementation Summary
+
 Below is the constructor for the LevelService, which initialise some private variables, and most importantly registers some listeners.
 
 ![image](https://github.com/user-attachments/assets/16bd87f3-b280-4a55-aae0-2bd6ce53fc78)
