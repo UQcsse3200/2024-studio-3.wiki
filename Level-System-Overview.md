@@ -20,7 +20,9 @@
 
 The Level System is what defines the number of customers spawning depending on the level, and how 'difficult' each level should be - with 'difficulty' being defined as the number of interactions required to successfully get through the day, meaning levels with a 'higher difficulty' require more interactions in order for the player to get complete the day.
 
-The back-end of the Level System is comprised of two parts, a `LevelService` and a `LevelComponent`. The `LevelService` acts as a way of globally handling and tracking events related to levels - mainly for triggering them. The `LevelComponent` acts as sort of spawn controller which is added to an `Entity` in order to control when and what customers are spawned on screen. 
+The back-end of the Level System is comprised of two parts, a `LevelService` and a `LevelComponent`. The `LevelService` acts as a way of globally handling and tracking events related to levels - mainly for triggering them. The `LevelComponent` acts as sort of spawn controller which is added to an `Entity` in order to control when and what customers are spawned on screen.
+
+[To Top](#table-of-contents)
 
 # Coding Overview
 
@@ -32,11 +34,15 @@ The Level System as a whole consists of two separate classes, `LevelService` and
 
 The `LevelComponent` when added to an `Entity` makes it (the `Entity`) act as a spawn controller, controlling when customers spawn on screen and which customer spawns on screen. When the `startSpawning` event is triggered, the method `initSpawning()` is called. When called, this method ensures that all private variables in the `LevelComponent` object are set to default values and then calls a method called `toggleNowSpawning()`. When this method is called, a check present in the `update()` method now passes, which then allows for customers to be spawned. When customer spawning is allowed, a check is done to see if it has been three seconds since the last customer spawned, if another customer can be spawned (the spawn cap has not been reached yet) and if another customer can join the line up. If all of these conditions are true, then another customer is spawned. When the spawn cap is reached, then `toggleNowSpawning()` is called again, preventing anymore customer spawning from occurring.
 
+[To Top](#table-of-contents)
+
 ### Rationale
 
 In order to make a spawn controller, it was decided the best course of action would be to create a class that extends `Component`, as the `update()` method could be overwritten, which, when an instance of `LevelComponent` is added to an `Entity`, allows for easy asynchronous checks due to the `EntityService`. To be completely honest, I also had no other ideas of what possibly I could do and I had no idea about scheduling events. Oh well. Additionally, using a `Component` allowed for a factory design pattern to be used to instantiate a "spawning controller `Entity`."
 
 Creating a new type of service for use with the `ServiceLocator` was done because it is a very robust and preexisting method of global access, with several other services already being implemented for similar purposes.
+
+[To Top](#table-of-contents)
 
 ### Implementation Summary
 
@@ -76,6 +82,8 @@ And this is what the `spawnCustomer()` method looks like, again, in the `ForestG
 
 ![image](https://github.com/user-attachments/assets/01b085c4-0449-4f55-ba02-4f603a43c279)
 
+[To Top](#table-of-contents)
+
 ### Usage Summary
 
 #### Accessing LevelService
@@ -100,3 +108,4 @@ eventHandler.addListener("exampleEvent", this::exampleMethod);
 eventHandler.trigger("exampleEvent");
 ```
 
+[To Top](#table-of-contents)
