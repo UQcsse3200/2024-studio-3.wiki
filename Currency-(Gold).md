@@ -2,7 +2,7 @@
 In inventory component: `addGold(int gold)`, `getGold()`
 
 In your class:
-```
+``` java
 public InventoryComponent inventoryComponent;
 ServiceLocator.getPlayerService().getEvents().addListener("playerCreated", (Entity player) -> {
     inventoryComponent = player.getComponent(InventoryComponent.class);
