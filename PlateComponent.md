@@ -82,7 +82,5 @@ The PlateComponent follows the ECS pattern, where behavior is defined by compone
 
 The plate’s state transitions between DIRTY, CLEAN, and WASHING, each state triggering different interactions and constraints.
 
-The PlateComponent also uses GameTime via ServiceLocator for some tasks such as washing duration;
-
 Here and there will update soon
 - Papas Pizzeria && Overcooked
