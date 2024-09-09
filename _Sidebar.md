@@ -58,7 +58,7 @@
 
   * [Items](Items)
   * [PlateComponent](PlateComponent)
-  * [PlateComponent Tests](PlateComponent-Tests)
+  * [PlateComponent Tests](PlateComponent-Test-Plan)
   * [ItemComponent Tests](Test-Plan-for-Item-Component)
   * [InventoryComponent Tests](Test-Plan-for-ItemFactory-Component)
   * [MealComponent Tests](Test-Plan-for-MealComponent)
