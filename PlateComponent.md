@@ -18,7 +18,7 @@
 >
 
 # Introduction
-The PlateComponent is  game component designed to manage the behavior of plates within the game environment, inspired by mechanics from games like Overcooked. This component allows plates to be picked up, washed, and used to hold items, mimicking Overcook plates behavior. The PlateComponent is interactable.
+The `PlateComponent` is  game component designed to manage the behavior of plates within the game environment, inspired by mechanics from games like Overcooked. This component allows plates to be picked up, washed, and used to hold items, mimicking Overcooked plates behavior. The `PlateComponent` is interactable.
 
 Key functionalities include:
 
@@ -35,7 +35,7 @@ Here and there will update soon
 # Coding
 
 ## UML
-Below is Rough UML Diagram of related components of the PlateComponent for reference.
+Below is Rough UML Diagram of related components of the `PlateComponent` for reference.
 
 ![UML DIagramPlateComponent](https://github.com/user-attachments/assets/fa3dce70-ab06-41dc-af74-1b2150c46329)
 
@@ -44,7 +44,7 @@ To spawn a stack of Plates with quantities. Just do as below:
 
 `Entity newPlate = PlateFactory.spawnPlateStack(quantity);`
 
-Calling this will spawn the PlateStack and users are able to interact with the plateStack to get plates.
+Calling this will spawn the PlateStack and users are able to interact with the PlateStack to get plates.
 
 To spawn a single plate simply use below:
 
@@ -60,19 +60,17 @@ plateArrayStack[1,2,3];
 plate.pickup();
 plateArrayStack[2,3];
 
-id = 1 will be removed from the stack and will be the id of the plate that was pickedup().
+id = 1 will be removed from the stack and will be the id of the plate that was `pickedup()`.
 
 ## Description
-
-Here and there will update soon
+`PlateComponent` handles plates in the game, it is being initialized in `ForestGameArea` which will create a plate stack and display it in the grid, in the kitchen. The plate stack can be interacted with using key 'E' whenever `SensorComponent` detects it is nearby. The Plate can be spawned as a stack entity or also spawned as a single entity. 
 
 ## Coding Choices
-
-Here and there will update soon
+`Entity Component System` is utilized for the code to be rendered on screen and also backend. The `PlateComponent` extends `Component` as it was added to an entity and is able to use `.addComponent()` to register Physics, Collider, Hitboxes, toolTips and etc. `PlateComponent` itself is a component and is being registered to `EntityService`. `RenderComponent` also is used to render textures of the plates. Also, integration with `PlayerActions` to identify it as an `interact().`
 
 ## Inspiration and Theory
 
-The design of the PlateComponent is inspired by the game Overcooked, where players must wash, serve and work around the limit of the plates. Plates are interactable in Overcooked.
+The design of the `PlateComponent` is inspired by the game Overcooked, where players must wash, serve and work around the limit of the plates. Plates are interactable in Overcooked.
 
 As per picture below we can see plates are can be stacked and can be put on benches. In game it can be interacted by pickup or letdown.
 
@@ -81,6 +79,3 @@ As per picture below we can see plates are can be stacked and can be put on benc
 The PlateComponent follows the ECS pattern, where behavior is defined by components attached to entities. This decouples functionality and allows for flexible and reusable game mechanics.
 
 The plate’s state transitions between DIRTY, CLEAN, and WASHING, each state triggering different interactions and constraints.
-
-Here and there will update soon
-- Papas Pizzeria && Overcooked
