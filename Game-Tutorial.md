@@ -1,5 +1,5 @@
-Tutorial System Overview
-Introduction
-The Tutorial System is designed to guide new players through the essential mechanics of the game. It ensures that players understand key features such as movement, item interactions, and order management (and later cooking), preparing them to transition into the full gameplay experience. This system handles the display of tutorial UI components, the flow of tutorial steps, and interaction with game controls.
+# Table of Contents
 
-The tutorial system utilises a series of steps that advance sequentially based on user inputs. Each step teaches a specific mechanic and waits for the player to complete a corresponding action, such as pressing a movement key or interacting with an item.
+
+# Introduction
+The tutorial system is designed to help new players familiarise themselves with key game mechanics such as movement, item interaction, and order management. Through a sequence of structured steps, the tutorial ensures that players are ready to transition smoothly into the main game. The system relies on visual and textual instructions, paired with gameplay actions to advance through the tutorial stages.
