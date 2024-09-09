@@ -22,13 +22,13 @@ The PlateComponent is  game component designed to manage the behavior of plates 
 
 Key functionalities include:
 
-•	Spawning stack of plates with quantity.
-•	Spawning individual plates with id.
-•	Spawning plates with meals
-•	Despawn (dispose) plates.
-•	Handling the state of the plate (clean, dirty, being washed).
-•	Managing the addition and removal of items on the plate.
-•	Manage interactions to get plates from stack of plates.
+       •	Spawning stack of plates with quantity.
+       •	Spawning individual plates with id.
+       •	Spawning plates with meals
+       •	Despawn (dispose) plates.
+       •	Handling the state of the plate (clean, dirty, being washed).
+       •	Managing the addition and removal of items on the plate.
+       •	Manage interactions to get plates from stack of plates.
 
 Here and there will update soon
 
