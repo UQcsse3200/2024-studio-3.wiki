@@ -32,7 +32,7 @@ Here and there will update soon
 
 ## UML
 Below is Rough UML Diagram of related components of the PlateComponent for reference.
-![UML PlateComp](https://github.com/user-attachments/assets/5295e862-1e38-4587-b57a-3471fca190f7)
+![UML DIagramPlateComponent](https://github.com/user-attachments/assets/fa3dce70-ab06-41dc-af74-1b2150c46329)
 
 ## Usage summary
 
