@@ -75,8 +75,7 @@ The design of the PlateComponent is inspired by the game Overcooked, where playe
 
 As per picture below we can see plates are can be stacked and can be put on benches. In game it can be interacted by pickup or letdown.
 
-<img width="878" alt="image" src="https://github.com/user-attachments/assets/e036660c-7c56-4ef9-8093-952e2a672a49">
-
+<img width="878" alt="image" src="https://github.com/user-attachments/assets/0985b3dd-ff89-465a-8712-0df0fee56d58">
 
 The PlateComponent follows the ECS pattern, where behavior is defined by components attached to entities. This decouples functionality and allows for flexible and reusable game mechanics.
 
