@@ -32,7 +32,7 @@ The back-end of the Level System is comprised of two parts, a `LevelService` and
 
 ![Sequence Diagram drawio](https://github.com/user-attachments/assets/d18c979d-3ead-493c-b78c-f67a3415951c)
 
-Sequence Diagram showcasing how customers are spawned.
+Sequence Diagram showcasing how customers are spawned. This diagram is very simplified, and does not showcase certain stages such as registering events and initialising classes.
 
 ## Summary
 
