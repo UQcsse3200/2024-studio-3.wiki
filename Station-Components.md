@@ -4,19 +4,26 @@
 >
 >
 >&nbsp;&nbsp;&nbsp;[Station Animation Controller](#station-animation-controller)
-
-
+>&nbsp;&nbsp;&nbsp;[Ingredient Station Handler Component](#ingredient-station-handler-component)
+>&nbsp;&nbsp;&nbsp;[Station Chopping Component](#station-chopping-component)
+>&nbsp;&nbsp;&nbsp;[Station Collection Component](#station-collection-component)
+>&nbsp;&nbsp;&nbsp;[Station Cooking Component](#station-cooking-component)
+>&nbsp;&nbsp;&nbsp;[Station Item Handler Component](#station-item-handler-component)
+>&nbsp;&nbsp;&nbsp;[Station Serving Component](#station-serving-component)
 
 
 # Introduction
 Components were developed for all the different types of stations for the game so that code could be generated and seperated into its constituent's parts.
+[general uml stuff here prolly?] 
 
 # Station Animation Controller
+[stuff here]
 [To Top](#table-of-contents)
 
 
-# IngredientStationHandlerComponent 
+# Ingredient Station Handler Component 
 
+[To Top](#table-of-contents)
 FireExtinguisherHandlerComponent: merge changes done in this wiki page here https://github.com/UQcsse3200/2024-studio-3/wiki/Fire-Extinguisher 
 i dont remember what team worked on the fireextinguisher but we should probably just merge our wikis so its all in the same place 
 
@@ -24,11 +31,16 @@ i dont remember what team worked on the fireextinguisher but we should probably 
 
 
 # StationChoppingComponent
-
+[stuff here]
+[To Top](#table-of-contents)
 # StationCollectionComponent:
-
+[stuff here]
+[To Top](#table-of-contents)
 # StationCookingComponent
-
-# StationItemHandlerComponent: merge changes done in this wiki page here? https://github.com/UQcsse3200/2024-studio-3/wiki/General-Stations-Overview 
-
+[stuff here]
+[To Top](#table-of-contents)
+# StationItemHandlerComponent: merge changes done in this wiki page here? 
+https://github.com/UQcsse3200/2024-studio-3/wiki/General-Stations-Overview 
+[stuff here]
+[To Top](#table-of-contents)
 # StationServingComponent
