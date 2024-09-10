@@ -49,7 +49,7 @@
 <details>
   <summary>Stations</summary>
 
-  * [Stations](Stations)
+  * [General Stations Overview](General-Stations-Overview)
   * [Fire Extinguisher](Fire-Extinguisher)
   * [Station Components](Station-Components)
 </details>
