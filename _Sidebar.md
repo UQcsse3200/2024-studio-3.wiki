@@ -44,6 +44,7 @@
   * [Test Plan for Docket](Test-Plan-for-Docket)
   * [Test Plan for DocketLineDisplay](Test-Plan-for-DocketLineDisplay)
   * [Test Plan for OrderActions](Test-Plan-for-OrderActions)
+  * [Ticket Details](Ticket-Details)
 </details>
 
 <details>
