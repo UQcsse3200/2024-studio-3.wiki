@@ -66,5 +66,4 @@ This is where interaction with the station & items will work. Ultimately the way
  
 Each station utilizes this component to have a corresponding list of acceptable items, as well as return values for what the station is currently holding, or modifying what is being held. There are functions to adjust or read these values, such as create(), GetType(), hasItem(), isItemAccepted(), giveItem() and takeItem() 
 
-TODO: Still need to update the StationItemHandlerComponent to consider items after a certain time has passed to handle when food has been cooked or overcooked, but this timer is being coded by other teams. 
 
