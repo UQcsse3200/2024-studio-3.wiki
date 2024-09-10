@@ -13,4 +13,7 @@ Here is an image below of a list of tickets. In this example, it is the last tic
 
 ![image](https://github.com/user-attachments/assets/80266465-37fc-4b23-ac95-404c0ce4d50b)
 
-To go into more detail of how it is saved, string values of "1", "fruitsalad" and "10" would be saved. 
+To go into more detail of the format of values being saved, take the following example: 
+currentOrderNumber = "1"
+currentMeal = "fruitsalad" 
+currentTimeLeft = "10" 
