@@ -79,7 +79,7 @@ Interactions with the station are handled by getting the first item in the playe
         }
     }
 
-Then meal submission is handled by retrieving the big ticket info which is further explained in the ticket detail wiki page here. As can be seen by the comments, the implementation of how certain edge-cases are still to be determined by other teams. 
+Then meal submission is handled by retrieving the big ticket info which is further explained in the ticket detail wiki page [here](https://github.com/UQcsse3200/2024-studio-3/wiki/Ticket-Details). As can be seen by the comments, the implementation of how certain edge-cases are still to be determined by other teams. 
 
 
     public void submitMeal(ItemComponent item) {
