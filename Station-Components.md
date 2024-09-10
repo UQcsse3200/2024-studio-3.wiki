@@ -62,27 +62,27 @@ https://github.com/UQcsse3200/2024-studio-3/wiki/General-Stations-Overview
 The submission component is the station where the player can submits an item which will be marked against the criteria given from the selected customer.
 It's initialised to retrieve the ticketDetails class so that it can be called to compare against the items submitted by the player.
  
-`public void create() {
+    public void create() {
         entity.getEvents().addListener("Station Interaction", this::handleInteraction);
         bigTicket = ServiceLocator.getTicketDetails();
-    }`
+    }
 
 Interactions with the station are handled by getting the first item in the players inventory and removing it as well as it's associated display, then submitting. 
 
 
-    `public void handleInteraction(InventoryComponent playerInventoryComponent, InventoryDisplay inventoryDisplay) {
+    public void handleInteraction(InventoryComponent playerInventoryComponent, InventoryDisplay inventoryDisplay) {
         if (playerInventoryComponent.isFull()) {
             ItemComponent item = playerInventoryComponent.getItemFirst();
             playerInventoryComponent.removeAt(0);
             inventoryDisplay.update();
             submitMeal(item);
         }
-    }`
+    }
 
 Then meal submission is handled by retrieving the big ticket info which is further explained in the ticket detail wiki page here. As can be seen by the comments, the implementation of how certain edge-cases are still to be determined by other teams. 
 
 
-    `public void submitMeal(ItemComponent item) {
+    public void submitMeal(ItemComponent item) {
         String[] bigTicketInfo = bigTicket.getCurrentBigTicketInfo();
         if (bigTicketInfo[0] != null) {
             logger.info(bigTicketInfo[0]); // order number ("5")
@@ -98,6 +98,6 @@ Then meal submission is handled by retrieving the big ticket info which is furth
             logger.info("no ticket when submitting"); // team 1 can decide if they want to handle this edge case
             return;
         }
-    }`
+    }
 
 [To Top](#table-of-contents)
