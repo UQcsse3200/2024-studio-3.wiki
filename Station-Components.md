@@ -34,31 +34,31 @@ Components were developed for all the different types of stations for the game s
 
 [To Top](#table-of-contents)
 
-#Fire Extinguisher Handler Component
+# Fire Extinguisher Handler Component
 merge changes done in this wiki page here https://github.com/UQcsse3200/2024-studio-3/wiki/Fire-Extinguisher 
 i dont remember what team worked on the fireextinguisher but we should probably just merge our wikis so its all in the same place 
 
 
 
 
-# StationChoppingComponent
+# Station Chopping Component
 [stuff here]
 
 [To Top](#table-of-contents)
-# StationCollectionComponent:
+# Station Collection Component:
 [stuff here]
 
 [To Top](#table-of-contents)
-# StationCookingComponent
+# Station CookingC omponent
 [stuff here]
 
 [To Top](#table-of-contents)
-# StationItemHandlerComponent: merge changes done in this wiki page here? 
+# Station Item Handler Component: merge changes done in this wiki page here? 
 https://github.com/UQcsse3200/2024-studio-3/wiki/General-Stations-Overview 
 [stuff here]
 
 [To Top](#table-of-contents)
-# StationServingComponent
+# Station Serving Component
 [stuff here]
 
 [To Top](#table-of-contents)
