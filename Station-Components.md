@@ -67,15 +67,15 @@ It's initialised to retrieve the ticketDetails class so that it can be called to
     }`
 
 
-Interactions with the station are handled by getting the first item in the players inventory and removing it as well as it's associated display, then submitting. 
-`public void handleInteraction(InventoryComponent playerInventoryComponent, InventoryDisplay inventoryDisplay) {
+Interactions with the station are handled by getting the first item in the players inventory and removing it as well as it's associated display, then submitting. '
+    `public void handleInteraction(InventoryComponent playerInventoryComponent, InventoryDisplay inventoryDisplay) {
         if (playerInventoryComponent.isFull()) {
             ItemComponent item = playerInventoryComponent.getItemFirst();
             playerInventoryComponent.removeAt(0);
             inventoryDisplay.update();
             submitMeal(item);
         }
-}`
+    }`
 
 Then meal submission is handled by retrieving the big ticket info which is further explained in the ticket detail wiki page here. As can be seen by the comments, the implementation of how certain edge-cases are still to be determined by other teams. 
 
