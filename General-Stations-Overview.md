@@ -6,7 +6,6 @@ The stations in the game are the components which the character can interact wit
 For now, we have 7 stations, but may add more as development continues
 ### Bench
 ![bench](https://github.com/user-attachments/assets/f6550b6a-c415-4a11-896e-3ca9976e1c58)
-
 Allows the user to place items down
 ### Oven
 ![oven](https://github.com/user-attachments/assets/3750d4da-835f-4183-898c-5d3069be36ab)
