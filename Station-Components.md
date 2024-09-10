@@ -7,6 +7,8 @@
 >
 >&nbsp;&nbsp;&nbsp;[Ingredient Station Handler Component](#ingredient-station-handler-component)
 >
+>&nbsp;&nbsp;&nbsp;[Fire Extinguisher Handler Component](#fire-extinguisher-handler-component)
+>
 >&nbsp;&nbsp;&nbsp;[Station Chopping Component](#station-chopping-component)
 >
 >&nbsp;&nbsp;&nbsp;[Station Collection Component](#station-collection-component)
@@ -31,7 +33,9 @@ Components were developed for all the different types of stations for the game s
 # Ingredient Station Handler Component 
 
 [To Top](#table-of-contents)
-FireExtinguisherHandlerComponent: merge changes done in this wiki page here https://github.com/UQcsse3200/2024-studio-3/wiki/Fire-Extinguisher 
+
+#Fire Extinguisher Handler Component
+merge changes done in this wiki page here https://github.com/UQcsse3200/2024-studio-3/wiki/Fire-Extinguisher 
 i dont remember what team worked on the fireextinguisher but we should probably just merge our wikis so its all in the same place 
 
 
