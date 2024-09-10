@@ -13,6 +13,14 @@ Within the base game, there are 3 screens: Main Menu Screen, Main Game Screen, a
 
 Screens can also be split into different Game Areas which can be used to create different levels and areas. Read more [here](./Game-Areas)!
 
+# Development of game title screen logo
+
+Logo was designed and developed using [canva](https://www.canva.com/).
+
+![Beastly](https://github.com/user-attachments/assets/ad7bdc6a-aa01-49a3-b9df-50850859affe)
+
+## 
+
 # Usage
 
 ## Add a new screen 
