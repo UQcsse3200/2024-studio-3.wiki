@@ -2,7 +2,7 @@
 The stations in the game are the components which the character can interact with items which are held in their inventory. Stations can hold items that the player gives to it, but certain stations can only hold certain items. These stations are heavily inspired by Overcooked. 
 ![apps 25270 68427031618086772 359da8eb-a100-4c64-a66d-c7051a3b1e98](https://github.com/user-attachments/assets/37dd89a1-d4a8-4082-aec8-fd6de1e82104)
 
-## Stations
+## Types of StationsStations
 For now, we have 7 stations, but may add more as development continues
 ### Bench
 ![bench](https://github.com/user-attachments/assets/f6550b6a-c415-4a11-896e-3ca9976e1c58)
