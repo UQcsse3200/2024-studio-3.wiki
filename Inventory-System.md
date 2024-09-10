@@ -32,11 +32,19 @@ The above methods will throw errors if illegal or out of range inputs are provid
 The player uses an InventoryComponent to keep track of the item/s held. Currently, the studio seems to be divided on how many item slots the player's inventory should. The initial plan was to have 2 slots - one for each hand. However, some teams have said they prefer just having a single slot, similar to Overcooked, which is what many of the gameplay mechanics are based off of. Currently, the player inventory is implemented to have just 1 slot. Regardless of what is chosen, the InventoryComponent can handle both options since it was designed to be a flexible size. It also supports increasing the capacity of the inventory if the studio decides to allow upgrading the inventory size.
 
 ## Displaying the Inventory
-To display the player's inventory, an InventoryDisplay component is used, which extends UIComponent. Currently, the display is quite limited, only displaying the name of the currently held item as text in the bottom left corner of the screen:
+In order to display the slots of an inventory and the items being held, an InventoryDisplay component is used, which extends UIComponent. An InventoryDisplay component can be added to any Entity that also has an InventoryComponent, allowing the inventory to be displayed to the user. For instance, to display the player's inventory, the following code is used in the PlayerFactory.java file:
 
-![image](https://github.com/user-attachments/assets/f7387f3f-762b-4ea5-bd57-c34051697f6c)
+`Entity player = new Entity().addComponent(new InventoryComponent(config.inventorySize)).addComponent(new InventoryDisplay());`
 
-Certain actions in the game will add/remove items from the player's inventory, but this has not been implemented yet, thus only null is displayed above as the currently selected item. Further collaboration with the station team in particular will be required to effectively handle adding items from stations to the player's inventory and vice versa. Additionally, collaboration with the items team will be required to make the inventory display more advanced, such as displaying a box instead with an image of the currently selected item in it.
+The result is an empty slot image being shown for each slot of the inventory (the player only has 1) located in the bottom left corner of the screen:
+
+![image](https://github.com/user-attachments/assets/6d7738ae-52bb-47fb-bec9-de55b7ba4a3c)
+
+Any other entity can also use the InventoryDisplay component to display their inventory, as long as it has an InventoryComponent: just simply add the component like shown with the player above. NOTE: do not try to add a InventoryDisplay component to an Entity that does not have a InventoryComponent, as it will not work. The InventoryDisplay component renders and updates itself based on the state and events fired by the InventoryComponent, so it is important that an InventoryComponent exists on the entity. 
+
+Once both an InventoryDisplay and InventoryComponent are added to an Entity, you only need to change the InventoryComponent's state (via its methods), and the InventoryDisplay will update itself using events fired by the InventoryComponent. 
+
+Currently, all displays will be on the bottom left corner of the screen, but in the future, functionality will be added to be able to change where the display is shown, as well as hide and show the display (i.e. for inventories that should only appear when certain interactions occur).
 
 # UML Class Diagram
 The UML Class Diagram provides a visual guide to understanding the conceptual design behind the inventory system component. At this current moment in time, the UML Diagram only serve to represent a surface level of accuracy with the real inventory component. This is due to the fact that not all class attributes and operations has been listed on the diagram that is part of the program itself, but rather only a select few as an example. As the studio has not yet reached a general consensus on how the inventory system is expected to operate, the production of a highly accurate UML Diagram is to be delayed since most class attributes and operations have not been finalised.
