@@ -25,6 +25,9 @@ The InventoryComponent has many methods. We do not expect all of them to be used
 - `addItem(item)` - adds the item to the first empty slot in the inventory
 - `addItemAt(item, index)` - adds the item to the given index (slot) in the inventory, replacing the current item if there is one
 - `removeAt(index)` - Removes and returns the item at the given index, if the slot is not empty
+- `getItemNames()` - Returns the names of all items in the InventoryComponent, in order.
+- `findName(itemName)` - Returns true if the itemName is in the inventory, false otherwise.
+- `removeItemName(itemName)` - Removes the first instance of the item with itemName from the InventoryComponent. 
 
 The above methods will throw errors if illegal or out of range inputs are provided. More information is provided in the Javadocs in InventoryComponent.java.
 
