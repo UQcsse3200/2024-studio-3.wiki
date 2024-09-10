@@ -2,9 +2,8 @@
 
 >[Introduction](#Introduction)
 >
->&nbsp;[Station Animation Controller](#station-animation-controller)
 >
->&nbsp;&nbsp;&nbsp;[Summary](#summary)
+>&nbsp;&nbsp;&nbsp;[Station Animation Controller](#station-animation-controller)
 
 
 
