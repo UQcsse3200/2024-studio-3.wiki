@@ -6,8 +6,10 @@ Only one screen is shown at a time and `GDXGame.java` contains functionality for
 Within the base game, there are 3 screens: Main Menu Screen, Main Game Screen, and Settings Screen. The Main Menu Screen is the starting screen.
 
 <p align="center">
-<img src="https://github.com/UQdeco2800/game-engine/blob/c2f88416b6713d2c7059dcdafedd404cd2576a60/assets/wiki/Screens.PNG" width="1000">
-</p>
+
+<img width="1000" alt="Screenshot 2024-09-11 at 12 01 19 am" src="https://github.com/user-attachments/assets/24f2e1cd-c5d7-49e8-8760-ccf43241b33d">
+<img width="1000" alt="Screenshot 2024-09-11 at 12 09 45 am" src="https://github.com/user-attachments/assets/6bca8b25-6ae6-400d-998a-df8b3056440d">
+<img width="1000" alt="Screenshot 2024-09-11 at 12 10 12 am" src="https://github.com/user-attachments/assets/f29b5bfd-518a-47c5-91d1-49c93a836a6d">
 
 Screens can also be split into different Game Areas which can be used to create different levels and areas. Read more [here](./Game-Areas)!
 
