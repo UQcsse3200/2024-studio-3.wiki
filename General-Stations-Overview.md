@@ -62,8 +62,5 @@ This creation code is called in the ForestGameArea.java, which is where we spawn
 
 ## **StationItemHandlerComponent**
 
-This is where interaction with the station & items will work. Ultimately the way this will be implemented in the game will be up to other teams, but the core components for manipulating and tracking items stations are present here. 
- 
-Each station utilizes this component to have a corresponding list of acceptable items, as well as return values for what the station is currently holding, or modifying what is being held. There are functions to adjust or read these values, such as create(), GetType(), hasItem(), isItemAccepted(), giveItem() and takeItem() 
 
 
