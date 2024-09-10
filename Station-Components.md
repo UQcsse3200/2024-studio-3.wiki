@@ -38,7 +38,7 @@ Components were developed for all the different types of stations for the game s
 merge changes done in this wiki page here https://github.com/UQcsse3200/2024-studio-3/wiki/Fire-Extinguisher 
 i dont remember what team worked on the fireextinguisher but we should probably just merge our wikis so its all in the same place 
 
-
+[To Top](#table-of-contents)
 
 
 # Station Chopping Component
@@ -49,7 +49,7 @@ i dont remember what team worked on the fireextinguisher but we should probably 
 [stuff here]
 
 [To Top](#table-of-contents)
-# Station CookingC omponent
+# Station Cooking Component
 [stuff here]
 
 [To Top](#table-of-contents)
