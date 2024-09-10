@@ -19,7 +19,22 @@ Logo was designed and developed using [canva](https://www.canva.com/).
 
 ![Beastly](https://github.com/user-attachments/assets/ad7bdc6a-aa01-49a3-b9df-50850859affe)
 
-## 
+# Main screen layout inspiration 
+
+- Large game logo covering half of screen 
+- Horizontal row of buttons at bottom of screen
+- Large visible buttons
+
+<p align="center">
+
+<img width="1000" alt="Screenshot 2024-09-11 at 12 32 29 am" src="https://github.com/user-attachments/assets/a8aca01c-7515-4d7e-8bc6-a361b5a219e3">
+
+# Changing of button style upon hover
+Button changes to a red color when hovered over
+
+<p align="center">
+
+<img width="1000" alt="Screenshot 2024-09-11 at 12 36 07 am" src="https://github.com/user-attachments/assets/e2905018-dd09-44f0-aa12-520eb93e8273">
 
 # Usage
 
