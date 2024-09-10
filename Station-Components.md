@@ -2,7 +2,7 @@
 
 >[Introduction](#Introduction)
 >
->[StationAnimationController](#StationAnimationController)
+>[Station Animation Controller](#StationAnimationController)
 >
 >&nbsp;&nbsp;&nbsp;[Summary](#summary)
 
@@ -12,7 +12,7 @@
 # Introduction
 Components were developed for all the different types of stations for the game so that code could be generated and seperated into its constituent's parts.
 
-# StationAnimationController (#StationAnimationController)
+# Station Animation Controller
 [To Top](#table-of-contents)
 
 
