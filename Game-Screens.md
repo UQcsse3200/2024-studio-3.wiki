@@ -29,6 +29,8 @@ Logo was designed and developed using [canva](https://www.canva.com/).
 
 <img width="1000" alt="Screenshot 2024-09-11 at 12 32 29 am" src="https://github.com/user-attachments/assets/a8aca01c-7515-4d7e-8bc6-a361b5a219e3">
 
+Screenshot taken from [Stardew Valley](https://i.ytimg.com/vi/1Q1MW_u8bOU/maxresdefault.jpg)
+
 # Changing of button style upon hover
 Button changes to a red color when hovered over
 
