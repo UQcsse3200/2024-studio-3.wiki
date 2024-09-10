@@ -15,5 +15,7 @@ Here is an image below of a list of tickets. In this example, it is the last tic
 
 To go into more detail of the format of values being saved, take the following example: 
 currentOrderNumber = "1"
+
 currentMeal = "fruitsalad" 
+
 currentTimeLeft = "10" 
