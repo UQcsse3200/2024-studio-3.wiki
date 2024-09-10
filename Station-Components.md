@@ -60,7 +60,7 @@ https://github.com/UQcsse3200/2024-studio-3/wiki/General-Stations-Overview
 [To Top](#table-of-contents)
 # Station Submission Component
 The submission component is the station where the player can submits an item which will be marked against the criteria given from the selected customer.
-It's initialised to retrieve the ticketDetails class so that it can be called to compare 
+It's initialised to retrieve the ticketDetails class so that it can be called to compare against the items submitted by the player. 
 
 `    /**`
      `* On creation a listener for Submit Meal will be added to the station.`
@@ -71,7 +71,35 @@ It's initialised to retrieve the ticketDetails class so that it can be called to
         `bigTicket = ServiceLocator.getTicketDetails();`
     `}`
 
-You can send  
-[stuff here]
+
+Interactions with the station are handled by getting the first item in the players inventory and removing it as well as it's associated display, then submitting. 
+`    public void handleInteraction(InventoryComponent playerInventoryComponent, InventoryDisplay inventoryDisplay) {`
+        `if (playerInventoryComponent.isFull()) {`
+            `ItemComponent item = playerInventoryComponent.getItemFirst();`
+            `playerInventoryComponent.removeAt(0);`
+            `inventoryDisplay.update();`
+            `submitMeal(item);`
+        `}`
+    `}`
+
+Then meal submission is handled by retrieving the big ticket info which is further explained in the ticket detail wiki page here. As can be seen by the comments, the implementation of how certain edge-cases are still to be determined by other teams. 
+
+`public void submitMeal(ItemComponent item) {`
+        `String[] bigTicketInfo = bigTicket.getCurrentBigTicketInfo();`
+        `if (bigTicketInfo[0] != null) {`
+            `logger.info(bigTicketInfo[0]); // order number ("5")`
+            `logger.info(bigTicketInfo[1]); // meal ("tomato soup")`
+            `logger.info(bigTicketInfo[2]); // time left ("32")`
+
+            `// Call to team 1's function with the big ticket info`
+            `//TBD(item, bigTicketInfo[0], bigTicketInfo[1], bigTicketInfo[2]);`
+            `// remove ticket`
+            `ServiceLocator.getDocketService().getEvents().trigger("removeOrder", -1); // removes the order from the orderaction list`
+            `ServiceLocator.getDocketService().getEvents().trigger("removeBigTicket"); // removes the order from the display list`
+        `} else {`
+            `logger.info("no ticket when submitting"); // team 1 can decide if they want to handle this edge case`
+            `return;`
+        `}`
+    `}`
 
 [To Top](#table-of-contents)
