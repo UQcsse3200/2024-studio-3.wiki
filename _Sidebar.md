@@ -3,9 +3,9 @@
 
 ## Game Features
 <details>
-  <summary>Player Inventory</summary>
+  <summary>Inventory System</summary>
 
-  * [Player Inventory](Inventory-System)
+  * [Inventory System](Inventory-System)
 </details>
 
 <details>
