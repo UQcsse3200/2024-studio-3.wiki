@@ -19,6 +19,6 @@ To go into more detail of the format of values being saved, take the following e
 
 currentOrderNumber = "1"
 
-currentMeal = "fruitsalad" 
+currentMeal = "fruitSalad" 
 
 currentTimeLeft = "10" 
