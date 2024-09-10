@@ -28,6 +28,7 @@ This collection station will act as storage for fresh produce that the player ca
 
 ### Blender
 ![blender](https://github.com/user-attachments/assets/1c5cf189-d03a-4b3e-93cd-92f1291353c2)
+![blender resized](https://github.com/user-attachments/assets/2e5cdf6a-ff84-47c6-8c9e-3eda8b55d1e5)
 
 The blender station is used for combining ingredients for certain recipes. This station is required for combining fresh produce into smoothies, gelatos, or acai bowls.
 
