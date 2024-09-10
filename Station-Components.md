@@ -58,7 +58,20 @@ https://github.com/UQcsse3200/2024-studio-3/wiki/General-Stations-Overview
 [stuff here]
 
 [To Top](#table-of-contents)
-# Station Serving Component
+# Station Submission Component
+The submission component is the station where the player can submits an item which will be marked against the criteria given from the selected customer.
+It's initialised to retrieve the ticketDetails class so that it can be called to compare 
+
+`    /**`
+     `* On creation a listener for Submit Meal will be added to the station.`
+     `*/`
+    `@Override`
+    `public void create() {`
+        `entity.getEvents().addListener("Station Interaction", this::handleInteraction);`
+        `bigTicket = ServiceLocator.getTicketDetails();`
+    `}`
+
+You can send  
 [stuff here]
 
 [To Top](#table-of-contents)
