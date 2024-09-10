@@ -21,12 +21,20 @@ The stove station will allow the player to place either a frying pan or a pot fo
 
 This collection station will allow the user to collect, and store items which require refrigeration. This may include items such as meat or chocolate. 
 ### Produce basket
+![produce crate on bench](https://github.com/user-attachments/assets/2969b33c-d815-48f8-bc8b-cf0387a7fda8)
+![produce crate](https://github.com/user-attachments/assets/eb12e59d-9ba2-462b-b513-c3b3422b3786)
+
 This collection station will act as storage for fresh produce that the player can pickup and place back down if required. This could include items such as bananas, lettuce, or cucumbers.
 
 ### Blender
+![blender](https://github.com/user-attachments/assets/1c5cf189-d03a-4b3e-93cd-92f1291353c2)
+
 The blender station is used for combining ingredients for certain recipes. This station is required for combining fresh produce into smoothies, gelatos, or acai bowls.
 
 ### Cutting board
+![cutting board on bench](https://github.com/user-attachments/assets/10c5a5e4-981d-421c-ab22-b77b894bec30)
+![cutting board](https://github.com/user-attachments/assets/680e71ca-eb20-42e8-8fa5-ccae347e285b)
+
 This station will allow the player to cut up ingredients to a suitable size dependent on what is required for the recipe. The primary use of this will be cutting fresh produce for salads or smoothies. 
 
 
@@ -49,8 +57,6 @@ For example to create a new station:
 
     PhysicsUtils.setScaledCollider(example, 0.3f, 0.2f);
     
-![FRIDGE](https://github.com/user-attachments/assets/a10474cc-76d2-4e60-87d1-e47850030d11)
-
     return example;
 }
 ```
