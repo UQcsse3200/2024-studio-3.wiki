@@ -1,15 +1,17 @@
 ### Usage
-In inventory component: `addGold(int gold)`, `getGold()`
+In combat stats component: `addGold(int gold)`, `getGold()`, `setGold()`
 
 Use in your class:
 ``` java
-public InventoryComponent inventoryComponent;
+public CombatStatsComponent combatStatsComponent;
 ServiceLocator.getPlayerService().getEvents().addListener("playerCreated", (Entity player) -> {
-    inventoryComponent = player.getComponent(InventoryComponent.class);
+    combatStatsComponent = player.getComponent(CombatStatsComponent.class);
 });
-inventoryComponent.addGold(1);
-inventoryComponent.getGold();
+// increment player gold on UI
+combatStatsComponent.addGold(1);
+// get gold
+combatStatsComponent.getGold();
 ```
 
 ### Integration
-The gold is set from the `player.json` config and updates to the gold are visible on the main game screen.
+The gold is set from the `player.json` config and changes when adding gold are visible on the main game screen.
