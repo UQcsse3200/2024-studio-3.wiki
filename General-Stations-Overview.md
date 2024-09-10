@@ -60,7 +60,7 @@ For example to create a new station:
 This creation code is called in the ForestGameArea.java, which is where we spawn our entities. 
 
 
-## **StationItemHandlerComponent**
-
+## **Station Components**
+All the stations have their own components, and as such further details of how certain stations are implemented can be seen [here.](https://github.com/UQcsse3200/2024-studio-3/wiki/Station-Components)
 
 
