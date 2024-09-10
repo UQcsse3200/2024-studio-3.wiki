@@ -84,25 +84,6 @@ Interactions with the station are handled by getting the first item in the playe
 
 Then meal submission is handled by retrieving the big ticket info which is further explained in the ticket detail wiki page here. As can be seen by the comments, the implementation of how certain edge-cases are still to be determined by other teams. 
 
-`public void submitMeal(ItemComponent item) {`
-        `String[] bigTicketInfo = bigTicket.getCurrentBigTicketInfo();`
-        `if (bigTicketInfo[0] != null) {`
-            `logger.info(bigTicketInfo[0]); // order number ("5")`
-            `logger.info(bigTicketInfo[1]); // meal ("tomato soup")`
-            `logger.info(bigTicketInfo[2]); // time left ("32")`
-
-            `// Call to team 1's function with the big ticket info`
-            `//TBD(item, bigTicketInfo[0], bigTicketInfo[1], bigTicketInfo[2]);`
-            `// remove ticket`
-            `ServiceLocator.getDocketService().getEvents().trigger("removeOrder", -1); // removes the order from the orderaction list`
-            `ServiceLocator.getDocketService().getEvents().trigger("removeBigTicket"); // removes the order from the display list`
-        `} else {`
-            `logger.info("no ticket when submitting"); // team 1 can decide if they want to handle this edge case`
-            `return;`
-        `}`
-    `}`
-
-
     `public void submitMeal(ItemComponent item) {
         String[] bigTicketInfo = bigTicket.getCurrentBigTicketInfo();
         if (bigTicketInfo[0] != null) {
