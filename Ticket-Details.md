@@ -1,0 +1,16 @@
+# Introduction
+
+The ticket details is where information of the current order being considered by the player is stored. It keeps track of three details of each ticket: 
+1. The order number 
+2. The recipe name 
+3. The time left on the order 
+
+Here is an image below of a list of tickets. In this example, it is the last ticket, Order 1, which would be getting saved in TicketDetails. 
+
+![image](https://github.com/user-attachments/assets/024b6265-4801-4538-9c15-28bf73ecbf31)
+
+
+
+![image](https://github.com/user-attachments/assets/80266465-37fc-4b23-ac95-404c0ce4d50b)
+
+To go into more detail of how it is saved, string values of "1", "fruitsalad" and "10" would be saved. The list of 
