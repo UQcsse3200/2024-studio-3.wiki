@@ -24,6 +24,7 @@ Components were developed for all the different types of stations for the game s
 
 # Station Animation Controller
 [stuff here]
+
 [To Top](#table-of-contents)
 
 
@@ -38,15 +39,22 @@ i dont remember what team worked on the fireextinguisher but we should probably 
 
 # StationChoppingComponent
 [stuff here]
+
 [To Top](#table-of-contents)
 # StationCollectionComponent:
 [stuff here]
+
 [To Top](#table-of-contents)
 # StationCookingComponent
 [stuff here]
+
 [To Top](#table-of-contents)
 # StationItemHandlerComponent: merge changes done in this wiki page here? 
 https://github.com/UQcsse3200/2024-studio-3/wiki/General-Stations-Overview 
 [stuff here]
+
 [To Top](#table-of-contents)
 # StationServingComponent
+[stuff here]
+
+[To Top](#table-of-contents)
