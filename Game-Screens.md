@@ -39,7 +39,7 @@ Button changes to a red color when hovered over
 <img width="1000" alt="Screenshot 2024-09-11 at 12 36 07 am" src="https://github.com/user-attachments/assets/e2905018-dd09-44f0-aa12-520eb93e8273">
 
 # Spawning stuffs at the background
-The images of food and customers have been taken and generated at random. They spin and move around the screen at random positions
+The images of food and customers have been taken and generated at random. They spin and move around the screen at random positions.
 
 <img width="1000" alt="Screenshot of main menu" src="https://github.com/user-attachments/assets/c718ccd8-4dbb-434b-a796-54a34aa4a5f1">
 
