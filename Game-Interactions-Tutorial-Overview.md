@@ -72,7 +72,7 @@ The design of the tutorial system focuses on being intuitive and non-intrusive. 
 
 ### Inspiration and Theory
 
-The tutorial system design was inspired by simple and effective onboarding practices in games like _Overcooked_, where players are gradually introduced to the game's core mechanics through interactive instructions. The idea was to focus on a **step-by-step learning process** that keeps players engaged without overwhelming them.
+The tutorial system design was inspired by simple and effective onboarding practices in games like _Overcooked_, where players are gradually introduced to the game's core mechanics through interactive instructions. The idea was to focus on a **step-by-step learning process** that keeps players engaged without overwhelming them. Due to time constraints and other feature dependencies, we were unable to implement certain functionality such as full ordering tutorial with NPC customers and cooking tutorial, as well as visual pickup indicators. 
 
 ### Design Advantages
 
