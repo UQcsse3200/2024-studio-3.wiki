@@ -62,6 +62,14 @@ plateArrayStack[2,3];
 
 id = 1 will be removed from the stack and will be the id of the plate that was `pickedup()`.
 
+At the start of the game plates will be spawned in stacks (for now stack = 5) like below:
+
+![image](https://github.com/user-attachments/assets/61228a8d-a7bd-40bc-8b01-eb25db788893)
+
+Focusing on the plates:
+
+![image](https://github.com/user-attachments/assets/0823946a-6b2a-49d5-9ba3-33283ad14874)
+
 ## Description
 `PlateComponent` handles plates in the game, it is being initialized in `ForestGameArea` which will create a plate stack and display it in the grid, in the kitchen. The plate stack can be interacted with using key 'E' whenever `SensorComponent` detects it is nearby. The Plate can be spawned as a stack entity or also spawned as a single entity. 
 
