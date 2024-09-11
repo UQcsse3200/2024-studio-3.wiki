@@ -37,7 +37,7 @@ This process is repeated for each tutorial step, such as:
 Each stage only advances once the corresponding action is completed, ensuring players fully understand the mechanic before moving on to the next one.
 
 ## Description
-In the **TutorialScreenDisplay** class, the UI components are initialized using the `setupUI()` method. This sets up the tutorial box, labels, and images that provide instructions to the player. The tutorial proceeds step-by-step using the `advanceTutorialStep()` method, which is triggered by specific player actions such as pressing movement keys, picking up items, or managing dockets.
+In the **TutorialScreenDisplay** class, the UI components are initialised using the `setupUI()` method. This sets up the tutorial box, labels, and images that provide instructions to the player. The tutorial proceeds step-by-step using the `advanceTutorialStep()` method, which is triggered by specific player actions such as pressing movement keys, picking up items, or managing dockets.
 
 For instance, the movement tutorial step waits for the player to press W/A/S/D keys to proceed, and subsequent steps introduce more complex actions like switching dockets with `[ ]`.
 
