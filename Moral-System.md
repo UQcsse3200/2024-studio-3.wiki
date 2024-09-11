@@ -38,6 +38,9 @@ Method
 - `draw(SpriteBatch batch)`: The drawing functionality is handled by the stage, so this method doesn't implement any custom drawing.
 - `setStage(Stage stage)`: A placeholder method to set the stage, allowing integration with the UI system.
 
+![Screenshot 2024-09-11 at 9 57 09 pm](https://github.com/user-attachments/assets/68512ead-914c-4f3a-90d4-c6e433572810)
+
+
 # **UML**
 UML diagram of MoralDecisionDisplay
 
