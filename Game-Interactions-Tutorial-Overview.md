@@ -42,3 +42,11 @@ The **TutorialScreenDisplay** class is responsible for managing the tutorial flo
 The `advanceTutorialStep()` method controls the transition between different steps. At each step, the tutorial waits for specific inputs from the player (such as movement, item interaction, or order management), and the corresponding text instructions are displayed on the screen using the `createTextBox()` method, which updates the `TutorialTextDisplay`.
 
 Once the required actions are completed, the tutorial moves to the next stage. When all steps are completed, the `completeTutorial()` method informs the player that the tutorial is over and transitions to the main game.
+
+## Coding Choices
+
+The **Entity Component System (ECS)** architecture is used to keep the tutorial system modular and maintainable. The UI components (like the text display) are added to an entity, making it easy to manage and update.
+
+The tutorial uses a **switch-case** structure to manage the flow between different stages. This approach ensures that each step is completed sequentially and that players are required to perform the necessary actions before moving forward.
+
+Additionally, the `TutorialTextDisplay` component, based on the `TextDisplay` component, handles dynamic text rendering. It updates character-by-character for a more immersive experience, but allows skipping by pressing ENTER.
