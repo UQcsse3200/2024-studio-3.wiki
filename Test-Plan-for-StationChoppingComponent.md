@@ -7,24 +7,24 @@ The purpose of this plan is to test the basic functionality of the chopping comp
 ### Purpose:
 The purpose of this test is to verify that an ingredient starts chopping when the chopping event is triggered. 
 ### Test Method:
-IngredientStartsChopping()
+``IngredientStartsChopping()``
 ### Expected Outcome:
-When the 'Chop Ingredient' event is triggered, the getIsChopping() method of the ChopIngredientComponent should return true.
+When the 'Chop Ingredient' event is triggered, the ``getIsChopping()`` method of the ``ChopIngredientComponent`` should return ``true``.
 
 ## Ingredient Stops Chopping After Starting
 ### Purpose:
 The purpose of this test is to verify that an ingredient starts chopping and then stops when  a certain event is triggered.
 ### Test Method:
-IngredientStopsChoppingThenStarts()
+``IngredientStopsChoppingThenStarts()``
 ### Expected Outcomes:
-* When the 'Chop Ingredient' event is triggered, the getIsChopping() method should return true.
-* When the 'Stop Chopping Ingredient' event is triggered, the event getIsChopping method should return false.
+* When the 'Chop Ingredient' event is triggered, the ``getIsChopping()`` method should return ``true``.
+* When the 'Stop Chopping Ingredient' event is triggered, the event ``getIsChopping`` method should return ``false``.
 
 ## Test that ingredient chops
 ### Purpose:
 The purpose of this test is to verify that an ingredient completes chopping after the specified chopping duration has elapsed. 
 ### Test Method:
-TestIngredientChops()
+``TestIngredientChops()``
 ### Expected Outcome:
-* When the 'Chop Ingredient' event is triggered, the getIsChopping() method should return true.
-* After chopEntity.update() is called, chopItem() should be triggered, and getIsChopping() should return false.
+* When the 'Chop Ingredient' event is triggered, the ``getIsChopping()`` method should return ``true``.
+* After ``chopEntity.update()`` is called, ``chopItem()`` should be triggered, and ``getIsChopping()`` should return ``false``.
