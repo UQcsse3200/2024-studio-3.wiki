@@ -85,6 +85,7 @@
   * [Customers](Customers)
   * [Customer Config](Customer-Config)
   * [Customer Component](Customer-Component)
+  * [Customer Interaction](Customer-Interaction)
   * [PathFollowTask Test](PathFollowTask-Test)
   * [Customer Animation](Customer-Animation)
 
