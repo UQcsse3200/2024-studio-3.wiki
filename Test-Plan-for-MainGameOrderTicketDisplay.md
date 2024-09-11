@@ -33,30 +33,23 @@
     - **Expected Outcome:**
         - The `tableArrayList` should be empty after clearing.
         - No exceptions should be thrown, and resources should be cleaned up correctly.
-4. **Enlargement of Last Docket**
-    - **Purpose:** Verify that the last order ticket in the list is enlarged correctly.
-    - **Setup:**
-        - Add multiple tickets to the list.
-        - Call `updateDocketSizes()` to trigger the resizing logic.
-    - **Expected Outcome:**
-        - The last ticket should be resized to a larger dimension (170x200 units).
-        - The position of the last ticket should be adjusted according to the viewport dimensions.
-5. **Enlargement of a Single Docket**
-    - **Purpose:** Test the enlargement behaviour when only one order ticket is present.
-    - **Setup:**
-        - Add a single ticket using `addActors()`.
-        - Call `updateDocketSizes()` to apply resizing logic.
-    - **Expected Outcome:**
-        - The single ticket should be resized to the larger dimension (170x200 units).
-        - The position should be correctly adjusted.
-6. **Default Sizes of Non-Enlarged Dockets**
-    - **Purpose:** Ensure that order tickets other than the last one are not enlarged.
+4. **Default Sizes of Non-Enlarged and Enlarged Dockets**
+    - **Purpose:** Ensure that order tickets other than the last one are not enlarged and only one ticket is enlarged.
     - **Setup:**
         - Add multiple tickets using `addActors()`.
         - Call `updateDocketSizes()` and inspect each ticket.
     - **Expected Outcome:**
         - All tickets except the last one should have the default size (120x150 units).
-7. **Shifting Dockets Left**
+        - Last ticket should have the enlarged size. Both are dynamically calculated via current window viewport values.
+5. **Enlargement of Last Docket**
+    - **Purpose:** Verify that the last order ticket in the list is enlarged correctly.
+    - **Setup:**
+        - Add multiple tickets to the list.
+        - Call `updateDocketSizes()` to trigger the resizing logic.
+    - **Expected Outcome:**
+        - The last ticket should be resized to a larger dimension (1.7 times greater than normal docket dimensions).
+        - The position of the last ticket should be dynamically adjusted according to the viewport dimensions.
+6. **Shifting Dockets Left**
     - **Purpose:** Test the behaviour when shifting the order tickets left.
     - **Setup:**
         - Add several tickets to the list.
@@ -64,7 +57,7 @@
     - **Expected Outcome:**
         - The first ticket should move to the end of the list.
         - All positions and sizes should be updated correctly.
-8. **Shifting Dockets Right**
+7. **Shifting Dockets Right**
     - **Purpose:** Test the behaviour when shifting the order tickets right.
     - **Setup:**
         - Add several tickets to the list.
@@ -72,7 +65,7 @@
     - **Expected Outcome:**
         - The last ticket should move to the beginning of the list.
         - All positions and sizes should be updated correctly.
-9. **Countdown Timer Update**
+8. **Countdown Timer Update**
     - **Purpose:** Verify that the countdown timer for each order ticket updates correctly.
     - **Setup:**
         - Add a ticket and simulate time passing using `TimeUtils.timeSinceMillis()`.
@@ -80,7 +73,7 @@
     - **Expected Outcome:**
         - The timer label for each ticket should update to reflect the remaining time.
         - Tickets should be removed when their timer expires.
-10. **Disposing Resources**
+9. **Disposing Resources**
     - **Purpose:** Ensure that all resources are correctly disposed of when the `dispose()` method is called.
     - **Setup:**
         - Add several tickets and call the `dispose()` method.
