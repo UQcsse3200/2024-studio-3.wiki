@@ -37,9 +37,9 @@ In order to move dockets, the player will be able to drag and drop dockets from 
 
 The UML below details the relations between the different classes created to successfully implement the ordering system. 
 
-NOTE: this is out of date, but is still included as it gives a good outline of what is applicable
+NOTE: updated with latest classes
 
-![image](https://github.com/user-attachments/assets/5080016f-0415-4ba4-b4bc-da8407a38548)
+![UML Order System](https://github.com/user-attachments/assets/af86d7f9-efef-414e-ba9a-fba91fd42a29)
 
 ## Usage summary
 
