@@ -54,36 +54,36 @@ An example of option 2 being used on cylindrical ingredients (fish)
 
 ### List of items that will be drawn for the sprite to hold:
 Ingredients:
-Raw acai
-Chopped acai
-Raw beef
-Cooked beef
-Burnt beef
-Raw banana
-Chopped banana
-Raw lettuce
-Chopped lettuce
-Raw cucumber
-Chopped cucumber
-Raw tomato
-Chopped tomato
-Raw strawberry
-Chopped strawberry
-Raw chocolate
-Chopped chocolate
-Raw fish
-Cooked fish
+- Raw acai
+- Chopped acai
+- Raw beef
+- Cooked beef
+- Burnt beef
+- Raw banana
+- Chopped banana
+- Raw lettuce
+- Chopped lettuce
+- Raw cucumber
+- Chopped cucumber
+- Raw tomato
+- Chopped tomato
+- Raw strawberry
+- Chopped strawberry
+- Raw chocolate
+- Chopped chocolate
+- Raw fish
+- Cooked fish
 
 Meals:
-Acai Bowl
-Banana Split
-Fruit Salad
-Salad
-Steak
+- Acai Bowl
+- Banana Split
+- Fruit Salad
+- Salad
+- Steak
 
 Other Items:
-Fire Extinguisher
-Plates (Empty)
+- Fire Extinguisher
+- Plates (Empty)
 
 ### How it was implemented
 
