@@ -34,10 +34,16 @@ Method
 
 <img width="1277" alt="Screenshot 2024-08-29 at 11 40 18 am" src="https://github.com/user-attachments/assets/dbc9924b-2c1f-4e76-aa44-1ea69762aa7a">
 
+**UPDATED**
+![Screenshot 2024-09-12 at 4 44 19 am](https://github.com/user-attachments/assets/ac8fa4e9-e4cb-4f18-8985-3d3a1d23e874)
+
+
 # **UML**
 UML diagram of EndDayDisplay
 
 <img width="476" alt="Screenshot 2024-08-29 at 11 41 01 am" src="https://github.com/user-attachments/assets/6c882fd7-9ac3-4bbe-93a7-dfd563e00932">
 
+
+**UML UPDATED**
 <img width="419" alt="Screenshot 2024-09-12 at 4 39 31 am" src="https://github.com/user-attachments/assets/75978252-8d30-4f8e-8cbc-678dadc8ff72">
 
