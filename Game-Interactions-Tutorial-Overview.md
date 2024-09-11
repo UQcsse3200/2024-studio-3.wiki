@@ -69,7 +69,7 @@ The design of the tutorial system focuses on being intuitive and non-intrusive. 
 
 ### Inspiration and Theory
 
-The tutorial system design was inspired by simple and effective onboarding practices in games like [[Overcooked](https://www.xbox.com/en-AU/games/store/overcooked/BP8WDV3T37N7)](https://www.xbox.com/en-AU/games/store/overcooked/BP8WDV3T37N7), where players are gradually introduced to the game's core mechanics through interactive instructions. The idea was to focus on a **step-by-step learning process** that keeps players engaged without overwhelming them.
+The tutorial system design was inspired by simple and effective onboarding practices in games like _Overcooked_, where players are gradually introduced to the game's core mechanics through interactive instructions. The idea was to focus on a **step-by-step learning process** that keeps players engaged without overwhelming them.
 
 ### Design Advantages
 
