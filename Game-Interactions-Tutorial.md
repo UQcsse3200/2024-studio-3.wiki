@@ -8,10 +8,8 @@ The tutorial system is designed to help new players familiarise themselves with 
 
 The UML below details the relations between the different classes created to successfully implement the tutorial system. 
 ![sequence diagram](https://github.com/user-attachments/assets/a0a077ee-825a-480d-84e5-c24147fa6221)
-![sequence diagram](https://github.com/user-attachments/assets/15274b72-060e-41fd-a6bc-72e3e089b097)
+![uml](https://github.com/user-attachments/assets/5d656b19-0b6d-4f57-9545-af16987f568e)
 
-
-**really cool diagram**
 
 ## Usage Summary
 The tutorial system progresses through different stages based on user input. It uses a **switch-case** structure inside the `advanceTutorialStep()` method to transition between different steps of the tutorial. Each case represents a unique stage of the tutorial, such as learning movement, picking up items, or managing dockets. The tutorial moves to the next step once the player performs the required input action for the current stage.
