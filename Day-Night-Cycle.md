@@ -13,6 +13,10 @@ The main functionality of this feature is to;
 * `getEvents()`: Access to the event handler to listen and trigger events.
 
 ## Events
+* **Dispose**: Triggered during end of day sequence to inform MainGameOrderTicketDisplay to reset.
+* **endOfDay**: Indicates end of day, related to updating necessary affected displays and transitioning to night.
+* **temp**: Used in the `startNewDay()` method to trigger the start of a new day.
+* **newday**: Start of a new day, facilitating components to update necessary actions.
 
 ## UML
 
