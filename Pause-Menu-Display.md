@@ -64,18 +64,9 @@ Each button in the pause menu triggers a specific action:
 - **PauseMenuDisplay**: Renders the pause menu and sets up buttons for interacting with the game.
 - **PauseMenuActions**: Listens for button events and handles screen transitions and game actions. The two classes work together to provide both the visual interface and the event-driven logic for user interactions in the pause menu.
 
-## Coding Structure
+## UML DIAGRAM 
 
-### PauseMenuDisplay
-- Manages the layout and visibility of the pause menu.
-- Loads textures and buttons.
-- Handles user input (specifically the "O" key) to toggle the pause menu visibility.
 
-### `PauseMenuActions`
-
-- Listens for button events from the pause menu.
-- Controls the game flow by restarting, quitting, or accessing settings through event 
-  handling.
 
 ## Summary
 The PauseMenuDisplay and PauseMenuActions classes work together to manage the visual and functional aspects of the pause menu. While PauseMenuDisplay handles rendering and layout, PauseMenuActions is responsible for reacting to user interactions and triggering corresponding actions in the game. These two components ensure that the pause menu is interactive, responsive, and integrated seamlessly into the gameplay. The menu can be triggered by pressing the "O" key, pausing the game and bringing up the menu for the player to interact with.
