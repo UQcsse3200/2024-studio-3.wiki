@@ -1,7 +1,7 @@
 # Pause Menu Documentation
 
 ## Introduction
-This documentation describes the structure and functionality of the PauseMenuDisplay and PauseMenuActions classes. These two classes work together to manage the game's pause menu interface and handle the associated button actions such as resuming, restarting, accessing settings, and quitting the game. The pause menu is triggered when the player presses the "O" key, which pauses the game and brings up the menu.
+This documentation describes the structure and functionality of the PauseMenuDisplay and PauseMenuActions classes. These two classes work together to manage the game's pause menu interface and handle the associated button actions such as resuming, restarting, accessing settings, and quitting the game. The pause menu is triggered when the player **presses the "O" key,** which pauses the game and brings up the menu.
 
 ## Purpose
 
