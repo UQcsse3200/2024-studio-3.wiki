@@ -1,6 +1,42 @@
 # Introduction
 The customer animation system is designed to be a versatile application of animating various animals the user will have to serve in their cooking spree. Each customer will be animated through a series of calls between personalised JSON files and factory creations to make a future-proof system which randomly generates a sequence of pre-selected animals for each day. These animations reflect simple idle animations at the moment, as the sprite sheets used are from INSERT LINK.
 
+# ATLAS Files and Sprites
+Each animal/customer is equipped with a sprite sheet and an ATLAS file which references each frame of said sprite sheet in order to construct an 'animation'. These are registered in the JSON files within the 'texture' component. The following code represents a sample atlas file for a goat with its idle animation: 
+`goat.png
+size: 64, 16
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+default
+  rotate: false
+  xy: 0, 0
+  size: 16, 16
+  orig: 16, 16
+  offset: 0, 0
+  index: 0
+walk
+  rotate: false
+  xy: 16, 0
+  size: 16, 16
+  orig: 16, 16
+  offset: 0, 0
+  index: 1
+walk
+  rotate: false
+  xy: 32, 0
+  size: 16, 16
+  orig: 16, 16
+  offset: 0, 0
+  index: 2
+walk
+rotate: false
+  xy: 48, 0
+  size: 16, 16
+  orig: 16, 16
+  offset: 0, 0
+  index: 3`
+
 # Key Classes
 
 ## NPCFactory
@@ -57,5 +93,6 @@ public static Entity createBaseCustomer(Vector2 targetPosition, int Customer_id)
     }
 ```
 
+## 
 # UML Diagram
 ![UML SPRINT 2 drawio](https://github.com/user-attachments/assets/65ba38f9-bb84-44fe-97f2-f10de0425e37)
