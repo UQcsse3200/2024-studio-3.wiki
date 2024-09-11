@@ -95,7 +95,8 @@
 
 <details>
   <summary>Day Night Cycle</summary>
-  * [Day/Night Cycle](Day-Night-Cycle)
+
+  * [Day Night Cycle](Day-Night-Cycle)
 </details>
 
 <details>
