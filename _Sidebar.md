@@ -182,6 +182,8 @@
 ## Test Plans
 [Sensor Component](Test-Plan-for-Sensor-Component)
 
+[Customer Sensor Component](Test-Plan-for-Customer-Sensor-Component)
+
 [Interaction Component](Test-Plan-for-Interaction-Component)
 
 [Inventory Component](Test-Plan-for-Inventory-Component)
