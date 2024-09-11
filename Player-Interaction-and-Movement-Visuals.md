@@ -87,7 +87,186 @@ Other Items:
 
 ### How it was implemented
 
-The change of sprite visualisation was handled through switch cases that check what item is in the first slot of the player's inventory and identifying the item type of it. Once updateLabel has correctly identified the item it updates the sprite on which item to hold.
+Each atlas was loading into the loaded atlases in ForestGameArea.
+
+In PlayerAnimationController, updateAnimation takes the last part of the atlas's relative path and re-renders the player sprite animation to utilise the passed atlas.
+
+```
+public void updateAnimation(String atlasPath) {
+        //Removes all animations
+        animator.removeAnimation("Character_StandDown");
+        animator.removeAnimation("Character_StandUp");
+        animator.removeAnimation("Character_StandLeft");
+        animator.removeAnimation("Character_StandRight");
+
+        animator.removeAnimation("Character_DownLeft");
+        animator.removeAnimation("Character_UpRight");
+        animator.removeAnimation("Character_Up");
+        animator.removeAnimation("Character_Left");
+        animator.removeAnimation("Character_Right");
+        animator.removeAnimation("Character_Down");
+        animator.removeAnimation("Character_DownRight");
+        animator.removeAnimation("Character_UpLeft");
+
+
+        //Updates atlas
+        animator.updateAtlas(ServiceLocator.getResourceService().getAsset(
+                "images/player/" + atlasPath, TextureAtlas.class));
+
+
+        //Adds new animations
+        animator.addAnimation("Character_StandDown", 0.2f);
+        animator.addAnimation("Character_StandUp", 0.2f);
+        animator.addAnimation("Character_StandLeft", 0.2f);
+        animator.addAnimation("Character_StandRight", 0.2f);
+
+        animator.addAnimation("Character_DownLeft", 0.2f, Animation.PlayMode.LOOP);
+        animator.addAnimation("Character_UpRight", 0.2f, Animation.PlayMode.LOOP);
+        animator.addAnimation("Character_Up", 0.2f, Animation.PlayMode.LOOP);
+        animator.addAnimation("Character_Left", 0.2f, Animation.PlayMode.LOOP);
+        animator.addAnimation("Character_DownRight", 0.2f, Animation.PlayMode.LOOP);
+        animator.addAnimation("Character_Down", 0.2f, Animation.PlayMode.LOOP);
+        animator.addAnimation("Character_UpLeft", 0.2f, Animation.PlayMode.LOOP);
+        animator.addAnimation("Character_Right", 0.2f, Animation.PlayMode.LOOP);
+    }
+```
+
+updateAnimation was then utilised to create a batch of specialised functions (one for each item). These could then be used to add event listeners to the player entity which could be triggered across classes.
+
+```
+//Updates player sprite to the generic sprite (nothing in inventory)
+void updateAnimationEmptyInventory(){updateAnimation("player.atlas");}
+
+
+//Adds event listener that upon trigger will call updateAnimationEmptyInventory (initialised in create() method)
+entity.getEvents().addListener("updateAnimationEmptyInventory",
+                this::updateAnimationEmptyInventory);
+```
+
+The ultimate sprite update was handled through a switch case in updateLabel (in the InventoryDisplay class). Called when the player's inventory is updated, the function checks the first (and only) slot in the player's inventory and triggers the corresponding sprite update event for the correct item.
+
+```
+private void updateLabel(ItemComponent item) {
+        if (item != null) {
+            if (item instanceof IngredientComponent) {
+                switch (item.getItemType()) {
+                    case ItemType.ACAI:
+                        //Updates player sprite back to hold fish (raw or chopped)
+                        if (((IngredientComponent) item).getItemState().equals("raw")) {
+                            entity.getEvents().trigger("updateAnimationRawAcai");
+                        } else {
+                            entity.getEvents().trigger("updateAnimationChoppedAcai");
+                        }
+                        break;
+                    case ItemType.BEEF:
+                        //Updates player sprite back to hold fish (raw, cooked, burnt)
+                        if (((IngredientComponent) item).getItemState().equals("raw")) {
+                            entity.getEvents().trigger("updateAnimationRawBeef");
+                        } else if (((IngredientComponent) item).getItemState().equals("cooked")) {
+                            entity.getEvents().trigger("updateAnimationCookedBeef");
+                        } else {
+                            entity.getEvents().trigger("updateAnimationBurntBeef");
+                        }
+                    case ItemType.BANANA:
+                        //Updates player sprite back to hold fish (raw or chopped)
+                        if (((IngredientComponent) item).getItemState().equals("raw")) {
+                            entity.getEvents().trigger("updateAnimationRawBanana");
+                        } else {
+                            entity.getEvents().trigger("updateAnimationChoppedBanana");
+                        }
+                        break;
+                    case ItemType.LETTUCE:
+                        //Updates player sprite back to hold fish (raw or chopped)
+                        if (((IngredientComponent) item).getItemState().equals("raw")) {
+                            entity.getEvents().trigger("updateAnimationRawLettuce");
+                        } else {
+                            entity.getEvents().trigger("updateAnimationChoppedLettuce");
+                        }
+                        break;
+                    case ItemType.CUCUMBER:
+                        //Updates player sprite back to hold fish (raw or chopped)
+                        if (((IngredientComponent) item).getItemState().equals("raw")) {
+                            entity.getEvents().trigger("updateAnimationRawCucumber");
+                        } else {
+                            entity.getEvents().trigger("updateAnimationChoppedCucumber");
+                        }
+                        break;
+                    case ItemType.TOMATO:
+                        //Updates player sprite back to hold fish (raw or chopped)
+                        if (((IngredientComponent) item).getItemState().equals("raw")) {
+                            entity.getEvents().trigger("updateAnimationRawTomato");
+                        } else {
+                            entity.getEvents().trigger("updateAnimationChoppedTomato");
+                        }
+                        break;
+                    case ItemType.STRAWBERRY:
+                        //Updates player sprite back to hold fish (raw or chopped)
+                        if (((IngredientComponent) item).getItemState().equals("raw")) {
+                            entity.getEvents().trigger("updateAnimationRawStrawberry");
+                        } else {
+                            entity.getEvents().trigger("updateAnimationChoppedStrawberry");
+                        }
+                        break;
+                    case ItemType.CHOCOLATE:
+                        //Updates player sprite back to hold fish (raw or chopped)
+                        if (((IngredientComponent) item).getItemState().equals("raw")) {
+                            entity.getEvents().trigger("updateAnimationRawChocolate");
+                        } else {
+                            entity.getEvents().trigger("updateAnimationChoppedChocolate");
+                        }
+                        break;
+                    case ItemType.FISH:
+                        //Updates player sprite back to hold fish (raw or cooked)
+                        if (((IngredientComponent) item).getItemState().equals("raw")) {
+                            entity.getEvents().trigger("updateAnimationRawFish");
+                        } else {
+                            entity.getEvents().trigger("updateAnimationCookedFish");
+                        }
+                        break;
+                    case ItemType.ACAIBOWL:
+                        //Updates player sprite back to hold acai bowl
+                        entity.getEvents().trigger("updateAnimationAcaiBowl");
+                        break;
+                    case ItemType.BANANASPLIT:
+                        //Updates player sprite back to hold banana split
+                        entity.getEvents().trigger("updateAnimationBananaSplit");
+                        break;
+                    case ItemType.FRUITSALAD:
+                        //Updates player sprite back to hold fruit salad
+                        entity.getEvents().trigger("updateAnimationFruitSalad");
+                        break;
+                    case ItemType.SALAD:
+                        //Updates player sprite back to hold salad
+                        entity.getEvents().trigger("updateAnimationSalad");
+                        break;
+                    case ItemType.STEAKMEAL:
+                        //Updates player sprite back to hold steak meal
+                        entity.getEvents().trigger("updateAnimationSteak");
+                        break;
+                    default:
+                        //Updates player sprite back to default
+                        entity.getEvents().trigger("updateAnimationEmptyInventory");
+                        break;
+                }
+            } else {
+                switch(item.getItemType()) {
+                    case PLATE:
+                        entity.getEvents().trigger("updateAnimationPlate");
+                        break;
+                    case FIREEXTINGUISHER:
+                        entity.getEvents().trigger(
+                            "updateAnimationFireExtinguisher");
+                        break;
+                }
+            }
+        } else {
+            //Updates player sprite back to default
+            entity.getEvents().trigger("updateAnimationEmptyInventory");
+        }
+    }
+```
+
+
 
 ### Testing
 To confirm that the correct animation is used for each movement, the verify function is used to ensure the correct animation is starting. 
@@ -99,3 +278,7 @@ e.g.
     verify(pac).animateLeft();
     verify(animator).startAnimation("Character_Left");
 ```
+
+Additionally, intuitive visual testing can be done. When picking up an item, the player sprite should update to reflect this, and the item the sprite is holding should always correspond to the inventory display in the bottom left corner (as shown below)
+
+![image](https://github.com/user-attachments/assets/9059885b-6adb-42ed-99e4-4bb43a74f4ef)
