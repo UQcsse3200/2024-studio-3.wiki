@@ -80,6 +80,9 @@
   * [Customer Config](Customer-Config)
   * [Customer Component](Customer-Component)
   * [PathFollowTask Test](PathFollowTask-Test)
+  * [Customer Animation](Customer-Animation)
+
+
 
 </details>
 
