@@ -1,8 +1,9 @@
 # Cutscenes
 ## Overview
-The cutscenes feature incorporates all 'cinematic' events which happen in the game due to the player reaching a good or bad ending or some other unique event happening. 
+The cutscenes feature incorporates all 'cinematic' events which happen in the game due to the player reaching a good or bad ending or some other unique event happening. There is currently one implemented cutscenes with two variations, one for a good ending and one for a bad ending.
 
 ## Implementation
+The cutscenes work by being called from the main game space and spawning a unique, scripted NPC who moves down the left side of the play area. A textbox is then created which holds dialogue indicating whether the player has gotten a good or bad ending.
 
 ### Boss fire/raise ending
 
@@ -10,7 +11,7 @@ The cutscenes feature incorporates all 'cinematic' events which happen in the ga
 
 <img width="174" alt="Screen Shot 2024-09-11 at 9 35 02 pm 2" src="https://github.com/user-attachments/assets/1dd2a9dd-b28c-4ede-b69e-e7f81d285415">
 
-**Pig Boss**
+**Pig Boss** NPC who appears during the cutscene
 
 <img width="597" alt="Screen Shot 2024-09-11 at 9 35 45 pm 2" src="https://github.com/user-attachments/assets/d89cfa99-bf44-442a-9ebd-5ac61c3c3523">
 
