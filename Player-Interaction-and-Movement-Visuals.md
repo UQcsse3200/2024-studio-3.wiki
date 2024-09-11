@@ -36,41 +36,43 @@ The new sprite model will use an atlas style function to run through the image a
 - What items will be rendered on the player
 
 ### Option 1
-Show image of sprite holding it in front
+Option 1 shows the sprite holding spherical ingredients above their head.
+![image](https://github.com/user-attachments/assets/ef3c5099-ac8f-4004-8d8c-356a02c2d168)
 
 ### Option 2
-Show image of sprite holding it on top of head
+Option 2 shows the sprite holding cylindrical ingredients under neath their arm.
+![image](https://github.com/user-attachments/assets/a19cde9f-1e8d-4526-a277-5da03418e113)
 
-List of items that will be drawn/rendered on top of the sprite:
+### Overview of options
+Since different ingredients are better to be portrayed in separate ways (i.e. sliced chocolate on top of the sprite's head instead of in their arms) a combination of both options were used to show the sprite holding different kinds of ingredients.
+
+An example of option 1 being used on spherical ingredients (strawberries)
+![image](https://github.com/user-attachments/assets/5a8303cd-77f6-4445-b5d5-470aa95dcedb)
+
+An example of option 2 being used on cylindrical ingredients (fish)
+![image](https://github.com/user-attachments/assets/fe336e62-83e0-424e-8383-c5a7cd439529)
+
+List of items that will be drawn for the sprite to hold:
 Ingredients:
-Acai
-Raw
-Chopped
-Beef
-Raw
-Cooked
-Burnt
-Banana
-Raw
-Chopped
-Lettuce
-Raw
-Chopped
-Cucumber
-Raw
-Chopped
-Tomato
-Raw
-Chopped
-Strawberry
-Raw
-Chopped
-Chocolate
-Raw
-Chopped
-Fish
-Raw
-Cooked
+Raw acai
+Chopped acai
+Raw beef
+Cooked beef
+Burnt beef
+Raw banana
+Chopped banana
+Raw lettuce
+Chopped lettuce
+Raw cucumber
+Chopped cucumber
+Raw tomato
+Chopped tomato
+Raw strawberry
+Chopped strawberry
+Raw chocolate
+Chopped chocolate
+Raw fish
+Cooked fish
 
 Meals:
 Acai Bowl
