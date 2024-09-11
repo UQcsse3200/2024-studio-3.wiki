@@ -4,7 +4,58 @@ The customer animation system is designed to be a versatile application of anima
 # Key Classes
 
 ## NPCFactory
-dbuea
+This class is responsible for creating the base customer (core functionality of the customer) and on top of that, its personal attributes, i.e. their name, animal type, food preferences. These will be dependent on whatever is within the JSON files that are called in the config section of the code seen below. This form of data management and retrieval is optimal as adding new customers for future patches will only require us to create a new JSON file and an extra condition within the config variable. 
+NPCFactory also instantiates the animation of the sprite by referring to an animationrendercomponent to trigger its walking/idle animation.
+
+```java
+public static Entity createCustomerPersonal(String name, Vector2 targetPosition, int Customer_id) {
+        Entity customer = createBaseCustomer(targetPosition, Customer_id);
+
+        CustomerPersonalityConfig config = switch (name) {
+            case "Hank" -> personalCustomerConfig.Hank;
+            case "Lewis" -> personalCustomerConfig.Lewis;
+            case "Silver" -> personalCustomerConfig.Silver;
+            case "John" -> personalCustomerConfig.John;
+            case "Moonki" -> personalCustomerConfig.Moonki;
+            default -> personalCustomerConfig.Default;
+        };
+
+        AnimationRenderComponent animator =
+                new AnimationRenderComponent(
+                        ServiceLocator.getResourceService()
+                                .getAsset(config.texture, TextureAtlas.class));
+        animator.addAnimation("walk", 0.3f, Animation.PlayMode.LOOP);
+
+        customer
+                .addComponent(animator)
+                .addComponent(new GhostAnimationController());
+
+        customer.getComponent(AnimationRenderComponent.class).scaleEntity();
+        return customer;
+    }
+```
+
+The following code snippet instantiates the core functionality of the customer, including its pathfollowtask, entity attributes and identification components. They will be built upon in functions such as createCustomerPersonal
+
+```java
+public static Entity createBaseCustomer(Vector2 targetPosition, int Customer_id) {
+        AITaskComponent aiComponent =
+                new AITaskComponent()
+                        .addTask(new PathFollowTask(targetPosition, Customer_id));
+        Entity npc =
+                new Entity()
+                        .addComponent(new PhysicsComponent())
+                        .addComponent(new PhysicsMovementComponent())
+                        .addComponent(new ColliderComponent())
+                        .addComponent(new HitboxComponent().setLayer(PhysicsLayer.NPC))
+                        .addComponent(new TouchAttackComponent(PhysicsLayer.PLAYER, 1.5f))
+                        .addComponent(aiComponent);
+
+        PhysicsUtils.setScaledCollider(npc, 0.9f, 0.4f);
+        npc.getComponent(PhysicsComponent.class).getBody().setUserData("Customer");
+        return npc;
+    }
+```
 
 # UML Diagram
 ![UML SPRINT 2 drawio](https://github.com/user-attachments/assets/65ba38f9-bb84-44fe-97f2-f10de0425e37)
