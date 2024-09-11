@@ -39,7 +39,7 @@ The UML below details the relations between the different classes created to suc
 
 NOTE: updated with latest classes
 
-![UML Order System](https://github.com/user-attachments/assets/af86d7f9-efef-414e-ba9a-fba91fd42a29)
+![UML Order System](https://github.com/user-attachments/assets/55f21c50-38f3-4f96-b312-903bcb9f903a)
 
 ## Usage summary
 
