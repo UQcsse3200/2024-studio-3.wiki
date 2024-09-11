@@ -77,3 +77,7 @@ Then, register the new screen in `GDXGame.java` by adding `NEW_SCREEN` to `Scree
     game.setScreen(screenType);
   }
 ```
+
+## UML Diagram
+Below is a UML diagram for MainMenuDisplay. It oulines the functions being used along with the classes it uses.
+<img width=1000 alt="uml diagram for main menu display" src="https://github.com/user-attachments/assets/1701df5b-7ab2-4c85-b30e-baadf58973dc">
