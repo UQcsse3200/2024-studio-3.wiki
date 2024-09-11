@@ -106,4 +106,20 @@ Then meal submission is handled by retrieving the big ticket info which is furth
         }
     }
 
+When a food item is cooked, it a new static function is called in the GameArea class:
+
+
+    protected void spawnFlame(String type) {
+        GridPoint2 flamePos = new GridPoint2(staticX,staticY + 1);
+        Entity flame = StationFactory.createFlame();
+        spawnEntityAt(flame, flamePos, false, false);
+
+        GridPoint2 fireExtinguisherPos = new GridPoint2(staticX, staticY);
+        Entity fireExtinguisher = StationFactory.createFireExtinguisher();
+        spawnEntityAt(fireExtinguisher, fireExtinguisherPos, false, false);
+
+This function is called through an event listener with the key: "SpawnFlame". It will then spawn a flame at the current `staticX` and `staticY` position already set.
+
+
+
 [To Top](#table-of-contents)
