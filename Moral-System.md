@@ -42,5 +42,6 @@ Method
 UML diagram of MoralDecisionDisplay
 
 
-<img width="256" alt="Screenshot 2024-09-11 at 9 51 38 pm" src="https://github.com/user-attachments/assets/d3edcc06-4466-4327-a050-cf04fa8c14db">
+<img width="255" alt="Screenshot 2024-09-11 at 9 52 16 pm" src="https://github.com/user-attachments/assets/ebd8f59b-09d1-4817-9d76-dfc9bbd08fce">
+
 
