@@ -27,7 +27,8 @@ The main functionality of this feature is to;
 * **newday**: Start of a new day, facilitating components to update necessary actions.
 
 ## UML
-![UML Class Diagram (2)](https://github.com/user-attachments/assets/2770bc28-c9b9-401d-8ffd-78605f5a7543)
+
+![UML](https://github.com/user-attachments/assets/2770bc28-c9b9-401d-8ffd-78605f5a7543)
 
 ## Sequence Diagram
 
