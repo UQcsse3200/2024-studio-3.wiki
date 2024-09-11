@@ -18,3 +18,8 @@ Win/Loss logic is checked at the end of each day, triggered by the DayNightServi
 Upon triggering a win or lose condition, the system displays the appropriate ending through cutscenes.
 Good Ending: Triggered when the player wins, showing a positive outcome.
 Bad Ending: Triggered when the player loses, showing a negative outcome.
+
+## UML
+![win_loss_uml_diagram_updated (1)](https://github.com/user-attachments/assets/d604c00a-b6e4-4ad3-aeb6-521566bcde2c)
+
+## Test Plan
