@@ -78,3 +78,6 @@ The tutorial system design was inspired by simple and effective onboarding pract
 - **Step-by-Step Guidance**: The tutorial progresses only when the player successfully completes each step, ensuring that no critical information is missed. This structured approach helps reduce confusion and prevents players from skipping over key mechanics.
 
 The design decisions were made with **usability heuristics** in mind, particularly focusing on **recognition rather than recall**. Visual elements and familiar control schemes reduce the cognitive load on players, allowing them to focus on learning the mechanics without being overwhelmed.
+![Screenshot 2024-09-11 at 7 50 55 pm](https://github.com/user-attachments/assets/31ee5391-b116-4fa3-adb7-49372fccab34)
+
+
