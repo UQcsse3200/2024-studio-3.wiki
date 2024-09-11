@@ -66,6 +66,7 @@ Each button in the pause menu triggers a specific action:
 
 ## UML DIAGRAM 
 
+<img width="590" alt="Screenshot 2024-09-12 at 7 57 10 AM" src="https://github.com/user-attachments/assets/6f448aad-92b1-4cc9-b581-1d7480cddd92">
 
 
 ## Summary
