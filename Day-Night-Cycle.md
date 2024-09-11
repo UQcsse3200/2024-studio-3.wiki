@@ -7,10 +7,10 @@ The main functionality of this feature is to;
 * Once the end of day condition is met, the game time is paused and certain events are triggered to ultimately dispose game components and to transition to a new day.
 
 ## Methods
-* create(): Sets up event listeners for handling the new day. Listens for "temp" event.
-* update(): Constantly checks the game time and compares the last interval to the variable containing 5 minutes of elapsed time, triggering the end of day cycle.
-* startNewDay(): Starts the new day. Resumes game time and clears endOfDayTriggered flag.
-* getEvents(): Access to the event handler to listen and trigger events.
+* `create()`: Sets up event listeners for handling the new day. Listens for "temp" event.
+* `update()`: Constantly checks the game time and compares the last interval to the variable containing 5 minutes of elapsed time, triggering the end of day cycle.
+* `startNewDay()`: Starts the new day. Resumes game time and clears endOfDayTriggered flag.
+* `getEvents()`: Access to the event handler to listen and trigger events.
 
 ## Events
 
