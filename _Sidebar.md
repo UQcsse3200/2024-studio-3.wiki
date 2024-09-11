@@ -95,6 +95,11 @@
 
 </details>
 
+<details>
+  <summary>Pause Menu</summary>
+
+  * [Pause Menu](Pause-Menu-Display)
+</details>
 
 <details>
   <summary>End of Day Display</summary>
