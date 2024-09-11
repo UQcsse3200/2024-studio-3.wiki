@@ -4,7 +4,8 @@
 The ticket details is where information of the current order being considered by the player is stored. It keeps track of three details of each ticket: 
 1. The order number 
 2. The recipe name 
-3. The time left on the order 
+3. The meal and ingredients image with processing icons.
+4. The time left on the order 
 
 The ticket details will be retrieved from the Station Serving Component once a submission has been made. Further details of this can be seen [here](https://github.com/UQcsse3200/2024-studio-3/wiki/Station-Components#station-serving-component).
 
