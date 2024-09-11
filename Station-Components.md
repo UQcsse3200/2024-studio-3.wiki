@@ -24,6 +24,13 @@
 Components were developed for all the different types of stations for the game so that code could be generated and seperated into its constituent's parts.
 [general uml stuff here prolly?] 
 
+[To Top](#table-of-contents)
+# Station Item Handler Component:
+This is where interaction with the station & items will work, and is used in all the station components. The handler handles the manipulation & tracking items within stations, as well as identifying the type of station and keeping track of the allowed ingredients for a given station.
+
+Further functionality which is unique to the type of station will be covered in their corresponding seperated component code which can be seen in the code samples below. 
+
+
 # Station Animation Controller
 [stuff here]
 
@@ -51,11 +58,6 @@ StationCookingComponent is highly similar to StationChoppingComponent in that it
 # Station Collection Component:
 StationCollectionComponent acts as a component which enables the player to collect items from a station. This component only has one method which is `collectItem()` this method acts as a layer between the station and the item factory, enabling the creation of new items into the game so that orders can be created. Again this component acts as a layer between that station and the player.
 
-[To Top](#table-of-contents)
-# Station Item Handler Component: merge changes done in this wiki page here? 
-This is where interaction with the station & items will work. Ultimately the way this will be implemented in the game will be up to other teams, but the core components for manipulating and tracking items stations are present here. 
- 
-Each station utilizes this component to have a corresponding list of acceptable items, as well as return values for what the station is currently holding, or modifying what is being held. There are functions to adjust or read these values, such as create(), GetType(), hasItem(), isItemAccepted(), giveItem() and takeItem() 
 
 
 
