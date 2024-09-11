@@ -40,6 +40,7 @@ Button changes to a red color when hovered over
 
 # Spawning stuffs at the background
 The images of food and customers have been taken and generated at random. They spin and move around the screen at random positions.
+This is achieved by using the Image class to render the images and adding actions to it. It enables us to rotate specified degrees and also to move it from one point to another. The random position and movement is achieved by using a random generating function. For despawning of the objects, we setup a timer that removes any object that has completed its movement.
 
 <img width="1000" alt="Screenshot of main menu" src="https://github.com/user-attachments/assets/c718ccd8-4dbb-434b-a796-54a34aa4a5f1">
 
