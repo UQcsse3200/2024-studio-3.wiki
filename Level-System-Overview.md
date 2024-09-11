@@ -19,6 +19,8 @@
 >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Triggering a New Level](#triggering-a-new-level)
 >
 >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Using Gold](#using-gold)
+>
+>[Test Plan](#test-plan)
 
 # Introduction
 
@@ -156,7 +158,7 @@ ServiceLocator.getLevelService.setCurrGold(50);
 
 [To Top](#table-of-contents)
 
-## Test Plan
+# Test Plan
 
 Several tests were written under LevelComponentTest and LevelSystemTest in order to automatically test various methods and logics. Visual tests also played a substantial role for verifying logic, mainly for spawning, incrementing levels and gold persistence. In order to verify spawning, levels have a predetermined number of customers they should spawn, therefore, in order to test this, run the game, enter the game and count how many customers spawn on screen. Totals can be seen under [Implementation Summary](#implementation-summary). 
 
