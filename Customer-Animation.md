@@ -113,5 +113,46 @@ public class GhostAnimationController extends Component {
   }
 }
 ```
+
+## NPCConfigs
+NPCConfigs instantiate a CustomerPersonalityConfig for each customer such that when they are read in createCustomerPersonal, they have their JSON files read in a certain manner. This allows the instantiation of a base and personal traits and, as mentioned before, is a future-proof way of implementing the customer data reading system. This applies to the animation of the customer.
+
+```java
+public class NPCConfigs {
+ 
+  public CustomerPersonalityConfig Hank = new CustomerPersonalityConfig();
+
+  public CustomerPersonalityConfig Lewis = new CustomerPersonalityConfig();
+
+  public CustomerPersonalityConfig Silver = new CustomerPersonalityConfig();
+
+  public CustomerPersonalityConfig John = new CustomerPersonalityConfig();
+
+  public CustomerPersonalityConfig Moonki = new CustomerPersonalityConfig();
+
+  public BaseCustomerConfig Basic_Sheep = new BaseCustomerConfig();
+
+  public BaseCustomerConfig Basic_Chicken = new BaseCustomerConfig();
+
+  public CustomerPersonalityConfig Default = new CustomerPersonalityConfig();
+  public BaseCustomerConfig Basic_Default = new BaseCustomerConfig();
+
+}
+```
+
+The following JSON code represents a single customer, Hank the Gorilla, and his attributes which will affect gameplay. The animation file is linked in the 'texture' component.
+
+```json
+"Hank": {
+    "name": "Hank",
+    "type": "Gorilla",
+    "countDown": 20,
+    "patience": 100,
+    "preference": "bananaSplit",
+    "reputation": 100,
+    "texture": "images/animal_images/gorilla.atlas"
+  },
+```
+
 # UML Diagram
 ![UML SPRINT 2 drawio](https://github.com/user-attachments/assets/65ba38f9-bb84-44fe-97f2-f10de0425e37)
