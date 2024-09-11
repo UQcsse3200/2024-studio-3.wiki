@@ -23,3 +23,30 @@ Bad Ending: Triggered when the player loses, showing a negative outcome.
 ![win_loss_uml_diagram_updated (1)](https://github.com/user-attachments/assets/d604c00a-b6e4-4ad3-aeb6-521566bcde2c)
 
 ## Test Plan
+### Testing for a Win
+To test for a win, ensure that the player's gold reaches or exceeds the winAmount (set at 55 by default). Follow these steps:
+
+* End of Day: After a set period (representing the end of the day), the bird screen will automatically display.
+* Bird Screen: When the bird screen is showing, click "Close."
+* Moral Screen: After closing the bird screen, the moral screen will be displayed.
+* Win Cutscene: Press "M" to proceed. If your gold is equal to or above the manually set threshold (e.g., 55 gold), the win cutscene will be triggered.
+* Exit: The cutscene will remain on screen for 20 seconds before the game exits.
+
+Example Test: Complete sufficient orders to accumulate 55 gold or more. This will trigger the win state and display the win cutscene.
+
+### Testing for a Loss
+To test for a loss, ensure that the player's gold falls below the loseThreshold (set at 55 by default). Follow these steps:
+
+* End of Day: After a set period (representing the end of the day), the bird screen will automatically display.
+* Bird Screen: When the bird screen is showing, click "Close."
+* Moral Screen: After closing the bird screen, the moral screen will be displayed.
+* Loss Cutscene: Press "M" to proceed. If your gold is below the manually set threshold (e.g., less than 55 gold), the loss cutscene will be triggered.
+* Exit: The cutscene will remain on screen for 20 seconds before the game exits.
+
+Example Test: Fail to complete enough orders to reach 55 gold, ensuring that your gold is below the loseThreshold. This will trigger the loss state and display the loss cutscene.
+
+### Testing Note: Game in Progress
+At the moment, the "Game in Progress" state is not functional. Therefore, ensure that the winAmount and loseThreshold are set to the same number during testing to avoid any situation where the player could remain in an "in progress" state. This is particularly important since the game is currently designed to be one day long.
+
+### Additional Testing
+WinAmount and loseThreshold can be manually set for testing purposes within the PlayerFactory class (located in the method public static Entity createPlayer(PlayerConfig config)). We conducted tests by manually setting both these numbers to 55 (resulting in a loss), 50 (resulting in a win), and 45 (resulting in a win).
