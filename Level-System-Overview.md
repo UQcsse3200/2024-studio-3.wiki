@@ -60,39 +60,45 @@ Creating a new type of service for use with the `ServiceLocator` was done becaus
 
 Below is the constructor for the LevelService, which initialise some private variables, and most importantly registers some listeners.
 
-![image](https://github.com/user-attachments/assets/16bd87f3-b280-4a55-aae0-2bd6ce53fc78)
+![image](https://github.com/user-attachments/assets/df206a6c-25a1-4283-a3c3-587afe4f0d26)
 
 The `levelControl()` method called by the `startLevel` event currently takes one parameter. All it does for now is limit the number of customers that spawn.
 
-![image](https://github.com/user-attachments/assets/bf96a1d0-da60-45b2-ba3f-e7559c24276c)
+![image](https://github.com/user-attachments/assets/f470c34a-e4c1-4f63-ac3e-f39522efa9b5)
+![image](https://github.com/user-attachments/assets/c32eb85b-ee31-421f-9294-fe906fac62c5)
 
 This is in the `MainGameScreen` class, at the bottom of the constructor. The first two statements become more relevant in later photos.
 
-![image](https://github.com/user-attachments/assets/87ef186e-7de7-49d1-8270-9fc18f533bb8)
+![image](https://github.com/user-attachments/assets/5a3d5d66-b07a-4d55-83c4-ac32447819dc)
 
 This is from the `LevelComponent` class. The event `startSpawning`, if you remember, is triggered in `LevelService` by `levelControl()`
 
-![image](https://github.com/user-attachments/assets/e39b9f41-7373-4fea-b7e0-03803c69bae7)
+![image](https://github.com/user-attachments/assets/c5c2167b-d287-40b2-b041-e86c401ed7fe)
 
 This is what the event `startSpawning` calls. This method basically just ensures that all private variables are reset, but most importantly, enabled spawning through the `toggleNowSpawning()` method.
 
-![image](https://github.com/user-attachments/assets/c1b221d4-ba1b-400f-af28-72e451535c72)
+![image](https://github.com/user-attachments/assets/be38e3dd-914e-4b53-baaa-ae9546fb8345)
 
 Speaking of, here is the `toggleNowSpawning()` method
 
-![image](https://github.com/user-attachments/assets/7b902e3e-bddd-4f87-a75f-2e7c5fd68fbb)
+![image](https://github.com/user-attachments/assets/226d13ad-4e1d-4cbc-bbdd-16cea2cba1aa)
 
 Now the reason why I use a `Component` in the first place is because the `Entity` class has a very nice method which is `update()` for asynchronous code which can be called constantly (I didn't know about `scheduledEvents`)
 
-![image](https://github.com/user-attachments/assets/d02e8d85-fc23-4d28-8e76-4f6c16274acc)
+![image](https://github.com/user-attachments/assets/ccabca6c-b2b1-464f-9e72-653d1329cccd)
 
 And finally, in the `create()` method in `ForestGameArea`, the event `spawnCustomer` is registered (the event triggered during the hijacked `update()` method).
 
-![image](https://github.com/user-attachments/assets/a08d093b-757b-4722-9d0f-215dfaa63e0c)
+![image](https://github.com/user-attachments/assets/b94bf2d8-ed85-45fb-b4eb-9493be52f232)
 
 And this is what the `spawnCustomer()` method looks like, again, in the `ForestGameArea` class (it was conveniently already here)
 
-![image](https://github.com/user-attachments/assets/01b085c4-0449-4f55-ba02-4f603a43c279)
+![image](https://github.com/user-attachments/assets/15c0c13c-95eb-4bd7-a4ec-59d5abb38a1e)
+
+![image](https://github.com/user-attachments/assets/e5d1d7e2-2785-43bc-8b49-d6028a24bb2c)
+
+![image](https://github.com/user-attachments/assets/323eeab0-01b4-4e43-8579-39f3adea06b4)
+
 
 [To Top](#table-of-contents)
 
