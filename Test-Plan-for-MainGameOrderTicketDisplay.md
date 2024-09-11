@@ -73,7 +73,14 @@
     - **Expected Outcome:**
         - The timer label for each ticket should update to reflect the remaining time.
         - Tickets should be removed when their timer expires.
-9. **Disposing Resources**
+9. **Test <meal_name>**
+    - **Purpose:** Verify that the meal image doesn't return null and recipe exists. 
+    - **Setup:**
+        - Set recipe as <meal_name>.
+        - Create() and addActors() and get the first value in the table array.  
+    - **Expected Outcome:**
+        - The table should not return null. 
+10. **Disposing Resources**
     - **Purpose:** Ensure that all resources are correctly disposed of when the `dispose()` method is called.
     - **Setup:**
         - Add several tickets and call the `dispose()` method.
@@ -90,3 +97,8 @@
     - The test plan covers cases where no tickets are present to shift (left or right) and checks that appropriate warnings are logged without exceptions being thrown.
 - **Visual Testing:**
     - It should also be noted that testing was also conducted visually throughout the implementation process, as much of our feature is UI-based.
+
+The following video demonstrates the resizing functionality of dockets and meal images.
+
+https://github.com/user-attachments/assets/569c7a31-305b-4920-b241-a892dee7fc2f
+
