@@ -112,6 +112,7 @@
   <summary>Moral System</summary>
 
   * [Moral Decision Display](Moral-Decision-Display)
+  * [Moral Decision Display Testing Plan](Moral-Decision-Display-Testing-Plan)
   * [Moral Decision](Moral-Decision)
 </details>
 
