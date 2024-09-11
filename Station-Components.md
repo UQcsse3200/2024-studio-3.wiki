@@ -40,17 +40,16 @@ i dont remember what team worked on the fireextinguisher but we should probably 
 
 [To Top](#table-of-contents)
 
-
 # Station Chopping Component
-[stuff here]
-
-[To Top](#table-of-contents)
-# Station Collection Component:
-[stuff here]
+StationChoppingComponent allows for an item within a station to be chopped and the item itself updated to reflect this state. If an item is within a station that supports chopping like the cutting board and blender, then the methods `chopIngredient()` and `stopChoppingIngredient()` will be used when an item is placed in a station or taken out of a station. The structure of this component is quite basic and doesn't act as a brain at all and is simply called through event triggers within that station itself specifically the StationItemHandlerComponent.
 
 [To Top](#table-of-contents)
 # Station Cooking Component
-[stuff here]
+StationCookingComponent is highly similar to StationChoppingComponent in that it updates items, however, it is specifically for stations which can cook items like the stove and the oven. Again, this component has 2 methods, `cookIngredient()` and `stopCookingIngredient()`, these are again called from within the StationItemHandlerComponent and called by triggers. Again, the structure of this component is intended to be basic, and simply acts upon what the item handler calls.
+
+[To Top](#table-of-contents)
+# Station Collection Component:
+StationCollectionComponent acts as a component which enables the player to collect items from a station. This component only has one method which is `collectItem()` this method acts as a layer between the station and the item factory, enabling the creation of new items into the game so that orders can be created. Again this component acts as a layer between that station and the player.
 
 [To Top](#table-of-contents)
 # Station Item Handler Component: merge changes done in this wiki page here? 
