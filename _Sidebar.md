@@ -198,6 +198,8 @@
 
 [Keyboard Input Component](KeyboardInputComponent)
 
+[Fire Extinguisher Handler Component](Test-Plan-for-FireExtinguisherHandlerComponent)
+
 ## Troubleshooting
 
 [MacOS Setup Guide](MacOS-Setup-Guide)
