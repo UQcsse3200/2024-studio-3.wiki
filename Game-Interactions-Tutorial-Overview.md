@@ -35,3 +35,15 @@ This process is repeated for each tutorial step, such as:
 - **Order management tutorial**: Waiting for the creation of an order (triggered by `createOrderPressed`) and then checking for the `[ ]` keys to switch between orders.
 
 Each stage only advances once the corresponding action is completed, ensuring players fully understand the mechanic before moving on to the next one.
+
+## Description
+In the **TutorialScreenDisplay** class, the UI components are initialized using the `setupUI()` method. This sets up the tutorial box, labels, and images that provide instructions to the player. The tutorial proceeds step-by-step using the `advanceTutorialStep()` method, which is triggered by specific player actions such as pressing movement keys, picking up items, or managing dockets.
+
+For instance, the movement tutorial step waits for the player to press W/A/S/D keys to proceed, and subsequent steps introduce more complex actions like switching dockets with `[ ]`.
+
+The tutorial flow follows these main steps:
+
+1. **Step 1**: Teach movement.
+2. **Step 2**: Teach item pickup.
+3. **Step 3**: Teach order creation and management.
+4. **Step 4**: Completion and transition to the main game.
