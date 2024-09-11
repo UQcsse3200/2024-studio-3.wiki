@@ -25,7 +25,7 @@ The height of the sprite was chosen based on the height of the benches. We wante
 What the uploaded image of movement looks like
 ![image](https://github.com/user-attachments/assets/bfeafe7a-83dc-489d-95ec-0d62c81960e6)
 
-The new sprite model will use an atlas style function to run through the image and identify each 32x32 sprite within the image. Each sprite png utilises 32 individual sprites in order to accomplish this animation. In order to achieve this feature, 928 individual sprites were created (😮)
+The new sprite model will use an atlas style function to run through the image and identify each 32x32 sprite within the image. Each sprite png utilises 32 individual sprites in order to accomplish the walk cycle animation. In order to achieve this feature, 928 individual sprites were created (😮)
 
 # Visualisation of player item holding
 ## Overview
