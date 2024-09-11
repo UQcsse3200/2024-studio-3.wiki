@@ -14,10 +14,8 @@ Image of the new sprite
 
 ![image](https://github.com/user-attachments/assets/5dd2939b-aebf-49ba-a1dc-d38395cdb9a8)
 
-Talk about what height we chose the sprite to be
-- we wanted the height to be just above the benches
-- (include an image of the sprite next to benches)
-- reasoning?
+The height of the sprite was chosen based on the height of the benches. We wanted the height of the sprite to be just above the benches such that when the sprite walks behind the benches you can still see him.
+
 
 # Visualisation of player movement
 ## Overview
@@ -34,9 +32,11 @@ The new sprite model will use an atlas style function to run through the image a
 - Drawing the sprite holding each item in a certain manner
 - The decisions made to draw the sprite holding it in this manner
 - What items will be rendered on the player
+- How the code was implemented to update the sprite on which item to hold
 
 ### Option 1
 Option 1 shows the sprite holding spherical ingredients above their head.
+
 ![image](https://github.com/user-attachments/assets/2ea1273d-5cfa-4518-8b6a-e808ae0fb5f5)
 
 ### Option 2
@@ -52,7 +52,7 @@ An example of option 1 being used on spherical ingredients (strawberries)
 An example of option 2 being used on cylindrical ingredients (fish)
 ![image](https://github.com/user-attachments/assets/fe336e62-83e0-424e-8383-c5a7cd439529)
 
-List of items that will be drawn for the sprite to hold:
+### List of items that will be drawn for the sprite to hold:
 Ingredients:
 Raw acai
 Chopped acai
@@ -85,3 +85,4 @@ Other Items:
 Fire Extinguisher
 Plates (Empty)
 
+### How it was implemented
