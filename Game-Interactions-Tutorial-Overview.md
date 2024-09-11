@@ -7,8 +7,11 @@ The tutorial system is designed to help new players familiarise themselves with 
 ## UML
 
 The UML below details the relations between the different classes created to successfully implement the tutorial system. 
-![sequence diagram](https://github.com/user-attachments/assets/a0a077ee-825a-480d-84e5-c24147fa6221)
-![uml](https://github.com/user-attachments/assets/5d656b19-0b6d-4f57-9545-af16987f568e)
+![uml](https://github.com/user-attachments/assets/43da837a-0efb-4017-b942-b41002284cd1)
+
+# Sequence Diagram
+The sequence diagram below shows the order in which the tutorial is working and access data from different classes
+![sequence diagram](https://github.com/user-attachments/assets/da0a0303-c809-4618-a4a5-96e33dc1123f)
 
 
 ## Usage Summary
@@ -79,5 +82,11 @@ The tutorial system design was inspired by simple and effective onboarding pract
 
 The design decisions were made with **usability heuristics** in mind, particularly focusing on **recognition rather than recall**. Visual elements and familiar control schemes reduce the cognitive load on players, allowing them to focus on learning the mechanics without being overwhelmed.
 ![Screenshot 2024-09-11 at 7 50 55 pm](https://github.com/user-attachments/assets/31ee5391-b116-4fa3-adb7-49372fccab34)
+
+# Video testing
+
+https://github.com/user-attachments/assets/70fd26bd-7067-47f5-a730-90157db52605
+
+
 
 
