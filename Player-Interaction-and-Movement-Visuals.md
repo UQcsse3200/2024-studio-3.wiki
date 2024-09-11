@@ -37,6 +37,7 @@ The new sprite model will use an atlas style function to run through the image a
 
 ### Option 1
 Option 1 shows the sprite holding spherical ingredients above their head.
+
 ![image](https://github.com/user-attachments/assets/ef3c5099-ac8f-4004-8d8c-356a02c2d168)
 
 ### Option 2
