@@ -8,8 +8,6 @@
 >
 >&nbsp;&nbsp;&nbsp;[Ingredient Station Handler Component](#ingredient-station-handler-component)
 >
->&nbsp;&nbsp;&nbsp;[Fire Extinguisher Handler Component](#fire-extinguisher-handler-component)
->
 >&nbsp;&nbsp;&nbsp;[Station Chopping Component](#station-chopping-component)
 >
 >&nbsp;&nbsp;&nbsp;[Station Collection Component](#station-collection-component)
@@ -17,6 +15,8 @@
 >&nbsp;&nbsp;&nbsp;[Station Cooking Component](#station-cooking-component)
 >
 >&nbsp;&nbsp;&nbsp;[Station Serving Component](#station-serving-component)
+>
+>&nbsp;&nbsp;&nbsp;[Fire Extinguisher Handler Component](#fire-extinguisher-handler-component)
 
 
 # Introduction
