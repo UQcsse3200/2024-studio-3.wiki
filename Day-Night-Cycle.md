@@ -6,6 +6,14 @@ The main functionality of this feature is to;
 * Track time to the interval of 5 minutes which then triggers the end of day cycle.
 * Once the end of day condition is met, the game time is paused and certain events are triggered to ultimately dispose game components and to transition to a new day.
 
+## Key Attributes and Fields
+* `logger (Logger)`: Used to log events and activities
+* `FIVE_MINUTES (long)`: Constant representing 5 minutes
+* `lastCheckTime(long)`: Stores last time check interval
+* `gameTime (GameTime)`: checks and manipulates the time in game
+* `endOfDayTriggered (boolean)`: flag which defines whether the end of day sequence has been triggered.
+* `enddayEventHandler (EventHandler)`: Manages events and listens to events within this cycle.
+
 ## Methods
 * `create()`: Sets up event listeners for handling the new day. Listens for "temp" event.
 * `update()`: Constantly checks the game time and compares the last interval to the variable containing 5 minutes of elapsed time, triggering the end of day cycle.
