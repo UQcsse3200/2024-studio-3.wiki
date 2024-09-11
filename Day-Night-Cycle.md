@@ -5,6 +5,7 @@ The DayNightService class manages the day/night cycle in the game. It uses GameT
 The main functionality of this feature is to;
 * Track time to the interval of 5 minutes which then triggers the end of day cycle.
 * Once the end of day condition is met, the game time is paused and certain events are triggered to ultimately dispose game components and to transition to a new day.
+* Event Handling by triggering events, allowing for other components such as displays to listen and repsond.
 
 ## Key Attributes and Fields
 * `logger (Logger)`: Used to log events and activities
