@@ -50,3 +50,31 @@ The **Entity Component System (ECS)** architecture is used to keep the tutorial 
 The tutorial uses a **switch-case** structure to manage the flow between different stages. This approach ensures that each step is completed sequentially and that players are required to perform the necessary actions before moving forward.
 
 Additionally, the `TutorialTextDisplay` component, based on the `TextDisplay` component, handles dynamic text rendering. It updates character-by-character for a more immersive experience, but allows skipping by pressing ENTER.
+
+# Design
+
+## Introduction
+
+The design of the tutorial system focuses on being intuitive and non-intrusive. The system progressively introduces new concepts, ensuring that players can comfortably learn each mechanic before moving on to the next. The UI elements, including text instructions and visual aids, are carefully designed to be clear and easy to understand.
+
+### Tutorial Breakdown
+
+1. **Tutorial Box**: Displays instructions and feedback for each tutorial step.
+2. **Movement Tutorial**: Instructs the player to use W/A/S/D keys to move, supported by an image of the controls.
+3. **Item Pickup Tutorial**: Instructs the player to press `E` to pick up items, with a visual aid for clarity.
+4. **Order Management Tutorial**: Teaches players to create orders and switch between them using `[ ]` keys.
+5. **Completion Step**: Ends the tutorial and transitions the player to the main game.
+
+## Design Justifications
+
+### Inspiration and Theory
+
+The tutorial system design was inspired by simple and effective onboarding practices in games like [[Overcooked](https://www.xbox.com/en-AU/games/store/overcooked/BP8WDV3T37N7)](https://www.xbox.com/en-AU/games/store/overcooked/BP8WDV3T37N7), where players are gradually introduced to the game's core mechanics through interactive instructions. The idea was to focus on a **step-by-step learning process** that keeps players engaged without overwhelming them.
+
+### Design Advantages
+
+- **Simplified Learning**: Each step focuses on one specific mechanic, ensuring that players are not bombarded with too much information at once. This improves retention and enhances the player's ability to apply what they’ve learned.
+- **Visual Cues**: Clear visual aids accompany the instructions to reinforce the actions that players need to perform, helping users with varying levels of experience to understand the mechanics easily.
+- **Step-by-Step Guidance**: The tutorial progresses only when the player successfully completes each step, ensuring that no critical information is missed. This structured approach helps reduce confusion and prevents players from skipping over key mechanics.
+
+The design decisions were made with **usability heuristics** in mind, particularly focusing on **recognition rather than recall**. Visual elements and familiar control schemes reduce the cognitive load on players, allowing them to focus on learning the mechanics without being overwhelmed.
