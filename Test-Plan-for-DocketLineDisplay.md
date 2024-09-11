@@ -71,3 +71,8 @@
 
 - **Purpose:** While primarily tested through unit tests, visual verification may be necessary to confirm that the pin line is correctly displayed on the screen.
 - **Scenario:** Manually verify that the `pineLine` image is visually displayed in the correct position on the screen during gameplay.
+
+The following video demonstrates the resizing functionality added to DocketLineDisplay. 
+
+https://github.com/user-attachments/assets/446cf6c1-a8ab-4ce3-98c5-55e1bff139b9
+
