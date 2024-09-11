@@ -155,3 +155,11 @@ ServiceLocator.getLevelService.setCurrGold(50);
 ```
 
 [To Top](#table-of-contents)
+
+## Test Plan
+
+Several tests were written under LevelComponentTest and LevelSystemTest in order to automatically test various methods and logics. Visual tests also played a substantial role for verifying logic, mainly for spawning, incrementing levels and gold persistence. In order to verify spawning, levels have a predetermined number of customers they should spawn, therefore, in order to test this, run the game, enter the game and count how many customers spawn on screen. Totals can be seen under [Implementation Summary](#implementation-summary). 
+
+To verify levels were incrementing correctly, then enter the game, wait for all customers to spawn and quit back to the main menu. Re-enter the game. The same amount of customers should spawn, signifying the level did not increase. In order to go to a new level, the player must press `P` in order to display the end of day display. When exiting this, the level should increment, and this can be verified by cross referencing how many customers spawned vs how many should spawn according to the level. 
+
+With gold preservation, this can be tested by generating gold either through the service window or waiting for a docket to expire, and when going to the next level, the gold will remain the same.
