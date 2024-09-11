@@ -9,36 +9,28 @@ The end of day screen is to provide players with a comprehensive overview of the
 The EndDayDisplay class is intended to display to the player their end of day summary in which a moral decision will also be made. The objective of this task is to stop the player from moving and display a screen once 'p' is pressed. This task extends UIComponent. 
 
 Key Components and Fields
-
-* `layout (Table)`: This is the primary layout manager for this UI component, holding and organizing all the sub-components like labels, buttons, and lists in a structured form.
-
-* `isVisible (boolean)`: A flag to track the visibility state of this component, used to show or hide the UI dynamically based on game events or user interactions.
-
-* `game (MainGameScreen)`: A reference to the main game screen, which allows this component to interact with broader game controls like pausing and resuming the game when this display is shown or hidden.
-
-* `dayEndImage (Image)`: Holds the graphical representation for the day end, such as an image summarizing the events or achievements of the day.
+- **`layout (Table)`**: The main layout manager that organizes the UI elements on the screen.
+- **`isVisible (boolean)`**: Tracks whether the end-of-day screen is currently visible.
+- **`gameScreen (MainGameScreen)`**: Reference to the main game screen, allowing interaction with the game state (e.g., pausing and resuming the game).
+- **`game (GdxGame)`**: The game instance, used for transitioning between different game screens or states.
+- **`birdImage (Image)`**: An image of a bird that animates across the screen when the end-of-day screen is shown.
+- **`goldLabel (Label)`**: Displays the amount of gold the player has earned. It animates the change in gold value when updated.
+- **`currentGold (int)`**: The current amount of gold earned by the player.
+- **`startGold (int)`**: The initial amount of gold the player had at the start of the day.
 
 Constructor
-
-* `EndDayDisplay(MainGameScreen game)`: Initializes a new instance of the EndDayDisplay with a reference to the MainGameScreen. This is crucial for integrating with the game’s main functionalities like screen management and inter-component communications.
+- **`EndDayDisplay()`**: Constructs a new instance of the end-of-day screen. It sets the initial gold amount and registers event listeners to handle gold updates, customer spawns, and screen visibility.
 
 Method
-
-* `create()`: Sets up the initial UI elements within the layout including the background, images, labels, and lists. It also configures the stage and adds the layout to it, making this component ready for display.
-
-* `initializeUI()`: Configures the UI components like labels for day summaries and lists for customer statuses, adds them to the layout, and sets up interactions like button clicks. It styles and organizes these elements within the layout.
-
-* `setupInputListener()`: Adds input processing to handle user interactions, such as key presses. This is used to toggle the visibility of this UI component through specific key events.
-
-* `show()`: Makes the EndDayDisplay visible and pauses the game, indicating that the end-of-day summary is being displayed. This changes the isVisible state and updates the layout's visibility correspondingly.
-
-* `hide()`: Hides the EndDayDisplay and resumes the game, reflecting that the gameplay is continuing after closing the day’s summary. This toggles the isVisible state and updates the layout's visibility.
-
-* `toggleVisibility()`: Toggles between showing and hiding this UI component, useful for quickly switching its visible state based on user interaction or game events.
-
-* `draw(SpriteBatch batch)`: A method that would handle the drawing of this component if manual drawing was needed. In this setup, drawing is delegated to the stage, so this method might simply ensure integration into the rendering pipeline.
-
-* `setStage(Stage stage)`: Overridden to set the stage for this component, which could be used for testing or when changing the stage context in which this component operates.
+- **`create()`**: Initializes the layout and UI elements, setting up the background, images, and customer lists. It also sets up event listeners to respond to game events such as the end of the day and gold updates.
+- **`show()`**: Makes the end-of-day screen visible. It pauses the game, animates the bird image, and starts the gold change animation.
+- **`hide()`**: Hides the end-of-day screen, resumes the game, and transitions to the next phase (such as the next day or moral decision screen).
+- **`toggleVisibility()`**: Toggles between showing and hiding the end-of-day screen.
+- **`handleGoldUpdate(int gold)`**: Updates the displayed gold value based on the new amount of gold passed via an event.
+- **`setupImages()`**: Loads and positions the bird image and other visual elements on the screen.
+- **`initializeUI()`**: Sets up the primary UI layout, including the gold display and customer lists.
+- **`updateCustomerList(String customerName)`**: Adds a new customer name to the list of customers and updates the UI.
+- **`animateGoldChange()`**: Animates the transition from the starting gold amount to the current gold amount.
 
 <img width="1277" alt="Screenshot 2024-08-29 at 11 40 18 am" src="https://github.com/user-attachments/assets/dbc9924b-2c1f-4e76-aa44-1ea69762aa7a">
 
@@ -46,4 +38,6 @@ Method
 UML diagram of EndDayDisplay
 
 <img width="476" alt="Screenshot 2024-08-29 at 11 41 01 am" src="https://github.com/user-attachments/assets/6c882fd7-9ac3-4bbe-93a7-dfd563e00932">
+
+<img width="419" alt="Screenshot 2024-09-12 at 4 39 31 am" src="https://github.com/user-attachments/assets/75978252-8d30-4f8e-8cbc-678dadc8ff72">
 
