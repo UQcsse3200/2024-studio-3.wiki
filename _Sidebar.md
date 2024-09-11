@@ -97,7 +97,7 @@
   <summary>Moral System</summary>
 
   * [Moral Decision Display](Moral-Decision-Display)
-  * [Moral](Moral)
+  * [Moral Decision](Moral-Decision)
 </details>
 
 <details>
