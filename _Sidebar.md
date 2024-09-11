@@ -11,7 +11,7 @@
 <details>
   <summary>Scoring System</summary>
 
-  * [Inventory System](Inventory-System)
+  * [Scoring System](Scoring-System)
 </details>
 
 <details>
