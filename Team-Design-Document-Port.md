@@ -1,5 +1,18 @@
 # Table of Contents
 
+> [Summary](#Summary)
+>
+> [Gameplay Loop](#Gameplay-Loop)
+>
+> [Story/Setting](#Storysetting)
+>
+> [Emotional Goals](#Emotional-goals)
+>
+> [Art Style](#Art-style)
+>
+> [Code Style](#Code-style)
+>
+
 # Summary
 
 The goal is to make a story driven game with moral dillemas, a stressful cooking experience, different endings and resource management (currency mostly). Basically, combined Overcooked with Papers Please. 
