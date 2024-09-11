@@ -60,8 +60,42 @@ For example to create a new station:
 ```
 1. Start with a standard new entity with `TextureRenderComponent`,`PhysicsComponent`,`ColliderComponent`
 2. Add a `StationItemHandlerComponent` which allows the station to interact with items
+The above code refers to a basic station which does not have any animations. For an station with an attached animation the following code strcuture should be used:
+```java
+public static Entity createOven() {
+    AnimationRenderComponent animator =
+            new AnimationRenderComponent(ServiceLocator.getResourceService().getAsset("images/stations/oven/oven.atlas", TextureAtlas.class));
+    System.out.println("Adding Oven animation");
+    animator.addAnimation("Oven", 0.2f, Animation.PlayMode.LOOP);
+    animator.addAnimation("OvenDefault", 0.2f, Animation.PlayMode.LOOP);
+    
+    
+    Entity oven = new Entity()
+       
+        .addComponent(new PhysicsComponent())
+        .addComponent(new ColliderComponent().setLayer(PhysicsLayer.OBSTACLE))
+        .addComponent(new InteractionComponent(PhysicsLayer.INTERACTABLE))
+        .addComponent(new TooltipsDisplay())
+        .addComponent(new StationCookingComponent())
+        .addComponent(new StationItemHandlerComponent("oven", new ArrayList<>()))
+        .addComponent(new InventoryComponent(1, 0));
 
-This creation code is called in the ForestGameArea.java, which is where we spawn our entities. 
+    
+    oven.scaleHeight(0.64f);
+    PhysicsUtils.setScaledCollider(oven, 1f, 1f);
+
+    // Add station reference
+    PhysicsComponent physicsComponent = oven.getComponent(PhysicsComponent.class);
+    Body body = physicsComponent.getBody();
+    body.setUserData(oven);
+    oven.addComponent(animator);
+    animator.startAnimation("Oven");
+    return oven;
+  }
+```
+
+This creation code is called in the ForestGameArea.java, which is where we spawn our entities.
+
 
 
 ## **Station Components**
