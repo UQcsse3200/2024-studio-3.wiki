@@ -17,10 +17,12 @@
 >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Accessing the EventHandler](#accessing-the-eventhandler)
 >
 >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Triggering a New Level](#triggering-a-new-level)
+>
+>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Using Gold](#using-gold)
 
 # Introduction
 
-The Level System is what defines the number of customers spawning depending on the level, and how 'difficult' each level should be - with 'difficulty' being defined as the number of interactions required to successfully get through the day, meaning levels with a 'higher difficulty' require more interactions in order for the player to get complete the day.
+The Level System is what defines the number of customers spawning depending on the level, and how 'difficult' each level should be - with 'difficulty' being defined as the number of interactions required to successfully get through the day, meaning levels with a 'higher difficulty' require more interactions in order for the player to get complete the day. It also stores the player's gold, so that between levels it is not reset.
 
 The back-end of the Level System is comprised of two parts, a `LevelService` and a `LevelComponent`. The `LevelService` acts as a way of globally handling and tracking events related to levels - mainly for triggering them. The `LevelComponent` acts as sort of spawn controller which is added to an `Entity` in order to control when and what customers are spawned on screen.
 
@@ -83,19 +85,23 @@ Speaking of, here is the `toggleNowSpawning()` method
 
 ![image](https://github.com/user-attachments/assets/226d13ad-4e1d-4cbc-bbdd-16cea2cba1aa)
 
-Now the reason why I use a `Component` in the first place is because the `Entity` class has a very nice method which is `update()` for asynchronous code which can be called constantly (I didn't know about `scheduledEvents`)
+Now the reason why I use a `Component` in the first place is because the `Entity` class has a very nice method which is `update()` for asynchronous code which can be called constantly (I didn't know about `scheduledEvents`). When the conditions are correct, a few methods are called.
 
 ![image](https://github.com/user-attachments/assets/ccabca6c-b2b1-464f-9e72-653d1329cccd)
 
-And finally, in the `create()` method in `ForestGameArea`, the event `spawnCustomer` is registered (the event triggered during the hijacked `update()` method).
+Most importantly, `spawnCustomer()`, which calls a random event from an `Entity` in `ForestGameArea` to spawn a customer.
 
-![image](https://github.com/user-attachments/assets/b94bf2d8-ed85-45fb-b4eb-9493be52f232)
+![image](https://github.com/user-attachments/assets/e9be88e5-cba0-4537-8200-d7b5274c159a)
 
-And this is what the `spawnCustomer()` method looks like, again, in the `ForestGameArea` class (it was conveniently already here)
+This is the method for creating the `Entity` object that has the `EventHandler` which listens for all the customer spawning events.
 
 ![image](https://github.com/user-attachments/assets/15c0c13c-95eb-4bd7-a4ec-59d5abb38a1e)
 
+These are the various methods called by the multiple spawning events.
+
 ![image](https://github.com/user-attachments/assets/e5d1d7e2-2785-43bc-8b49-d6028a24bb2c)
+
+And this is what the `spawnCustomer()` method looks like, again, in the `ForestGameArea` class
 
 ![image](https://github.com/user-attachments/assets/323eeab0-01b4-4e43-8579-39f3adea06b4)
 
@@ -135,6 +141,17 @@ As previously outlined, in order to go to a new level, the event `startLevel` mu
 ```
 Entity spawnController = LevelFactory.createSpawnControllerEntity();
 eventHandler.trigger("startLevel", 1);
+```
+
+#### Using Gold
+
+In order to use gold, there are two very simple set and get methods that can be called at any time. These are `.getCurrGold()` and `.setCurrGold(int)`:
+
+<ins>Example:</ins>
+
+```
+int gold = ServiceLocator.getLevelService.getCurrGold();
+ServiceLocator.getLevelService.setCurrGold(50);
 ```
 
 [To Top](#table-of-contents)
