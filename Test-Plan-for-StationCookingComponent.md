@@ -3,7 +3,7 @@ The purpose of this plan is to test the basic functionality of the cooking compo
 * **Framework:** JUnit4
 * **Objects Used:** Oven, Stove
 
-# Test Cases - Testing ChoppingComponent
+# Test Cases - Testing CookingComponent
 ## Start Ingredient Cooking
 ### Purpose:
 The purpose of this test is to verify that the StationCookingComponent correctly starts cooking the ingredient when the appropriate event is triggered. 
