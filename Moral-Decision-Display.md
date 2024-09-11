@@ -1,4 +1,4 @@
-Moral System #102 by Team 8
+[Moral System](https://github.com/UQcsse3200/2024-studio-3/issues/102) by Team 8
 
 # **Description**
 
