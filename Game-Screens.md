@@ -15,7 +15,7 @@ Screens can also be split into different Game Areas which can be used to create 
 
 # Development of game title screen logo
 
-Logo was designed and developed using [canva](https://www.canva.com/).
+Logo was designed and developed using [canva](https://www.canva.com/). We decided to go for red theme since we thought it aligned with the title 'beastly'. We browsed through canva and tried different designs until we found we liked and decided on keeping it. 
 
 ![Beastly](https://github.com/user-attachments/assets/ad7bdc6a-aa01-49a3-b9df-50850859affe)
 
@@ -38,7 +38,7 @@ Button changes to a red color when hovered over
 
 <img width="1000" alt="Screenshot 2024-09-11 at 12 36 07 am" src="https://github.com/user-attachments/assets/e2905018-dd09-44f0-aa12-520eb93e8273">
 
-# Spawning stuffs at the background
+# Spawning aninamls/food items in the background
 The images of food and customers have been taken and generated at random. They spin and move around the screen at random positions.
 This is achieved by using the Image class to render the images and adding actions to it. It enables us to rotate specified degrees and also to move it from one point to another. The random position and movement is achieved by using a random generating function. For despawning of the objects, we setup a timer that removes any object that has completed its movement.
 
@@ -80,5 +80,5 @@ Then, register the new screen in `GDXGame.java` by adding `NEW_SCREEN` to `Scree
 ```
 
 ## UML Diagram
-Below is a UML diagram for MainMenuDisplay. It oulines the functions being used along with the classes it uses.
+Below is a UML diagram for MainMenuDisplay. It oulines the functions being used along with the classes it uses. This provides a detailled summary of how we were able to create the main menu screen specifically the spawning of the items in the background.
 <img width=1000 alt="uml diagram for main menu display" src="https://github.com/user-attachments/assets/5f664781-1341-4362-ac08-3179aadb04f7">
