@@ -8,6 +8,10 @@ This documentation describes the structure and functionality of the PauseMenuDis
 - **PauseMenuDisplay**: Displays the pause menu, allowing the player to interact with the game by using the buttons provided.
 - **PauseMenuActions**: Handles the actions triggered by the buttons on the pause menu (e.g., resume, restart, settings, quit).
 
+## Description
+![image](https://github.com/user-attachments/assets/426e8e69-9495-4b2b-b67c-b3c0bbdc6354)
+
+
 ## Components of `PauseMenuDisplay`
 
 The PauseMenuDisplay class consists of several key components for rendering the pause menu:
