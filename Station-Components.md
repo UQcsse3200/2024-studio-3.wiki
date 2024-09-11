@@ -66,11 +66,7 @@ Each station utilizes this component to have a corresponding list of acceptable 
 [To Top](#table-of-contents)
 # Station Submission Component
 The submission component is the station where the player can submits an item which will be marked against the criteria given from the selected customer.
-This station used an animation to clearly identify where meals need to be submitted by the player. The following sprite map was used:
-
-![Servery Station Animation Sprite Sheet](https://github.com/UQcsse3200/2024-studio-3/blob/team3/Servery-Art-Creation/source/core/assets/images/stations/Servery_Animation/Servery.png)
-
-It's initialised to retrieve the ticketDetails class so that it can be called to compare against the items submitted by the player.
+This station used an animation to clearly identify where meals need to be submitted by the player. It's initialised to retrieve the ticketDetails class so that it can be called to compare against the items submitted by the player.
  
     public void create() {
         entity.getEvents().addListener("Station Interaction", this::handleInteraction);
