@@ -37,8 +37,8 @@ This process is repeated for each tutorial step, such as:
 Each stage only advances once the corresponding action is completed, ensuring players fully understand the mechanic before moving on to the next one.
 
 ## Description
-The TutorialScreenDisplay class is responsible for managing the tutorial flow and rendering UI components. A TutorialTextDisplay component handles text-based instructions, which guide the player through each stage of the tutorial.
+The **TutorialScreenDisplay** class is responsible for managing the tutorial flow and rendering UI components. A `TutorialTextDisplay` component handles text-based instructions, which guide the player through each stage of the tutorial.
 
-The advanceTutorialStep() method controls the transition between different steps. At each step, the tutorial waits for specific inputs from the player (such as movement, item interaction, or order management), and the corresponding text instructions are displayed on the screen using the createTextBox() method, which updates the TutorialTextDisplay.
+The `advanceTutorialStep()` method controls the transition between different steps. At each step, the tutorial waits for specific inputs from the player (such as movement, item interaction, or order management), and the corresponding text instructions are displayed on the screen using the `createTextBox()` method, which updates the `TutorialTextDisplay`.
 
-Once the required actions are completed, the tutorial moves to the next stage. When all steps are completed, the completeTutorial() method informs the player that the tutorial is over and transitions to the main game.
+Once the required actions are completed, the tutorial moves to the next stage. When all steps are completed, the `completeTutorial()` method informs the player that the tutorial is over and transitions to the main game.
