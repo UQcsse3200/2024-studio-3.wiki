@@ -1,10 +1,8 @@
 ## Introduction
 
-## Initialising the ..
+## Functionality
 
 ## Methods
-
-## Attributes
 
 ## Events
 
