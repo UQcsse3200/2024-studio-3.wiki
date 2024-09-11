@@ -93,6 +93,25 @@ public static Entity createBaseCustomer(Vector2 targetPosition, int Customer_id)
     }
 ```
 
-## 
+## GhostAnimationController
+yeah ik the name is outdated
+GhostAnimationController adds a listener for another class to trigger the animation. It does this by referencing the "walk" animation cycle in the anima's atlas file, which is then triggered by NPCFactory on spawn.
+
+```java
+public class GhostAnimationController extends Component {
+  AnimationRenderComponent animator;
+
+  @Override
+  public void create() {
+    super.create();
+    animator = this.entity.getComponent(AnimationRenderComponent.class);
+    entity.getEvents().addListener("wanderStart", this::animateWander);
+  }
+
+  void animateWander() {
+    animator.startAnimation("walk");
+  }
+}
+```
 # UML Diagram
 ![UML SPRINT 2 drawio](https://github.com/user-attachments/assets/65ba38f9-bb84-44fe-97f2-f10de0425e37)
