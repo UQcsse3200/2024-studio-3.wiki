@@ -93,7 +93,10 @@
   * [End of Day Display](End-of-Day-Display)
 </details>
 
+<details>
+  <summary>Day Night Cycle</summary>
   * [Day/Night Cycle](Day-Night-Cycle)
+</details>
 
 <details>
   <summary>Moral System</summary>
