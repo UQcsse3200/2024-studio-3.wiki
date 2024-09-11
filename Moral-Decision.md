@@ -10,5 +10,6 @@ When a decision is made, the system updates the current morality score, which re
 
 # **UML**
 UML diagram of MoralDecision.java, Decision.java, and MoralEnum.java
+
 <img width="341" alt="Screenshot 2024-09-11 at 11 05 59 pm" src="https://github.com/user-attachments/assets/d4ad0625-d39b-41e4-9e85-274afba4dbbb">
 
