@@ -40,7 +40,7 @@ Option 1 shows the sprite holding spherical ingredients above their head.
 ![image](https://github.com/user-attachments/assets/2ea1273d-5cfa-4518-8b6a-e808ae0fb5f5)
 
 ### Option 2
-Option 2 shows the sprite holding cylindrical ingredients under neath their arm.
+Option 2 shows the sprite holding cylindrical ingredients over one shoulder / held from one arm.
 ![image](https://github.com/user-attachments/assets/a19cde9f-1e8d-4526-a277-5da03418e113)
 
 ### Overview of options
