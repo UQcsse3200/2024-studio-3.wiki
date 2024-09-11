@@ -88,3 +88,13 @@ Other Items:
 ### How it was implemented
 
 The change of sprite visualisation was handled through switch cases that check what item is in the first slot of the player's inventory and identifying the item type of it. Once updateLabel has correctly identified the item it updates the sprite on which item to hold.
+
+### Testing
+To confirm that the correct animation is used for each movement, the verify function is used to ensure the correct animation is starting. 
+e.g.
+```
+pac.create();
+
+        pac.animateLeft();
+        verify(pac).animateLeft();
+        verify(animator).startAnimation("Character_Left");
