@@ -31,7 +31,7 @@ The blender station is used for combining ingredients for certain recipes. This 
 ![cutting board](https://github.com/user-attachments/assets/680e71ca-eb20-42e8-8fa5-ccae347e285b)
 This station will allow the player to cut up ingredients to a suitable size dependent on what is required for the recipe. The primary use of this will be cutting fresh produce for salads or smoothies. 
 
-# Station Submission Component
+### Submission Station
 ![Servery Station Animation Sprite Sheet](https://github.com/UQcsse3200/2024-studio-3/blob/team3/Servery-Art-Creation/source/core/assets/images/stations/Servery_Animation/Servery.png)
 The submission component is the station where the player can submits an item which will be marked against the criteria given from the selected customer.
 This station used an animation to clearly identify where meals need to be submitted by the player. The following sprite map was used:
