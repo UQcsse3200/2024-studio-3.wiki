@@ -7,6 +7,9 @@ The tutorial system is designed to help new players familiarise themselves with 
 ## UML
 
 The UML below details the relations between the different classes created to successfully implement the tutorial system. 
+![sequence diagram](https://github.com/user-attachments/assets/a0a077ee-825a-480d-84e5-c24147fa6221)
+![sequence diagram](https://github.com/user-attachments/assets/15274b72-060e-41fd-a6bc-72e3e089b097)
+
 
 **really cool diagram**
 
