@@ -9,6 +9,12 @@
 </details>
 
 <details>
+  <summary>Scoring System</summary>
+
+  * [Inventory System](Inventory-System)
+</details>
+
+<details>
   <summary>Food Recipes</summary>
 
   * [Food Recipes]()
