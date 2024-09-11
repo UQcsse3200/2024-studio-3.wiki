@@ -2,6 +2,7 @@
 
 >[Introduction](#Introduction)
 >
+>&nbsp;&nbsp;&nbsp;[Station Item Handler Component](#station-item-handler-component)
 >
 >&nbsp;&nbsp;&nbsp;[Station Animation Controller](#station-animation-controller)
 >
@@ -14,8 +15,6 @@
 >&nbsp;&nbsp;&nbsp;[Station Collection Component](#station-collection-component)
 >
 >&nbsp;&nbsp;&nbsp;[Station Cooking Component](#station-cooking-component)
->
->&nbsp;&nbsp;&nbsp;[Station Item Handler Component](#station-item-handler-component)
 >
 >&nbsp;&nbsp;&nbsp;[Station Serving Component](#station-serving-component)
 
