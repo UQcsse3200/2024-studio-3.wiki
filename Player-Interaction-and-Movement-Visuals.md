@@ -93,8 +93,9 @@ The change of sprite visualisation was handled through switch cases that check w
 To confirm that the correct animation is used for each movement, the verify function is used to ensure the correct animation is starting. 
 e.g.
 ```
-pac.create();
+    pac.create();
 
-        pac.animateLeft();
-        verify(pac).animateLeft();
-        verify(animator).startAnimation("Character_Left");
+    pac.animateLeft();
+    verify(pac).animateLeft();
+    verify(animator).startAnimation("Character_Left");
+```
