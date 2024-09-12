@@ -41,6 +41,6 @@ Method
 # **UML**
 
 UML UPDATED
+![oo](https://github.com/user-attachments/assets/25ae86fa-7630-417d-9881-0764f7b44d37)
 
-<img width="419" alt="Screenshot 2024-09-12 at 4 39 31 am" src="https://github.com/user-attachments/assets/75978252-8d30-4f8e-8cbc-678dadc8ff72">
 
