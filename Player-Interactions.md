@@ -56,6 +56,45 @@ private void updateFixtures() {
     collidingFixtures.removeAll(toRemove);
 }
 ```
+##Outline Feature
+An outline effect has been added to highlight interactable objects when the player is nearby, giving a clear visual cue. This outline is dynamically applied based on proximity to the object.
+The OutlineComponent is responsible for adding and removing an outline effect on interactable objects.
+
+###Dynamic Outline Application in SensorComponent
+The SensorComponent now interacts with the OutlineComponent to apply outlines to nearby interactable objects. This improves the visual feedback for the player.
+```java
+private void addOutlineToFixture(Fixture fixture) {
+    BodyUserData userData = (BodyUserData) fixture.getBody().getUserData();
+    if (userData != null && userData.entity != null) {
+        Entity entity = userData.entity;
+        OutlineComponent outline = entity.getComponent(OutlineComponent.class);
+        if (outline != null) outline.setOutlined(true);
+    }
+}
+
+private void removeOutlineFromFixture(Fixture fixture) {
+    BodyUserData userData = (BodyUserData) fixture.getBody().getUserData();
+    if (userData != null && userData.entity != null) {
+        Entity entity = userData.entity;
+        OutlineComponent outline = entity.getComponent(OutlineComponent.class);
+        if (outline != null) outline.setOutlined(false);
+    }
+}
+```
+### Outline Rendering
+In the OutlineComponent, the outline is dynamically rendered whenever the object is near the player.
+
+```java
+@Override
+public void render(SpriteBatch batch) {
+    if (isOutlined) {
+        addOutline(batch);  // Apply the outline effect
+    } else {
+        removeOutline(batch);  // Reset to normal rendering
+    }
+}
+```
+
 ## PlayerActions
 
 ### update() Method
