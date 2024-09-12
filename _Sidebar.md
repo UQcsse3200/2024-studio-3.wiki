@@ -210,6 +210,8 @@
 
 [Fire Extinguisher Handler Component](Test-Plan-for-FireExtinguisherHandlerComponent)
 
+[Score System](https://github.com/UQcsse3200/2024-studio-3/wiki/Score-System-Component-Test-Plan)
+
 ## Troubleshooting
 
 [MacOS Setup Guide](MacOS-Setup-Guide)
