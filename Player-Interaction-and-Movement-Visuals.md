@@ -143,7 +143,7 @@ entity.getEvents().addListener("updateAnimationEmptyInventory",
                 this::updateAnimationEmptyInventory);
 ```
 
-The ultimate sprite update was handled through a switch case in updateLabel (in the InventoryDisplay class). Called when the player's inventory is updated, the function checks the first (and only) slot in the player's inventory and triggers the corresponding sprite update event for the correct item.
+The ultimate sprite update was handled through a switch case in updateLabel (in the InventoryDisplay class). Called when the player's inventory is updated, the function checks the first (and only) slot in the player's inventory and triggers the corresponding sprite update event for the correct item. The following are simply cases for each different item which explains the lengthy code:
 
 ```
 private void updateLabel(ItemComponent item) {
