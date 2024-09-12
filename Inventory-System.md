@@ -56,7 +56,11 @@ The UML Class Diagram provides a visual guide to understanding the conceptual de
 
 Here is a breakdown of the UML Diagram:
 
-- `Player`: A class class represents the player character in the game.
+- `Player`: A class that represents the player character in the game.
+- `StationFactory`: A class that represents the factory that manages and creates stations. It connects to the `StationMealComponent` since the stations are where the meals are created.
+- `InventoryComponent`: The general inventory component that contains all the functionality to store, manage and fetch items from the inventory of an entity. This is required for both the player and the stations in this example.
+- `Component`: The superclass of all the components used in this game.
+
 //im gonna change the below
 - `Recipe`: An object class that is used to define the requirements and processes to produce certain foods. In the game, the `Player` is expected to use the `Recipe` to provide guidance on how to cook dishes. The `Recipe` is to provide the necessary requirements on the `Ingredient`, `CookingStation` and the `CookingUtensil` in order to produce a specific dish.
 - `Inventory`: A class that stores and manages the items for the `InventoryOwner`. The relationship indicates that an `Inventory` class cannot exist without its `InventoryOwner` class, and each `InventoryOwner` class is only entitled to one `Inventory` class.
