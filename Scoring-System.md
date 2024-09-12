@@ -17,3 +17,7 @@ The Scoring System Display is an extension of Render Component, which will be us
 
 # Scoring System UML Class Diagram
 ![image](https://github.com/user-attachments/assets/fefa17a6-2780-4ccb-90ed-755d565efc56)
+
+Here's an explanation of the scoring system UML diagram:
+- `Component`: The superclass from which all components inherit. 
+- `ScoreSystem`: The component that handles and updates the score of the player based on the combination of ingredients when making a meal.
