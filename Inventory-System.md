@@ -49,8 +49,6 @@ Once both an InventoryDisplay and InventoryComponent are added to an Entity, you
 
 Currently, all displays will be on the bottom left corner of the screen, but in the future, functionality will be added to be able to change where the display is shown, as well as hide and show the display (i.e. for inventories that should only appear when certain interactions occur).
 
-![image](https://github.com/user-attachments/assets/0df9d9e8-1d7e-4254-9179-ac6ebb8967be)
-
 # UML Class Diagram
 The UML Class Diagram provides a visual guide to understanding the conceptual design behind the inventory system component. At this current moment in time, the UML Diagram only serve to represent a surface level of accuracy with the real inventory component. This is due to the fact that not all class attributes and operations has been listed on the diagram that is part of the program itself, but rather only a select few as an example. As the studio has not yet reached a general consensus on how the inventory system is expected to operate, the production of a highly accurate UML Diagram is to be delayed since most class attributes and operations have not been finalised.
 
@@ -73,3 +71,7 @@ This UML Diagram provides a grounded structure for a cooking game in the sense t
 - Recipes can specify the ingredients, utensils and cooking stations that are needed to produce a specific dish.
 - The cooking stations can store their own items including foods, ingredients, and utensils.
 - Foods can only be created through following the requirements and procedures listed on the recipes.
+
+The UML Class Diagram for the InventoryDisplay Component is shown below:
+
+![image](https://github.com/user-attachments/assets/0df9d9e8-1d7e-4254-9179-ac6ebb8967be)
