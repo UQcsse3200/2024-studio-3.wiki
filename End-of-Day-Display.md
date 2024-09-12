@@ -13,10 +13,10 @@ Key Components and Fields
 - **`isVisible (boolean)`**: Tracks whether the end-of-day screen is currently visible.
 - **`gameScreen (MainGameScreen)`**: Reference to the main game screen, allowing interaction with the game state (e.g., pausing and resuming the game).
 - **`game (GdxGame)`**: The game instance, used for transitioning between different game screens or states.
-- **`birdImage (Image)`**: An image of a bird that animates across the screen when the end-of-day screen is shown.
+- **`birdImage, pointImage1, pointImage2, pointImage3 (Image)`**: Visual elements that animate across the screen when displayed.
 - **`goldLabel (Label)`**: Displays the amount of gold the player has earned. It animates the change in gold value when updated.
 - **`currentGold (int)`**: The current amount of gold earned by the player.
-- **`startGold (int)`**: The initial amount of gold the player had at the start of the day.
+- **`STARTING_GOLD (int)`**: Initial gold amount at the beginning of the day, set to the current level’s starting gold.
 
 Constructor
 - **`EndDayDisplay()`**: Constructs a new instance of the end-of-day screen. It sets the initial gold amount and registers event listeners to handle gold updates, customer spawns, and screen visibility.
@@ -28,7 +28,7 @@ Method
 - **`toggleVisibility()`**: Toggles between showing and hiding the end-of-day screen.
 - **`handleGoldUpdate(int gold)`**: Updates the displayed gold value based on the new amount of gold passed via an event.
 - **`setupImages()`**: Loads and positions the bird image and other visual elements on the screen.
-- **`initializeUI()`**: Sets up the primary UI layout, including the gold display and customer lists.
+- **`setupUI()`**: Sets up the primary UI layout, including the gold display and customer lists.
 - **`updateCustomerList(String customerName)`**: Adds a new customer name to the list of customers and updates the UI.
 - **`animateGoldChange()`**: Animates the transition from the starting gold amount to the current gold amount.
 
