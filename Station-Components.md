@@ -106,8 +106,32 @@ public void submitMeal(ItemComponent item) {
 ```
 
 # Station Meal Component
-[For team 1 to add]
+StationMealComponent is based on the structure of StationItemHandlerComponent, adapted to store more than 1 item in the station inventory due to the current set of defined recipes and to trigger meal creation on the correct items being added by the player. 
 
+...java
+private void processMeal() {
+    List<String> possibleRecipes = mealFactory.getRecipe(this.inventoryComponent.getItemNames());
+    
+    if (!possibleRecipes.isEmpty()) {
+        // get first valid recipe
+        // String currentRecipe = possibleRecipes.getFirst();
+        List<IngredientComponent> ingredients = new ArrayList<>();
+
+        // process items to be IngredientComponents
+        for (int index = 0; index < this.inventoryComponent.getCapacity(); index++) {
+            ItemComponent item = this.inventoryComponent.getItemAt(index);
+            if (item != null) {
+                this.inventoryComponent.removeAt(index);
+                ingredients.add((IngredientComponent) item);
+            }
+        }
+        
+        // create and return the first possible meal
+        MealComponent meal = new MealComponent(possibleRecipes.getFirst(), ItemType.MEAL, 0, ingredients, 0);
+        this.inventoryComponent.addItem(meal);
+    }
+}
+...
 
 
 # Fire Extinguisher Handler Component
