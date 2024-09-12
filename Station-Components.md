@@ -133,7 +133,6 @@ private void processMeal() {
 }
 ```
 
-
 # Fire Extinguisher Handler Component
 This is for team 3 to do themselves. 
 merge changes done in this wiki page here https://github.com/UQcsse3200/2024-studio-3/wiki/Fire-Extinguisher 
