@@ -90,6 +90,8 @@
   * [Customer Interaction](Customer-Interaction)
   * [PathFollowTask Test](PathFollowTask-Test)
   * [Customer Animation](Customer-Animation)
+  * [ActiveAnimalsManager Test](ActiveAnimalsManager-Test)
+  * [CustomerMovementService Test](CustomerMovementService-Test)
 
 
 
