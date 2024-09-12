@@ -56,25 +56,22 @@ The UML Class Diagram provides a visual guide to understanding the conceptual de
 
 Here is a breakdown of the UML Diagram:
 
-- `Player`: A class that represents the player character in the game.
+- `Player`: A class that represents the player character in the game. The player has an `InventoryComponent` which stores what item the player is currently holding.
 - `StationFactory`: A class that represents the factory that manages and creates stations. It connects to the `StationMealComponent` since the stations are where the meals are created.
 - `InventoryComponent`: The general inventory component that contains all the functionality to store, manage and fetch items from the inventory of an entity. This is required for both the player and the stations in this example.
 - `Component`: The superclass of all the components used in this game.
+- `ItemComponent`: The component that stores the generic information required by every item in the game. This component mainly consists of methods to fetch information about the items. Each `ItemComponent` will have exactly one `ItemType`.
+- `ItemType`: An enumeration that stores the different types of items that are present in the game, used by `ItemComponent`.
+- `StationMealComponent`: The meal component used by the station to process and combine the given ingredients into a meal (if the ingredients provided can make a valid meal).
+- `MealComponent`: The component that manages information about the meals, like the quality and price which will be used in the scoring system to evaluate the users rating/score as well as provide revenue when served to customers.
+- `IngredientComponent`: The component that represents the ingredients in a meal which stores whether it is cookable, choppable, or not. This component essentially handles the *preparation* of ingredients (`ItemComponent`s) before they are combined on a station.
 
-//im gonna change the below
-- `Recipe`: An object class that is used to define the requirements and processes to produce certain foods. In the game, the `Player` is expected to use the `Recipe` to provide guidance on how to cook dishes. The `Recipe` is to provide the necessary requirements on the `Ingredient`, `CookingStation` and the `CookingUtensil` in order to produce a specific dish.
-- `Inventory`: A class that stores and manages the items for the `InventoryOwner`. The relationship indicates that an `Inventory` class cannot exist without its `InventoryOwner` class, and each `InventoryOwner` class is only entitled to one `Inventory` class.
-- `Item`: A class that refers to accessible in-game items, for example, a knife or a carrot. This class serves as the base class for all such items in the game. The relationship between the `Item` class and the `Inventory` class indicates that an `Item` cannot exist without its `Inventory`, and that one `Inventory` can hold multiple `Item`s.
-- `CookingUtensil`: A class that represents the kitchen tools and utensils required to produce a specific dish. For example, a knife to chop onions.
-- `Ingredient`: A class that represents the ingredients required to produce a specific dish. For example, eggs to bake a cake.
-- `CookingStation`: A class that represents the cooking appliances that are required to produce a specific dish. For example, an oven to bake pies.
-- `Food`: A class that represents the prepared food items as a result of following the recipe guides. For example, french fries after deep-frying potatoes.
 
 This UML Diagram provides a grounded structure for a cooking game in the sense that:
-- The player can hold and use ingredients and utensils to prepare the food.
-- Recipes can specify the ingredients, utensils and cooking stations that are needed to produce a specific dish.
-- The cooking stations can store their own items including foods, ingredients, and utensils.
-- Foods can only be created through following the requirements and procedures listed on the recipes.
+- The player can use items in their inventory to cook/combine items on a station to create a meal.
+- The station handles whether a meal can be made, and if it can then it creates the meal.
+- The cooking stations can store their own items including ingredients and meals.
+- The quality/score of the food will be calculated using the scoring system described [here](https://github.com/UQcsse3200/2024-studio-3/wiki/Scoring-System).
 
 The UML Class Diagram for the InventoryDisplay Component is shown below:
 
