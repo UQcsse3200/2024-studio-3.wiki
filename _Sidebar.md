@@ -119,7 +119,15 @@
   * [Moral Decision Display](Moral-Decision-Display)
   * [Moral Decision Display Testing Plan](Moral-Decision-Display-Testing-Plan)
   * [Moral Decision](Moral-Decision)
+  * [Moral Decision Debug Terminal](Moral-Decision-Debug-Terminal)
 </details>
+
+<details>
+  <summary>Debug Terminal</summary>
+
+  * [Moral Decision Debug Terminal](Moral-Decision-Debug-Terminal)
+</details>
+
 
 <details>
   <summary>Game Interactions Tutorial</summary>
