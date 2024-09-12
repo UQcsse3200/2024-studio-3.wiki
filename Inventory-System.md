@@ -73,6 +73,8 @@ This UML Diagram provides a grounded structure for a cooking game in the sense t
 - The cooking stations can store their own items including ingredients and meals.
 - The quality/score of the food will be calculated using the scoring system described [here](https://github.com/UQcsse3200/2024-studio-3/wiki/Scoring-System).
 
+## InventoryDisplay Component UML
+
 The UML Class Diagram for the InventoryDisplay Component is shown below:
 
 ![image](https://github.com/user-attachments/assets/2cf30b89-2276-44bc-9738-a173e0dc6603)
