@@ -108,7 +108,7 @@ public void submitMeal(ItemComponent item) {
 # Station Meal Component
 StationMealComponent is based on the structure of StationItemHandlerComponent, adapted to store more than 1 item in the station inventory due to the current set of defined recipes and to trigger meal creation on the correct items being added by the player. 
 
-...java
+```java
 private void processMeal() {
     List<String> possibleRecipes = mealFactory.getRecipe(this.inventoryComponent.getItemNames());
     
@@ -131,7 +131,7 @@ private void processMeal() {
         this.inventoryComponent.addItem(meal);
     }
 }
-...
+```
 
 
 # Fire Extinguisher Handler Component
