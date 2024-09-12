@@ -29,7 +29,7 @@ The main functionality of this feature is to;
 * **callpastsecond**: used in update as a trigger for every second in the game, to update and matc for the displayed timer
 ## UML
 
-![UML](https://github.com/user-attachments/assets/2770bc28-c9b9-401d-8ffd-78605f5a7543)
+![Screen Shot 2024-09-12 at 12 39 12 pm](https://github.com/user-attachments/assets/af4627ee-13bb-4573-a495-1936fa2c9772)
 
 ## Sequence Diagram
 
