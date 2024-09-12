@@ -25,7 +25,7 @@ The main functionality of this feature is to;
 * **Dispose**: Triggered during end of day sequence to inform MainGameOrderTicketDisplay to reset.
 * **endOfDay**: Indicates end of day, related to updating necessary affected displays and transitioning to enddaydisplay then moraldecisiondisplay.
 * **decisionDone**: Used in the `startNewDay()` method to trigger the start of a new day.
-* **newday**: Start of a new day, facilitating components to update necessary actions such as updating the current day display. *
+* **newday**: Start of a new day, facilitating components to update necessary actions such as updating the current day display. 
 * **callpastsecond**: used in update as a trigger for every second in the game, to update and matc for the displayed timer
 ## UML
 
