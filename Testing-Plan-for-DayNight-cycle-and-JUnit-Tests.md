@@ -1,7 +1,7 @@
 # DayNightService Test Plan
 
 ## Purpose 
-Ensure Events are triggered from the `DayNightService` to 
+Creating JUnit test `DayNightServiceTest.java` for ensuring that Events are triggered from the `DayNightService` to 
 - properly dispose orders at the end of the day. 
 - trigger the transition cycle between the `GameScreen`, `EndDayDisplay`, and `MoralDisplay`
 
