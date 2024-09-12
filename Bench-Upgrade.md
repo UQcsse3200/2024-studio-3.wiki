@@ -1,8 +1,8 @@
 This wiki will outline the design decisions involved with the grid layout and bench upgrades. 
 
-- [1. Attempt at gric creation](https://github.com/UQcsse3200/2024-studio-3/wiki/Bench-Upgrade/#Grid_creation)
+- [1. Attempt at grid creation](https://github.com/UQcsse3200/2024-studio-3/wiki/Bench-Upgrade/#Grid_creation)
 - [2. ForestGameArea](https://github.com/UQcsse3200/2024-studio-3/wiki/Bench-Upgrade/#Modifying_ForestGameArea)
-- [2. Final layout](https://github.com/UQcsse3200/2024-studio-3/wiki/Bench-Upgrade/#Modifying the game layout and adding extra benches)
+- [3. Final layout](https://github.com/UQcsse3200/2024-studio-3/wiki/Bench-Upgrade/#Modifying_the game_layout_and_adding_extra_benches)
 
 
 
