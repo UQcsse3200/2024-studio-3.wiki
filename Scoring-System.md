@@ -14,3 +14,6 @@ As of Sprint 2, the only factor that dictates the scoring is the accuracy of the
 
 # Scoring System Display
 The Scoring System Display is an extension of Render Component, which will be used to display the score within the game. As this feature is not yet complete in Sprint 2, further updates will be made about this component in future sprints.
+
+# Scoring System UML Diagram
+![Screenshot (8)](https://github.com/user-attachments/assets/3144e7bb-5b98-4b2f-9303-bb2ef95f23ab)
