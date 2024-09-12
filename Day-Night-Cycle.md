@@ -4,7 +4,7 @@ The DayNightService class manages the day/night cycle in the game. It uses GameT
 ## Functionality
 The main functionality of this feature is to;
 * Track time to the interval of 5 minutes which then triggers the end of day cycle.
-* Once the end of day condition is met, the game time is paused and certain events are triggered to ultimately dispose game components and to transition to a new day.
+* Once the end of day condition is met, the game time is paused and certain events are triggered to ultimately dispose game components, transition to the enddaydisplay then moraldecisiondisplay and finally back to the maingamescreen as a newday
 * Event Handling by triggering events, allowing for other components such as displays to listen and repsond.
 
 ## Key Attributes and Fields
@@ -23,10 +23,10 @@ The main functionality of this feature is to;
 
 ## Events
 * **Dispose**: Triggered during end of day sequence to inform MainGameOrderTicketDisplay to reset.
-* **endOfDay**: Indicates end of day, related to updating necessary affected displays and transitioning to night.
-* **temp**: Used in the `startNewDay()` method to trigger the start of a new day.
-* **newday**: Start of a new day, facilitating components to update necessary actions.
-
+* **endOfDay**: Indicates end of day, related to updating necessary affected displays and transitioning to enddaydisplay then moraldecisiondisplay.
+* **decisionDone**: Used in the `startNewDay()` method to trigger the start of a new day.
+* **newday**: Start of a new day, facilitating components to update necessary actions such as updating the current day display. *
+* **callpastsecond**: used in update as a trigger for every second in the game, to update and matc for the displayed timer
 ## UML
 
 ![UML](https://github.com/user-attachments/assets/2770bc28-c9b9-401d-8ffd-78605f5a7543)
