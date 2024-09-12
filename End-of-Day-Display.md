@@ -39,11 +39,8 @@ Method
 
 
 # **UML**
-UML diagram of EndDayDisplay
 
-<img width="476" alt="Screenshot 2024-08-29 at 11 41 01 am" src="https://github.com/user-attachments/assets/6c882fd7-9ac3-4bbe-93a7-dfd563e00932">
+UML UPDATED
 
-
-**UML UPDATED**
 <img width="419" alt="Screenshot 2024-09-12 at 4 39 31 am" src="https://github.com/user-attachments/assets/75978252-8d30-4f8e-8cbc-678dadc8ff72">
 
