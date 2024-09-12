@@ -6,8 +6,8 @@
 * `GameExtension`, `MockitoExtension`: These are JUnit extensions that allow for game-specific configuration and Mockito functionality.
 
 # Implementation
-* `setUp()`: To guarantee test independence, the active animals set is cleaned and the singleton instance of ActiveAnimalsManager is fetched prior to each test.
+* `setUp()`: To guarantee test independence, the active animals set is cleaned and the singleton instance of `ActiveAnimalsManager` is fetched prior to each test.
 * `testSingletonInstance()`: This test ensures that ActiveAnimalsManager follows the singleton design pattern by asserting that two calls to getInstance() return the same instance.
-* `testAddAnimal(`): The test checks that when an animal (e.g., "Monkey") is added to the manager, it appears in the active animals set.
-* `testRemoveAnimal()`: It verifies that an animal (e.g., "Gorilla") added to the active animals set can be successfully removed.
-* `testGetActiveAnimals()`: The test ensures that the getActiveAnimals() method returns the correct set of active animals, containing only the animals that have been added.
+* `testAddAnimal(`): The test verifies that an animal (such as "Monkey") introduced to the manager shows up in the collection of active animals.
+* `testRemoveAnimal()`: It confirms the ability to correctly remove an animal (like "Gorilla") introduced to the active animals set.
+* `testGetActiveAnimals()`: The test makes sure that only the animals that have been added are returned as the correct set of active animals by the `getActiveAnimals()` method.
