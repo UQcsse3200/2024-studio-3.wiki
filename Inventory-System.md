@@ -77,7 +77,7 @@ This UML Diagram provides a grounded structure for a cooking game in the sense t
 
 The UML Class Diagram for the InventoryDisplay Component is shown below:
 
-![image](https://github.com/user-attachments/assets/2cf30b89-2276-44bc-9738-a173e0dc6603)
+![image](https://github.com/user-attachments/assets/14714d31-87ea-44f6-b6a1-61220fdc7ff4)
 
 The explanation for this UML Diagram is as follows:
 - `InventoryComponent`: The general inventory component that contains all the functionality to store, manage and fetch items from the inventory of an entity.
