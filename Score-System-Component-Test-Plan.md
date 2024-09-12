@@ -1,5 +1,3 @@
-# Score System Component Test Plan
-
 ## 1. Introduction
 
 This test plan outlines the strategy for verifying the functionality and reliability of the ScoreSystem class, which includes two main methods: `compareLists()` for comparing ingredient lists and `getScoreDescription()` for translating numerical scores into descriptive feedback.
