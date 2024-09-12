@@ -75,4 +75,4 @@ This UML Diagram provides a grounded structure for a cooking game in the sense t
 
 The UML Class Diagram for the InventoryDisplay Component is shown below:
 
-![image](https://github.com/user-attachments/assets/0df9d9e8-1d7e-4254-9179-ac6ebb8967be)
+![image](https://github.com/user-attachments/assets/2cf30b89-2276-44bc-9738-a173e0dc6603)
