@@ -20,8 +20,52 @@ We decided to switch into adding the bench tiles into ForestGameArea. Multiple b
 ![bottom](https://github.com/user-attachments/assets/660bc7b2-0290-48f2-891b-97a5272fb022)
 
 These were all created using photoshop by our team (similarly to the new player sprite that we created). 
-The `Bench.java` class was completely rewritten by removing most of what was written since they were no longer needed. All that is being done in this class is mostly creating components like `PhysicsComponent` and `ColliderComponent`. The benches were spawned by adding multiple tiles next to each other (setting the coordinates was pretty simple due to the size of a bench tile fitting a floor tile). Once this was done we were able to create whole benches.
-![Screenshot 2024-09-12 at 10 09 41 AM](https://github.com/user-attachments/assets/4d47be3b-1b36-4ff1-afcc-51b3b90279b4)
+The `Bench.java` class was completely rewritten by removing most of what was written since they were no longer needed. All that is being done in this class is mostly creating components like `PhysicsComponent` and `ColliderComponent`. The benches were spawned by adding multiple tiles next to each other (setting the coordinates was pretty simple due to the size of a bench tile fitting a floor tile). Once this was done we were able to create whole benches. This code demonstrates the use of the helper functions. The helper functions call `createBench` which is a function in the Bench class.
+
+`private void spawnBenches(){
+ spawnSingleBench("left_border", 4, 1f);
+    spawnBenchRow("middle", 5, 14, 1f);
+    spawnSingleBench("right_border", 15, 1f);
+
+    // Top shadow bench row
+    spawnBenchRow("shadow_bottom_top", 5, 14, 10f);
+    spawnSingleBench("left_shadow", 4, 10f);
+
+    // Middle vertical benches (long bench setup)
+    spawnSingleBench("single", 9f, 10f); // Middle part of long bench
+    spawnBenchColumn("vertical", 9f, 7, 9);  // Middle vertical section
+    spawnSingleBench("left_corner_shadow", 9f, 7f); // Bottom-left corner shadow
+
+    // Top horizontal shadows near middle
+    spawnBenchRow("top_shadows", 10, 12, 7f);
+
+    // Long bench bottom part (left shadow + right shadow)
+    spawnSingleBench("left_corner_shadow", 11, 3f);
+    spawnSingleBench("top_shadows", 12, 3f);
+    spawnSingleBench("right_corner_shadow", 13, 3f);
+
+    // Right side of long bench (vertical and top fin)
+    spawnSingleBench("top", 13f, 7f);
+    spawnBenchColumn("vertical", 13f, 4, 6);
+
+    // Left side of long bench (final vertical + top fin)
+    spawnSingleBench("vertical", 11f, 4f); // Left vertical part of the long bench
+    spawnSingleBench("top", 11f, 5f); // Top left fin for long bench
+
+    // Right vertical bench column
+    spawnBenchColumn("vertical", 15f, 2, 9);
+    spawnSingleBench("top", 15f, 10f);
+
+    // Left vertical bench column
+    spawnBenchColumn("vertical", 4f, 4, 6);
+    spawnSingleBench("bottom_shadow", 4f, 3f);
+    spawnSingleBench("top", 4f, 7f);
+
+    // Middle long bench (vertical section)
+    spawnBenchColumn("vertical", 9f, 2, 4);
+    spawnSingleBench("final", 7f, 3f);
+    spawnSingleBench("top", 9f, 5f);`
+
 We modified the `spawnBenches` function as well as added two helper functions that create a row and column of benches when the same tile as t be used multiple times. These functions can be found in `ForestGameArea`.
 
 # Modifying the game layout and adding extra benches
