@@ -113,6 +113,7 @@
   <summary>Day Night Cycle</summary>
 
   * [Day Night Cycle](Day-Night-Cycle)
+  * [Day Night Cycle](https://github.com/UQcsse3200/2024-studio-3/wiki/Testing-Plan-for-DayNight-cycle)
 </details>
 
 <details>
