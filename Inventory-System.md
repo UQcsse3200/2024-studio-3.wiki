@@ -54,13 +54,12 @@ Currently, all displays will be on the bottom left corner of the screen, but in 
 # UML Class Diagram
 The UML Class Diagram provides a visual guide to understanding the conceptual design behind the inventory system component. At this current moment in time, the UML Diagram only serve to represent a surface level of accuracy with the real inventory component. This is due to the fact that not all class attributes and operations has been listed on the diagram that is part of the program itself, but rather only a select few as an example. As the studio has not yet reached a general consensus on how the inventory system is expected to operate, the production of a highly accurate UML Diagram is to be delayed since most class attributes and operations have not been finalised.
 
-![image](https://github.com/user-attachments/assets/5082d120-6bf2-406c-a9ef-c4a16f9a251c)
+![UML Diagram](https://github.com/user-attachments/assets/c49e9b6f-fb85-47d4-b7fb-b839637bb4bb)
 
 Here is a breakdown of the UML Diagram:
 
-- `GameObject`: A class that refers to any general object in the game. This is the base class for all in-game objects, which provide basic identification without specialising into any particular attributes or operations.
-- `InventoryOwner`: An abstract class which inherits from GameObject. This class refers to any object which contains an inventory that allows the storage of certain items.
-- `Player`: A class which inherits from `InventoryOwner`. This class represents the player character in the game.
+- `Player`: A class class represents the player character in the game.
+//im gonna change the below
 - `Recipe`: An object class that is used to define the requirements and processes to produce certain foods. In the game, the `Player` is expected to use the `Recipe` to provide guidance on how to cook dishes. The `Recipe` is to provide the necessary requirements on the `Ingredient`, `CookingStation` and the `CookingUtensil` in order to produce a specific dish.
 - `Inventory`: A class that stores and manages the items for the `InventoryOwner`. The relationship indicates that an `Inventory` class cannot exist without its `InventoryOwner` class, and each `InventoryOwner` class is only entitled to one `Inventory` class.
 - `Item`: A class that refers to accessible in-game items, for example, a knife or a carrot. This class serves as the base class for all such items in the game. The relationship between the `Item` class and the `Inventory` class indicates that an `Item` cannot exist without its `Inventory`, and that one `Inventory` can hold multiple `Item`s.
