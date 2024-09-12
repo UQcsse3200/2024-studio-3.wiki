@@ -1,14 +1,14 @@
-# DayNightService Test Plan
+# DayNightService Test Plan and JUnit Tests
 
 ## Purpose 
-Ensure Events are triggered from the `DayNightService` to 
+Writing JUnit tests `DayNightServiceTest.java` for ensuring that events are triggered from the `DayNightService` to 
 - properly dispose orders at the end of the day. 
 - trigger the transition cycle between the `GameScreen`, `EndDayDisplay`, and `MoralDisplay`
 
 and to ensure `DayNightService` properly handles incoming event triggers when moral decisions have been made and animations are done.
 
 ## What wasn't tested:
-Although we set up the the displays and other components and files to appropriately handle the day cycle, we do not take ownership that those dependencies (`MainGameOrderTicketDisplay.java`, `EndDayDisplay.java`, `MoralDecisionDisplay.java`, `PlayerStatsDisplay`, and more) aer working properly, or at least not in this test. We ensure that our service is properly consuming incoming events and trigger events for transitions at the right time. 
+Although we set up the the displays and other components and files to appropriately handle the day cycle, we do not take ownership that those dependencies (`MainGameOrderTicketDisplay.java`, `EndDayDisplay.java`, `MoralDecisionDisplay.java`, `PlayerStatsDisplay`, and more) are working properly, or at least not in this test. We ensure that our service is properly consuming incoming events and trigger events for transitions at the right time. 
 
 # In Game Testing and Visual Confirmation:
 It is easy to test and visually confirm that DayNightService is properly handling its role:
