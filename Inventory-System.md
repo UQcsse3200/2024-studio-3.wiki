@@ -78,3 +78,15 @@ This UML Diagram provides a grounded structure for a cooking game in the sense t
 The UML Class Diagram for the InventoryDisplay Component is shown below:
 
 ![image](https://github.com/user-attachments/assets/2cf30b89-2276-44bc-9738-a173e0dc6603)
+
+The explanation for this UML Diagram is as follows:
+- `InventoryComponent`: The general inventory component that contains all the functionality to store, manage and fetch items from the inventory of an entity.
+- `ItemComponent`: The component that stores the generic information required by every item in the game. This component mainly consists of methods to fetch information about the items.
+- `IngredientComponent`: The component that represents the ingredients in a meal which stores whether it is cookable, choppable, or not. This component essentially handles the *preparation* of ingredients (`ItemComponent`s) before they are combined on a station.
+- `Comparable`: This interface defines the standard method to compare Renderable objects, which allows them to be sorted based on their Z-index for proper rendering.
+- `Renderable`: The component that defines the rules for objects that can be rendered on screen. It ensures all renderable objects are consistent with the methods for rendering.
+- `Disposable`: The component that defines a way to clean up resources. It ensures that objects release their resources when they are no longer needed.
+- `Component`: The superclass of all the components used in this game. It provides the foundational structure for all components.
+- `RenderComponent`: The component that adds rendering capabilities. It serves as a base for components that requires rendering something on the game screen.
+- `UIComponent`: The component that specialises in UI rendering, serving as the base for all UI-related components.
+- `InventoryDisplay`: The component that handles the display of the player inventory system.
