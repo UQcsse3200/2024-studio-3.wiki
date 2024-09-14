@@ -37,7 +37,7 @@ Here and there will update soon
 ## UML
 Below is Rough UML Diagram of related components of the `PlateComponent` for reference.
 
-![UML DIagramPlateComponent](https://github.com/user-attachments/assets/fa3dce70-ab06-41dc-af74-1b2150c46329)
+![UML for PlateComponent Update ](https://github.com/user-attachments/assets/0524f764-9983-4f2d-91c7-7c8ef6097c1f)
 
 ## Usage summary
 To spawn a stack of Plates with quantities. Just do as below:
