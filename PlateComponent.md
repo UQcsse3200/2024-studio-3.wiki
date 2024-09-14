@@ -74,7 +74,7 @@ Focusing on the plates:
 `PlateComponent` handles plates in the game, it is being initialized in `ForestGameArea` which will create a plate stack and display it in the grid, in the kitchen. The plate stack can be interacted with using key 'E' whenever `SensorComponent` detects it is nearby. The Plate can be spawned as a stack entity or also spawned as a single entity. 
 
 ## Coding Choices
-`Entity Component System` is utilized for the code to be rendered on screen and also backend. The `PlateComponent` extends `Component` as it was added to an entity and is able to use `.addComponent()` to register Physics, Collider, Hitboxes, toolTips and etc. `PlateComponent` itself is a component and is being registered to `EntityService`. `RenderComponent` also is used to render textures of the plates. Also, integration with `PlayerActions` to identify it as an `interact().`
+`Entity Component System` is utilized for the code to be rendered on screen and also backend. The `PlateComponent` extends `ItemComponent` as it was added to an entity and is able to use `.addComponent()` to register Physics, Collider, Hitboxes, toolTips and etc. `PlateComponent` itself is a component and is being registered to `EntityService`. `RenderComponent` also is used to render textures of the plates. Also, integration with `PlayerActions` to identify it as an `interact().`
 
 ## Inspiration and Theory
 
