@@ -23,3 +23,17 @@ Source: Team 6
 `triggerRaiseEnd()` triggers the raise ending. It functions in the same way as `triggerFiredEnd()` just with different content in the text box.
 
 
+# Background Artwork
+## Opening Graveyard Scene
+
+![Opening Graveyard Scene](https://github.com/UQcsse3200/2024-studio-3/blob/main/source/core/assets/images/Cutscenes/Graveyard_Scene.png)
+
+## Opening Bistro Scene
+
+![Opening Bistro Scene](https://github.com/UQcsse3200/2024-studio-3/blob/main/source/core/assets/images/Cutscenes/Beastly_Bistro_Background.png)
+
+## Failed Grave Scene
+
+![Failed Grave Scene](https://github.com/UQcsse3200/2024-studio-3/blob/main/source/core/assets/images/Cutscenes/Graveyard%20Scene.png)
+
+
