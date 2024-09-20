@@ -39,6 +39,7 @@ PUT THAT HERE
 
 # Failing a Day
 If the player fails to meet the rental requirements, they will be shown their grave location:
+
 ![image](https://github.com/user-attachments/assets/a4f1b68e-df82-42cf-88e2-ac5b8be8b55f)
 
 
