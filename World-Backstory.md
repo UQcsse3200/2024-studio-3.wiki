@@ -14,4 +14,8 @@ Might makes right, with the powerful controlling the meek with unquestioned rule
 
 A standardised currency is almost non-existent, with some communities prizing certain artefacts such as power tools over capabilities for long range transport, while others treasure the lustrous beauty of some metals like gold and silver, considering the auric beauty of gold to be a suitable status symbol. Greed, however, is in no short supply, with some lusting for anything that could possibly make them win the rat race of the world.
 
+Nearly everyone has someone they wished dead, whether it be a sworn rival, a callous boss, an incompetent lackey, someone that inconvenienced them as an accident, or some unfortunate soul for merely existing, with humans fitting squarely in that category. Humans as such are treated as chattel, being slaughtered either for fun or food, or used as entertainment, pleasure or unwilling labour. In certain regions, humans are proudly locally extinct, with some communities boasting this fact. Some animals are despised due to their species past behaviours, with monitor lizards being hated for their habit of consuming entire nests of eggs.
+
 # State of the world
+
+The world is highly unstable and generally unsafe. 
