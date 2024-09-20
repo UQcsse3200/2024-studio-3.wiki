@@ -25,7 +25,7 @@ At night, players lose some amount of gold for "expenses," increasing as the gam
 
 # Story/Setting
 
-The player will be one of the last few remaining humans and has to work in the restaurant - potentially forced or due to circumstance is unknown - as a chef. Animals and humans now co-exist due to the "fall of humanity" and the animal uprising.
+Full Storyline is [here](https://github.com/UQcsse3200/2024-studio-3/wiki/Storyline)
 
 # Emotional Goals
 
