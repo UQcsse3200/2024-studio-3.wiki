@@ -1,3 +1,15 @@
+
+The first week of this sprint we have not pushed that much code and made PRs since we were mostly in the planning stage of how we were going to implement the feature. In addition, we were waiting on another teams to fix issues with the game before starting the make PRs of new features since that is what we agreed on the week we started sprint 3. This is what we were working on:
+
 # Different ideas for implementation
+
+1. I’m thinking of implementing different map layouts for each level using a switch case statement in the TerrainFactory class. The idea is to have the method take the level number as an argument, and based on that, the switch case would define the layout for each level. For each case, I’d tweak things like the map size, obstacles, and environmental features such as lakes or mountains. This way, I can keep the code organized and make it easy to add new levels or adjust layouts later. It seems like a clean and flexible way to handle the terrain generation logic as the game grows.
+
+2. I was also considering using separate class that inherits from a common Terrain interface or abstract class. Instead of a switch case in the TerrainFactory, I could create specific classes like Level1Terrain, Level2Terrain, etc., each with its own implementation of the generateLayout method. The TerrainFactory would then instantiate the appropriate class based on the level number. This design would make the code highly modular and extendable, allowing each level’s terrain logic to be self-contained, and promoting cleaner separation of concerns. It would also make it easier to modify or test individual levels without impacting others.
+
+3. One last idea was using a text file to handle map layouts, where each level's terrain is represented in a simple format, like a grid of characters. The tutor helped us come up with this idea. The TerrainFactory could read this file and interpret each symbol as a different terrain type—like # for walls, . for open space, or ~ for water. This approach would keep the game logic separate from the layout design, allowing me to edit or add new levels just by modifying the text file, without touching the code. It also gives me the flexibility to easily visualize and design levels by hand. Plus, parsing a text file is relatively straightforward, and the simplicity of the format would make it quick to load and manage within the game.
+
+# Bench refactoring
+I’m thinking of refactoring the Bench class to improve how objects are placed on benches and to make the spawning of bench tiles more efficient. Right now, the bench is pretty basic, but I want to allow for objects—like items or decorations—to be placed on them, adding more interactivity. This would involve implementing a system where benches can hold one or more objects, with logic to manage their placement and visibility. Additionally, when spawning bench tiles, I want to optimize the process by making sure that benches are properly aligned with surrounding elements and don’t overlap with other objects. This refactor would make the bench more dynamic and better integrated into the game’s environment.
 
 # Design idea for map layouts
