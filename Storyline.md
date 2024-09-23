@@ -55,4 +55,46 @@ If the player fails to meet the rental requirements, they will be shown their gr
 
 ![image](https://github.com/user-attachments/assets/a4f1b68e-df82-42cf-88e2-ac5b8be8b55f)
 
+# Dialogues
+## Day 1: Introduction / Mafia Boss’s Proposition
+### Mafia Boss:
+“Ah, a human. You really think you can run a restaurant? I'll give you five days to prove it. Fail, and you join the others in the ground. Don’t get too comfortable, human. I’ll be watching.”
+(He walks away, leaving you in the rundown restaurant.)
+
+## Day 2: Newspaper Rush
+### Mafia Boss:
+“So, the whole animal kingdom knows about you now. They’re calling it a reverse zoo. Ha! Everyone's coming to see the circus—your circus. You better keep up, human, or you won’t make it through the day.”
+
+## Day 3: Health Inspector's Test
+### Mafia Boss:
+“Heard the health inspector gave you a hard time. Typical. If you mess up today, it’s five coins out of your pocket. Make those orders perfect or you'll be paying for it.”
+
+### Health Inspector:
+“Five meals, five perfect orders. Any mistakes and you’ll pay for them. You better get it right.”
+
+## Day 4: Riot Chaos
+### Mafia Boss:
+“Heh, seems like the animals are done laughing at you. They’re worried, and I don’t blame them. A riot’s brewing outside. Keep calm and serve the customers, or you’ll have more than just a fire to put out today.”
+
+## Day 5: The Final Test (Daughter’s Party)
+### Mafia Boss:
+“It’s my daughter’s birthday. She’s the light of my life. Serve her friends perfectly or you’ll be joining the others. No mistakes, human. Her happiness is everything.”
+
+## End of Day Scenes
+### Mafia Boss (Day 1):
+“Not bad, human. You made enough to pay rent. Maybe there’s some hope for you. Here’s an offer—you wash some of my dirty money through your restaurant, and tomorrow you won’t need to stress about the budget. What do you say?”
+
+### Mafia Boss (Day 2):
+“Not bad. You handled the crowd well. But tonight, I’ve got a favor. I need a place for some... gambling. Care to host? Might make things easier for you. Think about it.”
+
+### Mafia Boss (Day 3):
+“I don’t like inspectors poking around. Tomorrow, we’ll get rid of him. Poison his food, and the problem’s solved. You in?”
+
+### Mafia Boss (Day 4):
+“You’ve impressed me, human. But stress gets to all of us. Try some of my stuff—it’ll help you work faster. What do you say?”
+
+## Failing a Day (Graveyard Scene)
+### Mafia Boss:
+“You failed, just like the rest. Looks like humans really don’t belong in this world anymore. Goodbye, human.”
+
 
