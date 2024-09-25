@@ -10,7 +10,7 @@ This is the first day the player will play on, so is made to be as simple as pos
 1. Cucumber basket (cucumber) 
 1. Lettuce basket (lettuce) 
 
-Recipes:  
+**Recipes:** 
 1. Salad - (cut up tomato, cucumber, lettuce) 
 
 [Put image here of final design]
@@ -18,7 +18,7 @@ Recipes:
 # Day 2
 This day aims to up the ante by getting players to manage different types of dishes and making the ingredients for the right one
 
-**Stations required: **
+**Stations required:**
 1. cutting board
 1. produce basket (tomato)
 1. produce basket (cucumber) 
@@ -34,7 +34,7 @@ This day aims to up the ante by getting players to manage different types of dis
 # Day 3
 This day builds off day 2 by getting the user to both juggle multiple dishes, while also learning the cooking mechanic.
 
-**Stations required: **
+**Stations required:**
 1. oven 
 1. frying pan
 1. cutting board 
@@ -51,7 +51,7 @@ This day builds off day 2 by getting the user to both juggle multiple dishes, wh
 # Day 4 (introducing new meals) 
 Day four is introducing new meals and the blender which hasn't been introduced beforehand. This should be easier then day 3, but will help the player relax a bit before Day 5
 
-**Stations required: **
+**Stations required:**
 1. Blender (for acai bowl, not sure if required, could use cutting board instead)
 1. Cutting board
 1. Produce basket (banana)
@@ -59,7 +59,7 @@ Day four is introducing new meals and the blender which hasn't been introduced b
 1. Produce basket (acai) 
 1. Fridge (chocolate) 
 
-**Recipes: **
+**Recipes:**
 1. BananaSplit - cut up banana, strawberry and chocolate
 1. AcaiBowl - cut up or blended up (?) acai and banana
 1. FruitSalad - cut up banana and strawberry
@@ -67,7 +67,7 @@ Day four is introducing new meals and the blender which hasn't been introduced b
 # Day 5
 Day 5 aims to truely test the players skills they have gained through playing the game. In this day, every recipe and every station is present. 
 
-**Stations required: **
+**Stations required:**
 1. Oven 
 1. Frying pan
 1. Cutting board 
