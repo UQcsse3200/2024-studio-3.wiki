@@ -1,7 +1,7 @@
 #Introduction
 There is going to be 5 days based on the current goals of the project for us to get to a finished state. The aim of each day is to further test the player by increasing the difficulty of the levels, or to introduce new functions, so as to not make it overwhelming. 
 
-Here you will see the [stations](https://github.com/UQcsse3200/2024-studio-3/wiki/General-Stations-Overview) and [recipes](https://github.com/UQcsse3200/2024-studio-3/wiki/Recipe)required for each day. For further information on each of these topics, refer to their wiki pages. There will also be a description of the purpose of the day, and an image of the final map design of that day after it has been completed.
+Here you will see the [stations](https://github.com/UQcsse3200/2024-studio-3/wiki/General-Stations-Overview) and [recipes](https://github.com/UQcsse3200/2024-studio-3/wiki/Recipe) required for each day. For further information on each of these topics, refer to their wiki pages. There will also be a description of the purpose of the day, and an image of the final map design of that day after it has been completed.
 
 # Day 1
 This is the first day the player will play on, so is made to be as simple as possible so that the player can learn the basics of the game. Only one meal is required, and minimal stations are provided
