@@ -1,5 +1,7 @@
 #Introduction
-There is going to be 5 days based on the current goals of the project for us to get to a finished state. The aim of each day is to further test the player by increasing the difficulty of the levels, or to introduce new functions, so as to not make it overwhelming, 
+There is going to be 5 days based on the current goals of the project for us to get to a finished state. The aim of each day is to further test the player by increasing the difficulty of the levels, or to introduce new functions, so as to not make it overwhelming. 
+
+Here you will see the [stations](https://github.com/UQcsse3200/2024-studio-3/wiki/General-Stations-Overview) and [recipes](https://github.com/UQcsse3200/2024-studio-3/wiki/Recipe)required for each day. For further information on each of these topics, refer to their wiki pages. There will also be a description of the purpose of the day, and an image of the final map design of that day after it has been completed.
 
 # Day 1
 This is the first day the player will play on, so is made to be as simple as possible so that the player can learn the basics of the game. Only one meal is required, and minimal stations are provided
@@ -54,10 +56,10 @@ Day four is introducing new meals and the blender which hasn't been introduced b
 **Stations required:**
 1. Blender (for acai bowl, not sure if required, could use cutting board instead)
 1. Cutting board
-1. Produce basket (banana)
-1. Produce basket (strawberry)
-1. Produce basket (acai) 
-1. Fridge (chocolate) 
+1. Banana basket
+1. Strawberry basket 
+1. Acai basket
+1. Fridge - Chocolate 
 
 **Recipes:**
 1. BananaSplit - cut up banana, strawberry and chocolate
@@ -71,14 +73,14 @@ Day 5 aims to truely test the players skills they have gained through playing th
 1. Oven 
 1. Frying pan
 1. Cutting board 
-1. Fridge (beef)
-1. Fridge (chocolate) 
-1. Produce basket (tomato)
-1. Produce basket (cucumber) 
-1. Produce basket (lettuce)
-1. Produce basket (banana)
-1. Produce basket (strawberry)
-1. Produce basket (acai) 
+1. Fridge - Beef 
+1. Fridge - Chocolate
+1. Tomato basket 
+1. Cucumber basket 
+1. Lettuce basket 
+1. Banana basket 
+1. Strawberry basket 
+1. Acai basket 
 1. Fire extinguisher
 
 **Recipes:**
