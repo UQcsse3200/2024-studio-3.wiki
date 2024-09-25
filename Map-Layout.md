@@ -4,7 +4,7 @@ There is going to be 5 days based on the current goals of the project for us to 
 # Day 1
 This is the first day the player will play on, so is made to be as simple as possible so that the player can learn the basics of the game. Only one meal is required, and minimal stations are provided
 
-**Stations required: **
+**Stations required:**
 1. Cutting board 
 1. Tomato basket 
 1. Cucumber basket (cucumber) 
