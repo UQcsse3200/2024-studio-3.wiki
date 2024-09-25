@@ -54,3 +54,6 @@ protected void nextCutscene() {
 }
 ```
 
+# Opening Bistro Scene
+
+![Opening Bistro Scene](https://github.com/UQcsse3200/2024-studio-3/blob/main/source/core/assets/images/Cutscenes/Beastly_Bistro_Background.png)
