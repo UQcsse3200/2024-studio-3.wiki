@@ -15,9 +15,8 @@ salad (cut up tomato, cucumber, lettuce)
 
 day 2 (2 meals) 
 stations required: 
->cutting board
->
->produce basket (tomato)
+1. cutting board
+1. produce basket (tomato)
 >
 >produce basket (cucumber) 
 >
