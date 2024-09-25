@@ -3,7 +3,8 @@ There is going to be 5 days based on the current goals of the project for us to 
 
 # Day 1
 This is the first day the player will play on, so is made to be as simple as possible so that the player can learn the basics of the game. Only one meal is required, and minimal stations are provided
-Stations required: 
+
+**Stations required: **
 1. Cutting board 
 1. Tomato basket 
 1. Cucumber basket (cucumber) 
@@ -16,7 +17,8 @@ Recipes:
 
 # Day 2
 This day aims to up the ante by getting players to manage different types of dishes and making the ingredients for the right one
-stations required: 
+
+**Stations required: **
 1. cutting board
 1. produce basket (tomato)
 1. produce basket (cucumber) 
@@ -24,14 +26,15 @@ stations required:
 1. produce basket (banana)
 1. produce basket (strawberry) 
 
-Recipes:
+**Recipes:**
 1. salad - cut up tomato, cucumber, lettuce
 1. fruit salad - cut up banana, strawberry
 
 
 # Day 3
 This day builds off day 2 by getting the user to both juggle multiple dishes, while also learning the cooking mechanic.
-Stations required: 
+
+**Stations required: **
 1. oven 
 1. frying pan
 1. cutting board 
@@ -41,13 +44,14 @@ Stations required:
 1. produce basket (lettuce)
 1. fire extinguisher
 
-Recipes:
+**Recipes:**
 1. Salad - cut up tomato, cucumber, lettuce
 1. SteakMeal - cut up tomato and cucumber, put cut up ingredients in oven. Beef on frying pan
 
 # Day 4 (introducing new meals) 
 Day four is introducing new meals and the blender which hasn't been introduced beforehand. This should be easier then day 3, but will help the player relax a bit before Day 5
-Stations required: 
+
+**Stations required: **
 1. Blender (for acai bowl, not sure if required, could use cutting board instead)
 1. Cutting board
 1. Produce basket (banana)
@@ -55,14 +59,15 @@ Stations required:
 1. Produce basket (acai) 
 1. Fridge (chocolate) 
 
-Recipes: 
+**Recipes: **
 1. BananaSplit - cut up banana, strawberry and chocolate
 1. AcaiBowl - cut up or blended up (?) acai and banana
 1. FruitSalad - cut up banana and strawberry
 
 # Day 5
 Day 5 aims to truely test the players skills they have gained through playing the game. In this day, every recipe and every station is present. 
-Stations required: 
+
+**Stations required: **
 1. Oven 
 1. Frying pan
 1. Cutting board 
@@ -76,7 +81,7 @@ Stations required:
 1. Produce basket (acai) 
 1. Fire extinguisher
 
-Recipes:
+**Recipes:**
 1. Salad - cut up tomato, cucumber & lettuce
 1. SteakMeal - cut up tomato and cucumber in oven & cooked beef from frying pan 
 1. BananaSplit - cut up banana, strawberry and chocolate
