@@ -7,11 +7,11 @@ This is the first day the player will play on, so is made to be as simple as pos
 **Stations required:**
 1. Cutting board 
 1. Tomato basket 
-1. Cucumber basket (cucumber) 
-1. Lettuce basket (lettuce) 
+1. Cucumber basket
+1. Lettuce basket
 
 **Recipes:** 
-1. Salad - (cut up tomato, cucumber, lettuce) 
+1. Salad - cut up tomato, cucumber & lettuce 
 
 [Put image here of final design]
 
@@ -19,30 +19,30 @@ This is the first day the player will play on, so is made to be as simple as pos
 This day aims to up the ante by getting players to manage different types of dishes and making the ingredients for the right one
 
 **Stations required:**
-1. cutting board
-1. produce basket (tomato)
-1. produce basket (cucumber) 
-1. produce basket (lettuce) 
-1. produce basket (banana)
-1. produce basket (strawberry) 
+1. Cutting board
+1. Tomato basket 
+1. Cucumber basket
+1. Lettuce basket 
+1. Banana basket
+1. Strawberry basket
 
 **Recipes:**
-1. salad - cut up tomato, cucumber, lettuce
-1. fruit salad - cut up banana, strawberry
+1. Salad - cut up tomato, cucumber & lettuce
+1. Fruit salad - cut up banana & strawberry
 
 
 # Day 3
 This day builds off day 2 by getting the user to both juggle multiple dishes, while also learning the cooking mechanic.
 
 **Stations required:**
-1. oven 
-1. frying pan
-1. cutting board 
-1. fridge (beef)
-1. produce basket (tomato)
-1. produce basket (cucumber) 
-1. produce basket (lettuce)
-1. fire extinguisher
+1. Oven 
+1. Frying pan
+1. Cutting board 
+1. Fridge 
+1. Tomato basket 
+1. Cucumber basket 
+1. Lettuce basket
+1. Fire extinguisher
 
 **Recipes:**
 1. Salad - cut up tomato, cucumber, lettuce
