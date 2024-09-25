@@ -79,6 +79,7 @@
   <summary>Map Design</summary>
 
   * [Map Design](Map-Design)
+  * [Map Layout](Map-Layout)
 </details>
 
 <details>
