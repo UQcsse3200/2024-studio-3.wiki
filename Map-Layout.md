@@ -50,7 +50,7 @@ This day builds off day 2 by getting the user to both juggle multiple dishes, wh
 1. Salad - cut up tomato, cucumber, lettuce
 1. SteakMeal - cut up tomato and cucumber, put cut up ingredients in oven. Beef on frying pan
 
-# Day 4 (introducing new meals) 
+# Day 4 
 Day four is introducing new meals and the blender which hasn't been introduced beforehand. This should be easier then day 3, but will help the player relax a bit before Day 5
 
 **Stations required:**
