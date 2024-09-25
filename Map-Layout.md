@@ -2,19 +2,16 @@ There is going to be 5 days based on the current goals of the project for us to 
 
 day 1 (1 meal) 
 stations required: 
-cutting board 
-
-tomato basket 
-
-cucumber basket (cucumber) 
-
-lettuce basket (lettuce) 
+1. cutting board 
+1. tomato basket 
+1. cucumber basket (cucumber) 
+1. lettuce basket (lettuce) 
 
 recipes:  
 salad (cut up tomato, cucumber, lettuce) 
 
 day 2 (2 meals) 
-1. stations required: 
+stations required: 
 1. cutting board
 1. produce basket (tomato)
 1. produce basket (cucumber) 
@@ -29,33 +26,32 @@ fruit salad (cut up banana, strawberry)
 
 day 3 (2 meals, incorporating cooking)
 stations required: 
-oven 
-frying pan
-cutting board 
-fridge (beef)
-produce basket (tomato)
-produce basket (cucumber) 
-produce basket (lettuce)
-
+1. oven 
+1. frying pan
+1. cutting board 
+1. fridge (beef)
+1. produce basket (tomato)
+1. produce basket (cucumber) 
+1. produce basket (lettuce)
+1. fire extinguisher
 
 recipes:
 salad (cut up tomato, cucumber, lettuce)
 steakMeal (cut up tomato and cucumber, put cut up ingredients in oven. Beef on frying pan) 
 
-
-day 4 (introducing new meals) 
+# Day 4 (introducing new meals) 
 stations required: 
-blender (for acai bowl, not sure if required, could use cutting board instead)
-cutting board
-produce basket (banana)
-produce basket (strawberry)
-produce basket (acai) 
-fridge (chocolate) 
+1. blender (for acai bowl, not sure if required, could use cutting board instead)
+1. cutting board
+1. produce basket (banana)
+1. produce basket (strawberry)
+1. produce basket (acai) 
+1. fridge (chocolate) 
 
 recipes: 
-bananaSplit (cut up banana, strawberry and chocolate)
-acaiBowl (cut up or blended up (?) acai and banana )
-fruitSalad (cut up banana and strawberry) 
+bananaSplit - cut up banana, strawberry and chocolate
+acaiBowl - cut up or blended up (?) acai and banana
+fruitSalad - cut up banana and strawberry
 
 day 5 (everything, what could possibly go wrong) 
 stations required: 
@@ -70,10 +66,11 @@ produce basket (lettuce)
 produce basket (banana)
 produce basket (strawberry)
 produce basket (acai) 
+fire extinguisher
 
 recipes:
-salad (cut up tomato, cucumber, lettuce)
-steakMeal (cut up tomato and cucumber, put cut up ingredients in oven. Beef on frying pan) 
-bananaSplit (cut up banana, strawberry and chocolate)
-acaiBowl (cut or blended up (?) acai and banana )
-fruitSalad (cut up banana and strawberry) 
+salad - cut up tomato, cucumber & lettuce
+steakMeal - cut up tomato and cucumber in oven & cooked beef from frying pan 
+bananaSplit - cut up banana, strawberry and chocolate
+acaiBowl - cut or blended up (?) acai and banana 
+fruitSalad - cut up banana and strawberry
