@@ -11,6 +11,8 @@ stations required:
 recipes:  
 salad (cut up tomato, cucumber, lettuce) 
 
+[Put image here of final design]
+
 # Day 2 (2 meals) 
 stations required: 
 1. cutting board
