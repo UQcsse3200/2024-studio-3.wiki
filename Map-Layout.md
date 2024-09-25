@@ -4,23 +4,28 @@ day 1 (1 meal)
 stations required: 
 >cutting board 
 >
->produce basket (tomato)
+>tomato basket 
 >
->produce basket (cucumber) 
+>cucumber basket (cucumber) 
 >
->produce basket (lettuce) 
+>lettuce basket (lettuce) 
 
 recipes:  
 salad (cut up tomato, cucumber, lettuce) 
 
 day 2 (2 meals) 
 stations required: 
-cutting board
-produce basket (tomato)
-produce basket (cucumber) 
-produce basket (lettuce) 
-produce basket (banana)
-produce basket (strawberry) 
+>cutting board
+>
+>produce basket (tomato)
+>
+>produce basket (cucumber) 
+>
+>produce basket (lettuce) 
+>
+>produce basket (banana)
+>
+>produce basket (strawberry) 
 
 recipes:
 salad (cut up tomato, cucumber, lettuce)
