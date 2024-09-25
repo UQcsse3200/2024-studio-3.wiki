@@ -2,13 +2,13 @@ There is going to be 5 days based on the current goals of the project for us to 
 
 day 1 (1 meal) 
 stations required: 
-> cutting board 
-
-> produce basket (tomato)
-
+>cutting board 
+>
+>produce basket (tomato)
+>
 >produce basket (cucumber) 
-
-produce basket (lettuce) 
+>
+>produce basket (lettuce) 
 
 recipes:  
 salad (cut up tomato, cucumber, lettuce) 
