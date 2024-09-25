@@ -26,8 +26,6 @@ This method continuously checks for player input during the cutscene.
 * If the space bar is pressed, it logs the event and calls the cutsceneEnded() method to move to the next scene or level.
 * If the backspace is pressed, it logs the event and calls the exitCutscene() method to transition back to the main menu.
 
-### Code Breakdown
-
 ```java
 @Override
 public void update() {
@@ -46,8 +44,6 @@ public void update() {
 
 This method handles the transition from the current cutscene to either the next cutscene or the main game level. A better transition logic might be required in future iterations, as the comment in the code suggests.
 
-### Code Breakdown
-
 ```java
 private void cutsceneEnded() {
     logger.debug("Transitioning to next cutscene or game level.");
@@ -58,8 +54,6 @@ private void cutsceneEnded() {
 ## exitCutscene()
 
 This method is responsible for transitioning the game back to the main menu when the player opts to leave the cutscene.
-
-### Code Breakdown
 
 ```java
 private void exitCutscene() {
