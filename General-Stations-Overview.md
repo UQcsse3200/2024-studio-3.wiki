@@ -10,8 +10,6 @@ The stations in the game are the components which the character can interact wit
 ![basket_tomato](https://github.com/user-attachments/assets/1b9136fd-7015-4b0a-8c92-1c0c9b498a1a)
 
 benches
-
-![left_border](https://github.com/user-attachments/assets/b6ae837a-7018-42f3-a20f-2c035ba6b5fc)
 ![left_corner_shadow](https://github.com/user-attachments/assets/af7f9c69-8944-4a23-917a-ba5bd7aa7185)
 ![shadow_bottom_top](https://github.com/user-attachments/assets/a11057a4-f551-42ae-bae1-bab537c94661)
 ![single](https://github.com/user-attachments/assets/2fe5fea9-f560-46ca-aa97-318f2cb10df1)
@@ -40,11 +38,6 @@ stove
 
 bin
 ![garbage_bin](https://github.com/user-attachments/assets/587cf08e-8c07-419f-8196-ddb97e522059)
-
-other
-![door](https://github.com/user-attachments/assets/84b04f9e-af4d-4da7-be39-e2fed2d263a3)
-![fridge](https://github.com/user-attachments/assets/b3682867-fe56-4a96-ae22-ffa771f3637e)
-![glassdisplay](https://github.com/user-attachments/assets/c2bf0a09-cf8b-4055-a119-86cadfed0175)
 
 
 
