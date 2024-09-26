@@ -13,10 +13,6 @@ benches
 
 ![left_border](https://github.com/user-attachments/assets/b6ae837a-7018-42f3-a20f-2c035ba6b5fc)
 ![left_corner_shadow](https://github.com/user-attachments/assets/af7f9c69-8944-4a23-917a-ba5bd7aa7185)
-![left_shadow](https://github.com/user-attachments/assets/d441ce40-9fc3-4453-8d68-f9bf206b3c40)
-![middle](https://github.com/user-attachments/assets/13138cd4-75cc-49c9-b888-f244199aa5ed)
-![right_border](https://github.com/user-attachments/assets/47ccd315-2dc0-43ce-a10a-d0917192ef29)
-![right_corner_shadow](https://github.com/user-attachments/assets/2a9af2fb-dea2-4b93-9877-ed95606e5a6c)
 ![shadow_bottom_top](https://github.com/user-attachments/assets/a11057a4-f551-42ae-bae1-bab537c94661)
 ![single](https://github.com/user-attachments/assets/2fe5fea9-f560-46ca-aa97-318f2cb10df1)
 ![top](https://github.com/user-attachments/assets/dd016ef0-59b5-410c-ba7b-b1ee52d12f40)
