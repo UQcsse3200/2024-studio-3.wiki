@@ -32,6 +32,9 @@ StationCollectionComponent acts as a component which enables the player to colle
 
 # Extra info:
 [Ingredient Stations](https://github.com/UQcsse3200/2024-studio-3/wiki/Ingredient-Stations)
+
 [Processing Stations](https://github.com/UQcsse3200/2024-studio-3/wiki/Processing-Stations)
+
 [Combining Stations](https://github.com/UQcsse3200/2024-studio-3/wiki/Combining-Stations)
+
 [Miscillaneous Stations](https://github.com/UQcsse3200/2024-studio-3/wiki/Miscellaneous-Stations)
