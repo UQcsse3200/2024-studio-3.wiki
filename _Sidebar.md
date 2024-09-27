@@ -41,6 +41,7 @@
 
   * [Player Actions]()
   * [Player Interactions](Player-Interactions)
+  * [Player Control](Player-Control)
 </details>
 
 <details>
