@@ -30,9 +30,8 @@ IngredientStationHandlerComponent is similar to StationItemHandlerComponent in t
 # Station Collection Component:
 StationCollectionComponent acts as a component which enables the player to collect items from a station. This component only has one method which is `collectItem()` this method acts as a layer between the station and the item factory, enabling the creation of new items into the game so that orders can be created. Again this component acts as a layer between that station and the player.
 
-
-
-
-
-
-[To Top](#table-of-contents)
+# Extra info:
+[Ingredient Stations](https://github.com/UQcsse3200/2024-studio-3/wiki/Ingredient-Stations)
+[Processing Stations](https://github.com/UQcsse3200/2024-studio-3/wiki/Processing-Stations)
+[Combining Stations](https://github.com/UQcsse3200/2024-studio-3/wiki/Combining-Stations)
+[Miscillaneous Stations](https://github.com/UQcsse3200/2024-studio-3/wiki/Miscellaneous-Stations)
