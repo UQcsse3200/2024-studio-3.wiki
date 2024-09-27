@@ -5,7 +5,7 @@ In general, the components that provide the necessary functionality between the 
 
 Additionally, components to facilate cooking, chopping, combining and collecting items are added to the station. Interactions where the user has to input an item such as cooking, chopping and serving, can be further explained in the [Processing Stations page](https://github.com/UQcsse3200/2024-studio-3/wiki/Processing-Stations)
 
-As for combining meals together, that can be further discussed in [the combining stations page](https://github.com/UQcsse3200/2024-studio-3/wiki/Combining-Stations)
+As for combining meals together, that can be further discussed in the [combining stations page](https://github.com/UQcsse3200/2024-studio-3/wiki/Combining-Stations)
 
 Functionality to provide animations to the stations also exits in the form of the [Station Animation Controller](#station-animation-controller).
 
