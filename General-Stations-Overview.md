@@ -4,31 +4,8 @@ The stations in the game are the components which the character can interact wit
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## Types of Stations
-For now, we have 7 stations, but may add more as development continues
+For now, we have 9 stations, but may add more as development continues
 ### Bench
 ![left_corner_shadow](https://github.com/user-attachments/assets/af7f9c69-8944-4a23-917a-ba5bd7aa7185)
 ![shadow_bottom_top](https://github.com/user-attachments/assets/a11057a4-f551-42ae-bae1-bab537c94661)
