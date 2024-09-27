@@ -1,4 +1,5 @@
-These are the values for the player's control. Keys with * next to it can be set in the settings menu to any key the user wants 
+Here you can find the keys which correspond to certain [player actions](https://github.com/UQcsse3200/2024-studio-3/wiki/Player-Interactions#playeractions)
+
 # Movement 
 * W: Move Up
 * A: Move Left
@@ -6,10 +7,10 @@ These are the values for the player's control. Keys with * next to it can be set
 * D: Move Right
 
 # Interactions
-* E*: Interact, usually by picking or dropping off an item at a station
+* E (can also be changed in the settings): Interact, usually by picking or dropping off an item at a station
 * J: Combine, attempt to combine current ingredients in a meal station into a meal
 * K: Rotate, switch selected item to grab from inventory
 
 # Ticket Manipulation
-* [*: Rotate Big ticket left
-* ]*: Rotate Big ticket right
+* [ (can also be changed in the settings): Rotate Big ticket left
+* ] (can also be changed in the settings): Rotate Big ticket right
