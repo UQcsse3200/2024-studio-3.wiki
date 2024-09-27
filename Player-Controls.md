@@ -1,6 +1,7 @@
 Here you can find the keys which correspond to certain [player actions](https://github.com/UQcsse3200/2024-studio-3/wiki/Player-Interactions#playeractions)
 
 # Movement 
+Basic character movement, all of this implemented from the beginning.
 * W: Move Up
 * A: Move Left
 * S: Move Down
