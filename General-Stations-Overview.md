@@ -77,6 +77,10 @@ This station used an animation to clearly identify where meals need to be submit
 ![garbage_bin](https://github.com/user-attachments/assets/587cf08e-8c07-419f-8196-ddb97e522059)
 Items not wanted by the player can be placed in here, and they will be removed from the game. 
 
+### Fire Extinguisher
+![Fire_Extinguisher](https://github.com/user-attachments/assets/6d30393c-5777-40f0-b722-d75e63914f9d)
+The fire extinguisher can be picked up by the player and used to put out fires created from stoves and ovens overheating. 
+
 ## StationFactory
 Stations are defined within StationFactory.Java
 
