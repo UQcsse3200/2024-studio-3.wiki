@@ -12,9 +12,6 @@ benches
 ![top_shadows](https://github.com/user-attachments/assets/3e1ce17b-3613-43dd-97c8-99e7b1422b63)
 ![vertical](https://github.com/user-attachments/assets/cf10c958-26f8-4e1e-9abd-cc39503e85c5)
 
-chopping board
-![choppingboard](https://github.com/user-attachments/assets/e66bb680-9fb5-4854-9f4b-88fa7c94130e)
-![choppingboardbench](https://github.com/user-attachments/assets/f0b84e0c-23a0-46f5-88a0-46f06e7a7502)
 
 
 
@@ -61,14 +58,12 @@ This collection station will allow the user to collect, and store items which re
 ![basket_tomato](https://github.com/user-attachments/assets/1b9136fd-7015-4b0a-8c92-1c0c9b498a1a)
 This collection station will act as storage for fresh produce that the player can pickup and place back down if required. This could include items such as bananas, lettuce, or cucumbers.
 
-### Cutting board
-![cutting board on bench](https://github.com/user-attachments/assets/10c5a5e4-981d-421c-ab22-b77b894bec30)
-![cutting board](https://github.com/user-attachments/assets/680e71ca-eb20-42e8-8fa5-ccae347e285b)
+### Chopping board
+![choppingboard](https://github.com/user-attachments/assets/e66bb680-9fb5-4854-9f4b-88fa7c94130e)
+![choppingboardbench](https://github.com/user-attachments/assets/f0b84e0c-23a0-46f5-88a0-46f06e7a7502)
 This station will allow the player to cut up ingredients to a suitable size dependent on what is required for the recipe. The primary use of this will be cutting fresh produce for salads or smoothies. must leave item in station for set time to see item updates
 
 ### Submission Station
-![Servery Station Animation Sprite Sheet](https://github.com/UQcsse3200/2024-studio-3/blob/team3/Servery-Art-Creation/source/core/assets/images/stations/Servery_Animation/Servery.png)
-
 ![Servery](https://github.com/user-attachments/assets/cb893794-8a43-4dea-9659-38769ee55a2e)
 The submission component is the station where the player can submits an item which will be marked against the criteria given from the selected customer.
 This station used an animation to clearly identify where meals need to be submitted by the player. The following sprite map was used:
