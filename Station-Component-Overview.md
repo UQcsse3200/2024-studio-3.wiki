@@ -7,6 +7,8 @@ Additionally, components to facilate cooking, chopping, combining and collecting
 
 As for combining meals together, that can be further discussed in the [combining stations page](https://github.com/UQcsse3200/2024-studio-3/wiki/Combining-Stations)
 
+Other stations not described in these buckets will be described in the [miscellaneous stations page](https://github.com/UQcsse3200/2024-studio-3/wiki/Miscellaneous-Stations). For now this covers the fire extinguisher station and the bin station. 
+
 Functionality to provide animations to the stations also exits in the form of the [Station Animation Controller](#station-animation-controller).
 
 # Station Item Handler Component:
