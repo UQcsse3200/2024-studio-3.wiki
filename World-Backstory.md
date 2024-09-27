@@ -18,4 +18,4 @@ Nearly everyone has someone they wished dead, whether it be a sworn rival, a cal
 
 # State of the world
 
-The world is extremely dangerous. Some large groups of like-minded individuals have attempted to form group to mimic the governments and states that used to dominate the world in order to establish some semblance of safety, but the opposition they face is both strong in number and power, with large swathes of the population wanting to maintain the status quo. 
+The world is extremely dangerous. Some large groups of like-minded individuals have attempted to form groups to mimic the governments and states that used to dominate the world in order to establish some semblance of safety, but the opposition they face is both strong in number and power, with large swathes of the population wanting to maintain the status quo.
