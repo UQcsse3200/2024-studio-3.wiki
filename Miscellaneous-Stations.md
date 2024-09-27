@@ -20,3 +20,7 @@ When a food item is cooked, it a new static function is called in the GameArea c
         spawnEntityAt(fireExtinguisher, fireExtinguisherPos, false, false);
 
 This function is called through an event listener with the key: "SpawnFlame". It will then spawn a flame at the current `staticX` and `staticY` position already set.
+
+# Bin Station Component
+
+This needs to be done, no documentation on how the bin work has been made yet. But for now, it essentially just removes the item currently held in the player inventory
