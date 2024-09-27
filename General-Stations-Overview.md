@@ -4,13 +4,6 @@ The stations in the game are the components which the character can interact wit
 
 
 
-benches
-![left_corner_shadow](https://github.com/user-attachments/assets/af7f9c69-8944-4a23-917a-ba5bd7aa7185)
-![shadow_bottom_top](https://github.com/user-attachments/assets/a11057a4-f551-42ae-bae1-bab537c94661)
-![single](https://github.com/user-attachments/assets/2fe5fea9-f560-46ca-aa97-318f2cb10df1)
-![top](https://github.com/user-attachments/assets/dd016ef0-59b5-410c-ba7b-b1ee52d12f40)
-![top_shadows](https://github.com/user-attachments/assets/3e1ce17b-3613-43dd-97c8-99e7b1422b63)
-![vertical](https://github.com/user-attachments/assets/cf10c958-26f8-4e1e-9abd-cc39503e85c5)
 
 
 
@@ -37,7 +30,12 @@ benches
 ## Types of Stations
 For now, we have 7 stations, but may add more as development continues
 ### Bench
-![bench](https://github.com/user-attachments/assets/f6550b6a-c415-4a11-896e-3ca9976e1c58)
+![left_corner_shadow](https://github.com/user-attachments/assets/af7f9c69-8944-4a23-917a-ba5bd7aa7185)
+![shadow_bottom_top](https://github.com/user-attachments/assets/a11057a4-f551-42ae-bae1-bab537c94661)
+![single](https://github.com/user-attachments/assets/2fe5fea9-f560-46ca-aa97-318f2cb10df1)
+![top](https://github.com/user-attachments/assets/dd016ef0-59b5-410c-ba7b-b1ee52d12f40)
+![top_shadows](https://github.com/user-attachments/assets/3e1ce17b-3613-43dd-97c8-99e7b1422b63)
+![vertical](https://github.com/user-attachments/assets/cf10c958-26f8-4e1e-9abd-cc39503e85c5)
 Allows the user to place items down, click J to attempt to combine ingredients, K to rotate items to select one to take
 ### Oven
 ![oven](https://github.com/user-attachments/assets/04c1af5c-13ef-422f-a8d2-14d1947486ea)
