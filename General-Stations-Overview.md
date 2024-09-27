@@ -2,12 +2,7 @@
 The stations in the game are the components which the character can interact with items which are held in their inventory. Stations can hold items that the player gives to it, but certain stations can only hold certain items. These stations are heavily inspired by Overcooked. Below is a general architecture of of station system, note that StationItemHandler represents the generic for several other similar components
 ![station drawio](https://github.com/user-attachments/assets/75d93486-e438-4e54-95e4-e82bf9c7d8e6)
 
-![basket_acai](https://github.com/user-attachments/assets/6e745fc7-8010-4843-936d-57db58f81e7c)
-![basket_banana](https://github.com/user-attachments/assets/1af78730-b8c9-4db1-ba62-095c2438df96)
-![basket_cucumber](https://github.com/user-attachments/assets/5ad9d867-8156-4e2c-91d0-02c69f899065)
-![basket_lettuce](https://github.com/user-attachments/assets/1722bba1-c563-4c49-95b8-8b6d2aabbbfc)
-![basket_strawberry](https://github.com/user-attachments/assets/1c6c3dd9-8f4b-4a4b-8062-7de75e467b25)
-![basket_tomato](https://github.com/user-attachments/assets/1b9136fd-7015-4b0a-8c92-1c0c9b498a1a)
+
 
 benches
 ![left_corner_shadow](https://github.com/user-attachments/assets/af7f9c69-8944-4a23-917a-ba5bd7aa7185)
@@ -68,8 +63,12 @@ The stove station will allow the player to place either a frying pan or a pot fo
 ![fridge](https://github.com/user-attachments/assets/d367bf00-27be-4532-87e2-d01468dd8663)
 This collection station will allow the user to collect, and store items which require refrigeration. This may include items such as meat or chocolate. 
 ### Produce basket
-![produce crate on bench](https://github.com/user-attachments/assets/2969b33c-d815-48f8-bc8b-cf0387a7fda8)
-![produce crate](https://github.com/user-attachments/assets/eb12e59d-9ba2-462b-b513-c3b3422b3786)
+![basket_acai](https://github.com/user-attachments/assets/6e745fc7-8010-4843-936d-57db58f81e7c)
+![basket_banana](https://github.com/user-attachments/assets/1af78730-b8c9-4db1-ba62-095c2438df96)
+![basket_cucumber](https://github.com/user-attachments/assets/5ad9d867-8156-4e2c-91d0-02c69f899065)
+![basket_lettuce](https://github.com/user-attachments/assets/1722bba1-c563-4c49-95b8-8b6d2aabbbfc)
+![basket_strawberry](https://github.com/user-attachments/assets/1c6c3dd9-8f4b-4a4b-8062-7de75e467b25)
+![basket_tomato](https://github.com/user-attachments/assets/1b9136fd-7015-4b0a-8c92-1c0c9b498a1a)
 This collection station will act as storage for fresh produce that the player can pickup and place back down if required. This could include items such as bananas, lettuce, or cucumbers.
 
 ### Cutting board
