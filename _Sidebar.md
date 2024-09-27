@@ -61,7 +61,7 @@
 
   * [General Stations Overview](General-Stations-Overview)
   * [Fire Extinguisher](Fire-Extinguisher)
-  * [Station Components](Station-Components)
+  * [Station Component Overview](Station-Component-Overview)
   * [Ingredient Stations](Ingredient-Stations)
   * [Processing Stations](Processing-Stations)
   * [Combining Stations](Combining-Stations)
