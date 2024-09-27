@@ -1,5 +1,3 @@
 These stations are the ones which serve ingredients to the user, aka the produce baskets and fridge 
 
-
-Ingredient Station Handler Component
-IngredientStationHandlerComponent is similar to [StationItemHandlerComponent ](https://github.com/UQcsse3200/2024-studio-3/wiki/Station-Components#station-item-handler-component)in that is enables the interaction between that player and the station entity. Like the item handler component this handles the manipulation and tracking of items within stations, as well as keeping track of the type of station it is. This components publically available methods are handleInteraction(), stationGiveItem(), and getType(). In the order written, these implement the logic for handling item interaction, take the item from the station and return it to the player, and return the type of the station to the caller. Presently, the station simply generates a list of items from an internal list, however, the plan is to implement a list of items that can be received from a specific station, however, that was not within scope from the current sprint.
+?
