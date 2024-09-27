@@ -16,23 +16,12 @@ chopping board
 ![choppingboard](https://github.com/user-attachments/assets/e66bb680-9fb5-4854-9f4b-88fa7c94130e)
 ![choppingboardbench](https://github.com/user-attachments/assets/f0b84e0c-23a0-46f5-88a0-46f06e7a7502)
 
-fridge
-![fridge_choc](https://github.com/user-attachments/assets/85299ce0-58e0-4d07-96b9-b58d44063ccf)
-![fridge_meat](https://github.com/user-attachments/assets/8ed8d44e-4e11-4e74-b73d-0c9773a432a7)
 
 
-oven
-![oven](https://github.com/user-attachments/assets/04c1af5c-13ef-422f-a8d2-14d1947486ea)
 
-servery animation
 
-![Servery](https://github.com/user-attachments/assets/cb893794-8a43-4dea-9659-38769ee55a2e)
 
-stove
-![stove](https://github.com/user-attachments/assets/a3af2cfe-d5ad-4c01-bc53-1b113b9b4a8c)
 
-bin
-![garbage_bin](https://github.com/user-attachments/assets/587cf08e-8c07-419f-8196-ddb97e522059)
 
 
 
@@ -54,13 +43,14 @@ For now, we have 7 stations, but may add more as development continues
 ![bench](https://github.com/user-attachments/assets/f6550b6a-c415-4a11-896e-3ca9976e1c58)
 Allows the user to place items down, click J to attempt to combine ingredients, K to rotate items to select one to take
 ### Oven
-![oven](https://github.com/user-attachments/assets/3750d4da-835f-4183-898c-5d3069be36ab)
+![oven](https://github.com/user-attachments/assets/04c1af5c-13ef-422f-a8d2-14d1947486ea)
 The oven station will allow the user to cook items such as roast vegetables, must leave item in station for set time to see item updates
 ### Stove
-![stove](https://github.com/user-attachments/assets/ff691f59-32c8-4f21-8cfd-635e35ff129b)
+![stove](https://github.com/user-attachments/assets/a3af2cfe-d5ad-4c01-bc53-1b113b9b4a8c)
 The stove station will allow the player to place either a frying pan or a pot for frying and/or boiling ingredients. Must leave item in station for set time to see item updates
 ### Fridge
-![fridge](https://github.com/user-attachments/assets/d367bf00-27be-4532-87e2-d01468dd8663)
+![fridge_choc](https://github.com/user-attachments/assets/85299ce0-58e0-4d07-96b9-b58d44063ccf)
+![fridge_meat](https://github.com/user-attachments/assets/8ed8d44e-4e11-4e74-b73d-0c9773a432a7)
 This collection station will allow the user to collect, and store items which require refrigeration. This may include items such as meat or chocolate. 
 ### Produce basket
 ![basket_acai](https://github.com/user-attachments/assets/6e745fc7-8010-4843-936d-57db58f81e7c)
@@ -78,8 +68,14 @@ This station will allow the player to cut up ingredients to a suitable size depe
 
 ### Submission Station
 ![Servery Station Animation Sprite Sheet](https://github.com/UQcsse3200/2024-studio-3/blob/team3/Servery-Art-Creation/source/core/assets/images/stations/Servery_Animation/Servery.png)
+
+![Servery](https://github.com/user-attachments/assets/cb893794-8a43-4dea-9659-38769ee55a2e)
 The submission component is the station where the player can submits an item which will be marked against the criteria given from the selected customer.
 This station used an animation to clearly identify where meals need to be submitted by the player. The following sprite map was used:
+
+### Bin
+![garbage_bin](https://github.com/user-attachments/assets/587cf08e-8c07-419f-8196-ddb97e522059)
+Items not wanted by the player can be placed in here, and they will be removed from the game. 
 
 ## StationFactory
 Stations are defined within StationFactory.Java
