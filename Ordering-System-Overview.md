@@ -45,7 +45,20 @@ NOTE: updated with latest classes
 
 In order to add a new docket on the screen, using the following statement will add a fresh docket on screen with currently place holder information, include an order number, a recipe name, ingredient names, a timer and a bar on the bottom that acts as the status indicator :
 
-`entity.getEvents().trigger("createOrder");`
+`entity.getEvents().trigger("createOrder","recipeName");`
+
+Examples of order usage:
+
+acaiBowl : 
+`entity.getEvents().trigger("createOrder","acaiBowl");`
+
+steakMeal : 
+`entity.getEvents().trigger("createOrder","steakMeal");`
+
+salad : 
+`entity.getEvents().trigger("createOrder","salad");`
+
+receipe name is as per core/assets/configs/recipe.json
 
 Calling this event - as previously outlined - will create a fresh docket and automatically position it. The docket automatically handles updating its position when another docket is either removed from or added to the screen.
 
