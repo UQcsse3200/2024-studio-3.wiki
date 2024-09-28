@@ -47,7 +47,7 @@ In order to add a new docket on the screen, using the following statement will a
 
 `entity.getEvents().trigger("createOrder","recipeName");`
 
-Examples of order usage:
+**Examples of order usage:**
 
 acaiBowl : 
 `entity.getEvents().trigger("createOrder","acaiBowl");`
