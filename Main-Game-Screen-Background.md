@@ -28,6 +28,7 @@ _Game window's ratio loads game area perfectly_
 _Game window's ratio loads game area with added white space_
 
 ## Daylight Cycle
+### Implementation
 While the background alone was a major enhancement to the completeness of the game area, main game functionality revolves around the "day-night" cycle which drives much of the story. As such, we wanted the background to reflect this and visually transition the world from day to night - as would happen in a real restaurant.
 
 This involved creating 36 different variations of the background at different stages of the day. Through doing this, implementing the background as a UI component meant:
@@ -62,7 +63,7 @@ Based on the predetermined 5 minute day length, each image is set as the backgro
 
 
 
-### All Background Images
+### All Background Assets
 All images used in the day->night effect:
 
 ![1 0](https://github.com/user-attachments/assets/4fef546e-fec7-4139-8fc7-3c0d79711b26)
