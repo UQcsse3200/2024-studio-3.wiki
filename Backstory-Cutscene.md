@@ -148,7 +148,3 @@ The backstory cutscene is inspired by effective storytelling techniques seen in 
 - **Structured Flow:** The cutscene progresses linearly, ensuring players don’t miss key parts of the story.
 
 These design decisions aim to create an emotionally engaging experience, easing players into Marcus’ complex world and his moral conflicts.
-
-## **Conclusion**
-
-The backstory cutscene offers players a glimpse into the complex world of Marcus Étoile, setting the stage for the game's main narrative. By blending visual storytelling with character-driven text, the system ensures players are fully immersed in the emotional and moral dilemmas they will face throughout the game.
