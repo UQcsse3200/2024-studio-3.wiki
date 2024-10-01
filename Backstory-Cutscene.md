@@ -2,16 +2,16 @@
 
 # Table of Contents
 
-### Introduction
+### **Introduction**
 
 The backstory cutscene introduces the world of the player, a former Michelin-starred chef navigating a dystopian society where humans and animals coexist under strained circumstances. The cutscene sets the emotional and narrative tone for the game, immersing players in their struggles and moral conflicts through sequentially revealed scenes and dialogue. This system guides players through a structured narrative before transitioning into the main gameplay.
 
-### UML
+### **UML**
 
 The UML diagram outlines the relationships between BackstoryCutscene, Cutscene, and other core components such as Scene and ResourceService. The BackstoryCutscene inherits the core logic for managing transitions, asset loading, and entity handling from Cutscene. 
 uml diagram here
 
-### Sequence Diagram
+### **Sequence Diagram**
 
 The sequence diagram details the order in which the cutscene advances through text and scenes, based on player input (such as clicking the "Next Scene" button). 
 
