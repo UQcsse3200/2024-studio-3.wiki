@@ -43,11 +43,20 @@ NOTE: updated with latest classes
 
 ## Usage summary
 
-In order to add a new docket on the screen, using the following statement will add a fresh docket on screen with currently place holder information, include an order number, a recipe name, ingredient names, a timer and a bar on the bottom that acts as the status indicator :
+In order to add a new docket on the screen, using the following statements will add a fresh docket on screen with currently place holder information, include an order number, a recipe name, ingredient names, a timer and a bar on the bottom that acts as the status indicator :
 
 `entity.getEvents().trigger("createOrder","recipeName");`
 
-**Examples of order usage:**
+Dockets can also be added by using triggers for specific recipe dockets
+```
+ServiceLocator.getEntityService().getEvents().trigger("createAcaiDocket");
+ServiceLocator.getEntityService().getEvents().trigger("createSaladDocket");
+ServiceLocator.getEntityService().getEvents().trigger("createFruitSaladDocket");
+ServiceLocator.getEntityService().getEvents().trigger("createSteakDocket");
+ServiceLocator.getEntityService().getEvents().trigger("createBananaDocket");
+```
+
+**Examples of create docket usage:**
 
 acaiBowl : 
 `entity.getEvents().trigger("createOrder","acaiBowl");`
@@ -60,7 +69,21 @@ salad :
 
 receipe name is as per core/assets/configs/recipe.json
 
-Calling this event - as previously outlined - will create a fresh docket and automatically position it. The docket automatically handles updating its position when another docket is either removed from or added to the screen.
+For type safety, use RecipeNameEnums passing the recipe name argument:
+
+acaiBowl : 
+`entity.getEvents().trigger("createOrder", RecipeNameEnums.ACAI_BOWL.getRecipeName());`
+
+steakMeal : 
+`entity.getEvents().trigger("createOrder", RecipeNameEnums.STEAK_MEAL.getRecipeName());`
+
+salad : 
+`entity.getEvents().trigger("createOrder", RecipeNameEnums.SALAD.getRecipeName());`
+
+
+Calling the events - as previously outlined - will create a fresh docket and automatically position it. The docket automatically handles updating its position when another docket is either removed from or added to the screen.
+
+
 
 ## Description
 
