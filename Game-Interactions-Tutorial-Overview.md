@@ -1,15 +1,15 @@
 # Table of Contents
 
 
-# Introduction
+### Introduction
 The tutorial system is designed to help new players familiarise themselves with key game mechanics such as movement, item interaction, and order management (and later cooking). Through a sequence of structured steps, the tutorial ensures that players are ready to transition smoothly into the main game. The system relies on visual and textual instructions, paired with gameplay actions to advance through the tutorial stages.
 
-## UML
+### UML
 
 The UML below details the relations between the different classes created to successfully implement the tutorial system. 
 ![uml](https://github.com/user-attachments/assets/43da837a-0efb-4017-b942-b41002284cd1)
 
-# Sequence Diagram
+### Sequence Diagram
 The sequence diagram below shows the order in which the tutorial is working and access data from different classes
 ![sequence diagram](https://github.com/user-attachments/assets/da0a0303-c809-4618-a4a5-96e33dc1123f)
 
