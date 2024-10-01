@@ -1,6 +1,6 @@
 # Backstory Cutscene Overview
 
-**Table of Contents**
+# Table of Contents
 
 ### Introduction
 
