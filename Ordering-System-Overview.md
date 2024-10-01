@@ -48,7 +48,7 @@ In order to add a new docket on the screen, using the following statements will 
 `entity.getEvents().trigger("createOrder","recipeName");`
 
 Dockets can also be added by using triggers for specific recipe dockets
-```
+``` Java
 ServiceLocator.getEntityService().getEvents().trigger("createAcaiDocket");
 ServiceLocator.getEntityService().getEvents().trigger("createSaladDocket");
 ServiceLocator.getEntityService().getEvents().trigger("createFruitSaladDocket");
@@ -57,6 +57,7 @@ ServiceLocator.getEntityService().getEvents().trigger("createBananaDocket");
 ```
 
 **Examples of create docket usage:**
+
 receipe name is as per `core/assets/configs/recipe.json`
 
 ``` Java
