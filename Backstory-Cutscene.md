@@ -90,7 +90,6 @@ Each scene progresses through:
 
 The `advanceCutsceneStep()` method inherited from `Cutscene` handles transitions between these scenes, ensuring a smooth progression through Marcus’ story based on time or player input.
 
----
 
 ## **Description**
 
@@ -104,8 +103,6 @@ The `BackstoryCutscene` class builds on the `Cutscene` class to create a structu
 
 This modular approach allows `BackstoryCutscene` to define its own scenes and content while using the core systems of `Cutscene` to manage the technical details of transitions and asset handling.
 
----
-
 ## **Coding Choices**
 
 By extending `Cutscene`, the `BackstoryCutscene` class reuses much of the existing infrastructure for managing cutscenes, including:
@@ -116,7 +113,6 @@ By extending `Cutscene`, the `BackstoryCutscene` class reuses much of the existi
 
 This allows `BackstoryCutscene` to focus on defining the narrative and scene-specific elements while ensuring consistency and performance through the inherited functionality.
 
----
 
 ## **Design**
 
