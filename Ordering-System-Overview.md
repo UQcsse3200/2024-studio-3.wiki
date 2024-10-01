@@ -69,7 +69,7 @@ salad :
 
 receipe name is as per core/assets/configs/recipe.json
 
-For type safety, use RecipeNameEnums passing the recipe name argument:
+For type safety, use `RecipeNameEnums` when passing the recipe name argument:
 
 acaiBowl : 
 `entity.getEvents().trigger("createOrder", RecipeNameEnums.ACAI_BOWL.getRecipeName());`
