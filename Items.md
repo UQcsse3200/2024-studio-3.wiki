@@ -8,7 +8,7 @@ All of the spawning of the items should occur in ItemFactory where all items inc
 ### Example of a Fish
 Below is an example of how a fish entity might be created and the components it might have.
 
-![image](https://github.com/user-attachments/assets/ebc34d83-3665-4472-aa04-2882ffbcc25f)
+![Example fish entity containing ingredient component and cook ingredient component](https://github.com/user-attachments/assets/9d83b1bc-30cd-4566-b151-a4af72f5d0f4))
 
 If you want to add some items together to make a meal which will be servable to the customer, you will do the same thing as an item however use a meal component to give the functionality a meal requires. To get more info on how meal and ingredient component differ, refer to the UML diagram furthur below in the document
 
