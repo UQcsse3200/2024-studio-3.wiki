@@ -1,10 +1,8 @@
 # Backstory Cutscene Overview
+The backstory cutscene introduces the world of the player, a former Michelin-starred chef navigating a dystopian society where humans and animals coexist under strained circumstances. The cutscene sets the emotional and narrative tone for the game, immersing players in their struggles and moral conflicts through sequentially revealed scenes and dialogue. This system guides players through a structured narrative before transitioning into the main gameplay.
 
 # Table of Contents
 
-### **Introduction**
-
-The backstory cutscene introduces the world of the player, a former Michelin-starred chef navigating a dystopian society where humans and animals coexist under strained circumstances. The cutscene sets the emotional and narrative tone for the game, immersing players in their struggles and moral conflicts through sequentially revealed scenes and dialogue. This system guides players through a structured narrative before transitioning into the main gameplay.
 
 ### **UML**
 
