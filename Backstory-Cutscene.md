@@ -116,7 +116,7 @@ This allows `BackstoryCutscene` to focus on defining the narrative and scene-spe
 
 ### Introduction
 
-The design of the backstory cutscene system focuses on delivering a compelling and immersive narrative experience. It introduces players to Marcus’ rise as a renowned chef and sets the tone for the moral challenges he will face. The use of the `Cutscene` class as a base provides a consistent framework for managing transitions, assets, and entities while allowing `BackstoryCutscene` to focus on story-specific details.
+The design of the backstory cutscene system focuses on delivering a compelling and immersive narrative experience. It introduces players to their rise as a renowned chef and sets the tone for the moral challenges he will face. The use of the `Cutscene` class as a base provides a consistent framework for managing transitions, assets, and entities while allowing `BackstoryCutscene` to focus on story-specific details.
 
 ### **Design Justifications**
 
