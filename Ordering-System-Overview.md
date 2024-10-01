@@ -57,28 +57,27 @@ ServiceLocator.getEntityService().getEvents().trigger("createBananaDocket");
 ```
 
 **Examples of create docket usage:**
+receipe name is as per `core/assets/configs/recipe.json`
 
-acaiBowl : 
+``` Java
+// acaiBowl : 
 `entity.getEvents().trigger("createOrder","acaiBowl");`
-
-steakMeal : 
+// steakMeal : 
 `entity.getEvents().trigger("createOrder","steakMeal");`
-
-salad : 
+// salad : 
 `entity.getEvents().trigger("createOrder","salad");`
-
-receipe name is as per core/assets/configs/recipe.json
+```
 
 For type safety, use `RecipeNameEnums` when passing the recipe name argument:
 
-acaiBowl : 
+``` Java
+// acaiBowl : 
 `entity.getEvents().trigger("createOrder", RecipeNameEnums.ACAI_BOWL.getRecipeName());`
-
-steakMeal : 
+// steakMeal : 
 `entity.getEvents().trigger("createOrder", RecipeNameEnums.STEAK_MEAL.getRecipeName());`
-
-salad : 
+// salad : 
 `entity.getEvents().trigger("createOrder", RecipeNameEnums.SALAD.getRecipeName());`
+```
 
 
 Calling the events - as previously outlined - will create a fresh docket and automatically position it. The docket automatically handles updating its position when another docket is either removed from or added to the screen.
