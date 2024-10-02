@@ -2,7 +2,7 @@
 
 # **Description**
 
-The moral system adds depth to the gameplay, challenging players to make quick decisions that affect future levels. On-screen, a mysterious character presents players with a moral dilemma. For example, players might be asked, “Add catnip to the meal for $10?”—tempting them to choose an unethical option in exchange for money.
+In the updated moral system, players must make decisions that affect the next day as well as the game's ending. On screen, the Rhino Mafia Boss will present the player with a moral dilemma. See the Storyline wiki for all moral dilemmas [here](https://github.com/UQcsse3200/2024-studio-3/wiki/Storyline). 
 
 # MoralDecisionDisplay
 
