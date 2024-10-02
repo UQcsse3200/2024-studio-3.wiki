@@ -84,15 +84,13 @@ The save files should be displayed with their names correctly truncated or forma
 ### 7. Validate FileLoader Integration
 Objective: Ensure that FileLoader.getFiles() properly interacts with the local file system to retrieve save files.
 
-Steps:
-
-Mock the FileLoader.getFiles() method to return a predefined set of file handles.
+Steps: Mock the FileLoader.getFiles() method to return a predefined set of file handles.
 Instantiate the LoadGameDisplay component and call create().
 Check that the mocked save files are loaded into the UI.
 Expected Result:
 
 The mocked save files are correctly displayed in the UI.
-8. Stage Set/Reset
+### 8. Stage Set/Reset
 Objective: Ensure that setStage() method behaves correctly when setting a stage.
 
 Steps:
@@ -103,7 +101,7 @@ Verify that the rootTable and other components are added to the mock stage.
 Expected Result:
 
 The UI components are correctly set on the given stage.
-9. Draw Method Test
+### 9. Draw Method Test
 Objective: Ensure that the draw() method works as intended, even though it may not be used in this context.
 
 Steps:
