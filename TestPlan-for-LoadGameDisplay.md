@@ -10,7 +10,9 @@ The goal of this test plan is to verify the correct functionality of the LoadGam
 ## Test Cases
 ### 1. Verify UI Elements Creation
 Objective: Ensure that the LoadGameDisplay UI elements (title, save slots, back button) are correctly created and added to the stage.
-Steps: Instantiate the LoadGameDisplay component.
+
+Steps: 
+Instantiate the LoadGameDisplay component.
 Call create() method to initialize the component.
 Check that rootTable and savesTable are created and added to the stage.
 Verify the "Load Game" title is present.
