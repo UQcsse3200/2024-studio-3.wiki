@@ -1,7 +1,3 @@
-Below is the sequence diagram for how a cutscene is loaded into the `CutsceneGameArea`.
-_This is from the main menu. Similar approach applies from any point within the game_
-![Sequence Diagram for loaded in a cutscene](https://github.com/user-attachments/assets/4cd46315-21aa-4400-ad56-8e167ece8323)
-
 # Debugging
 Each Cutscene implementation can be jumped to manually through the terminal. Use the command:
 
@@ -54,3 +50,38 @@ Here’s a high-level summary of how a cutscene works:
 3. **Scene Transition**: As the cutscene progresses, the game checks the elapsed time for the current scene. Once the scene's duration has passed, the entities for that scene are disposed of, and the next scene is loaded. This continues until all scenes have been played.
 
 4. **Cutscene End**: When all scenes have been displayed, the cutscene triggers the "cutsceneEnded" event, signaling that the cutscene is complete and allowing the game to move on to the next stage (e.g., returning to gameplay or moving to the next cutscene).
+
+Below is the sequence diagram for how a cutscene is loaded into the `CutsceneGameArea`.
+_This is from the main menu. Similar approach applies from any point within the game_
+![Sequence Diagram for loaded in a cutscene](https://github.com/user-attachments/assets/4cd46315-21aa-4400-ad56-8e167ece8323)
+
+### Sequence Overview:
+1. **Player Starts the Cutscene**:
+   - The cutscene is initiated when the player selects an option or performs an action that triggers a cutscene. The player interacts with the `MainMenuActions`, and this triggers the `startCutscene()` method.
+
+2. **Transition to Cutscene Screen**:
+   - Once the cutscene starts, the game transitions to the cutscene screen by calling `GdxGame.setScreen()`, which sets the screen to `CutsceneScreen`. This is the main screen where the cutscene will be displayed.
+
+3. **Cutscene Screen Initialization**:
+   - Several components are created when the `CutsceneScreen` is initialized:
+     - `CutsceneArea`: This component represents the physical area where the cutscene will take place.
+     - `CutsceneActions`: Handles player interactions, such as pressing the spacebar to skip to the next scene.
+     - `CutsceneTextDisplay`: Manages the text displayed during the cutscene (dialogue and narration).
+     - `CutsceneScreenDisplay`: Manages the overall display of the cutscene and tracks its progress.
+
+4. **Cutscene and Scene Creation**:
+   - The `CutsceneArea` initializes the `Cutscene` itself, which contains a series of scenes. Each scene is created by invoking the `Scene.create()` method.
+   - For each scene, the cutscene loads its visual components using the `CutsceneFactory`. This includes:
+     - **Background**: The main visual backdrop of the scene.
+     - **Images**: Static images, such as characters or objects, which are loaded and positioned.
+     - **Animations**: Animated elements that may move or change during the scene.
+   - Once these visual elements are created, they are registered and loaded into the `CutsceneArea`, which ensures the correct entities are displayed on screen.
+
+5. **Cutscene Loop (Scene Transitions)**:
+   - While the cutscene is being displayed, the player can interact with the cutscene using input actions, such as pressing the spacebar.
+   - When the player presses the spacebar, the `CutsceneActions` component triggers the `nextScene()` method in the `Cutscene` class. This transitions the cutscene to the next scene in the sequence, unloading the current scene’s entities and loading the next scene’s entities.
+   - This loop continues for each scene until all scenes in the cutscene are displayed.
+
+6. **Cutscene Completion**:
+   - Once all scenes are completed, the `Cutscene` class triggers the `cutsceneEnded()` event, notifying the `CutsceneScreenDisplay` that the cutscene is finished.
+   - The `CutsceneActions` then informs the game (`GdxGame.setScreen()`) to transition away from the cutscene screen and back to the appropriate screen 
