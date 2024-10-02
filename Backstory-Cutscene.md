@@ -17,21 +17,6 @@ BackstoryCutsceneDisplay UML:
 <img width="586" alt="BackstoryCutsceneDisplayUML" src="https://github.com/user-attachments/assets/addac2cd-3787-4c0b-b6f7-560a0258fb5a">
 
 
-
-### **Sequence Diagram**
-
-The sequence diagram details the order in which the cutscene advances through text and scenes, based on player input (such as clicking the "Next Scene" button). 
-
-sequence diagram here
-
-Each stage progresses once the player clicks the button, ensuring that they absorb the narrative before moving on.
-
-For example:
-
-- **Scene 1:** A restaurant background with the text, *"You were once an esteemed chef, with a future..."*
-- **Scene 2:** A kitchen background as player reflects on *"Animals were once just resources to be cooked and served…"*
-- **Scene 3:** The cutscene transitions to a final scene of player in a kitchen with a food critic giving them a 5 star rating, *"You built a reputation for your talent and expertise..."*
-
 ### **Key Stages in the Cutscene:**
 
 - **City Scene:** Introduces the world’s collapse, the start of the animal uprising.
