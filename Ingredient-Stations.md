@@ -2,6 +2,7 @@ Ingredient Stations are the stations where ingredients for recipes can be gather
 
 ### Produce basket
 Acai: 
+
 ![basket_acai](https://github.com/user-attachments/assets/6e745fc7-8010-4843-936d-57db58f81e7c)
 
 Banana: ![basket_banana](https://github.com/user-attachments/assets/1af78730-b8c9-4db1-ba62-095c2438df96)
