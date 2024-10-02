@@ -19,8 +19,8 @@ Chocolate: ![fridge_choc](https://github.com/user-attachments/assets/85299ce0-58
 
 Meat: ![fridge_meat](https://github.com/user-attachments/assets/8ed8d44e-4e11-4e74-b73d-0c9773a432a7)
 
-
-These are the base ingredients for the recipes, and the recipes can be seen below: 
+### Recipes 
+These ingredients are used to make the recipes, which can be seen below. For more information ohw to cook, cut up and serve these recipes, refer to the [Processing Station wiki page](https://github.com/UQcsse3200/2024-studio-3/wiki/Processing-Stations)
 
 Salad - cut up tomato, cucumber & lettuce
 <img src="https://github.com/user-attachments/assets/14a08ae2-36f2-42f6-b36c-6931a75812d2" alt="fruit_salad" width="75" height="50">
