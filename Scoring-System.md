@@ -13,7 +13,14 @@ As of Sprint 2, the only factor that dictates the scoring is the accuracy of the
 - `getScoreDescription(int score)` - converts the generated score into a scale of 1-5 (Angry to Grin).
 
 # Scoring System Display
-The Scoring System Display is an extension of Render Component, which will be used to display the score within the game. As this feature is not yet complete in Sprint 2, further updates will be made about this component in future sprints.
+The display for the scoring system uses HoverBoxComponent which tracks the customer's movements as they walk around the store. When the customers initially spawn in, the HoverBoxComponent displays the image of the meal they ordered above their head.
+
+![image](https://github.com/user-attachments/assets/bdf7acb5-9f62-4fb4-9e12-a3d6d1ebe675)
+
+After the player creates a meal and serves it to the customer, the HoverBoxComponent is updated, and the meal image is replaced with a face type (ranging from Angry, Frown, Neutral, Smiling, Happy) to display their satisfaction level with the meal that they received. In the image below, a Happy Face is shown after the player submits the correct meal to the NPC.
+
+![image](https://github.com/user-attachments/assets/bc96cf8b-deae-45e7-b5ee-d329f2c69334)
+
 
 # Scoring System UML Class Diagram
 ![image](https://github.com/user-attachments/assets/fefa17a6-2780-4ccb-90ed-755d565efc56)
