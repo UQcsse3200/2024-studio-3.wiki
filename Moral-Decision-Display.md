@@ -2,41 +2,44 @@
 
 # **Description**
 
-In the updated moral system, players must make decisions that affect the next day as well as the game's ending. On screen, the Rhino Mafia Boss will present the player with a moral dilemma. See the Storyline wiki for all moral dilemmas [here](https://github.com/UQcsse3200/2024-studio-3/wiki/Storyline). 
+In the updated moral system, players must make decisions that affect the next day as well as the game's ending. On screen, the Rhino Mafia Boss will present the player with a moral dilemma. See the Storyline wiki for all moral dilemmas [[here](https://github.com/UQcsse3200/2024-studio-3/wiki/Storyline)](https://github.com/UQcsse3200/2024-studio-3/wiki/Storyline).
 
-# MoralDecisionDisplay
+# MoralDayX
 
-The MoralDecisionDisplay class is intended to challenge the player by providing them with various moral decisions. The objective of this task is to render after the EndofDay display - temporarily, it appears once the ‘M’ key is pressed. This task extends UIComponent. 
+For each moral decision (total 4), a different screen is created for each one. These classes have the same core code, but changes in background image to represent the choice being given to the player, as well as character dialogue. The classes are named MoralDayOne, MoralDayTwo, MoralDayThree, MoralDayFour - and hence will be referred to as MoralDayX. (this may be simplified in future sprints to extend the CutScene class). 
 
-Key Components and Fields
+# Key Features
 
-- `layout (Table)`: This is the primary layout manager for this UI component, responsible for organising and structuring sub-components such as labels and images.
-- `isVisible (boolean)`: A flag indicating whether the UI component is currently visible or hidden.
-- `game (MainGameScreen)`: A reference to the main game screen, enabling interactions with the game's controls, such as pausing or resuming when the display is shown.
-- `characterImage (Image)`: Stores the graphical representation of the mysterious character presenting the moral decision.
-- `question (String)`: The text that holds the moral dilemma or question presented to the player.
-- `timerLabel (Label)`: Displays a countdown or time remaining for the player to make a decision.
-- `startTime (long)`: Tracks the start time when the moral decision screen is activated.
-- `DEFAULT_TIMER (long)`: Sets the default countdown time to 10 seconds, measured in milliseconds.
-- `remainingTime (long)`: Tracks the time remaining for the player to make a decision, updated in real-time during the countdown.
+1. **Visibility Control**: The screen can be toggled between visible and hidden states using the `toggleVisibility` method, which also controls the game’s pause and resume functionality.
+2. **Background and UI Layout**: The layout is structured using a table, allowing flexibility in adding background images, buttons, and labels.
+3. **Question Display**: The moral dilemma is customisable via the `setQuestion` method, letting the game dynamically change the decision text.
+4. **Event-Driven Activation**: The screen is activated through event listeners, such as the end of a day (`TOMORAL` event), making the UI reactive to in-game events.
 
-Constructor
+# Fields
 
-- `MoralDecisionDisplay()`: Initialises a new instance of the class. It calls the parent constructor (`super()`) to ensure any necessary setup from the superclass is handled. The constructor retrieves a reference to the current game screen via `ServiceLocator.getGameScreen()` and sets the initial visibility state of the display to `false`, ensuring the display is hidden when first created.
+- `layout (Table)`: Manages the layout of UI elements for the moral decision screen.
+- `moralStep (int)`: Tracks the progress of moral decision events or tutorials.
+- `isVisible (boolean)`: Indicates whether the moral decision screen is visible.
+- `game (MainGameScreen)`: Provides access to the main game screen, enabling pausing/resuming based on the visibility of the decision screen.
+- `backgroundImage (Image)`: Stores the background image for the moral decision screen.
+- `question (String)`: The text of the moral dilemma or question displayed to the player.
 
-Method
+# Constructor
 
-- `create()`: Initialises the UI layout by creating a table, adding a background, setting up labels, images, and buttons, and adding a timer. Adds an event listener to trigger the visibility of the moral decision screen.
-- `initialiseUI()`: Adds a title label to the layout with a custom style.
-- `updateTimerLabel(Label timerLabel, long remainingTime)`: Updates the timer label with the remaining time in seconds, formatting it as "Timer: Xs".
-- `setQuestion(String question)`: Sets the question text for the moral decision prompt and returns `true` to confirm the update.
-- `show()`: Makes the moral decision screen visible, pauses the game, and resets the start time and the timer to the default value.
-- `hide()`: Hides the moral decision screen and resumes the game.
-- `toggleVisibility(int day)`: Toggles the visibility of the moral decision screen based on its current state. If visible, it hides the screen, and if hidden, it shows the screen.
-- `getVisible()`: Returns the current visibility status of the moral decision screen (`true` if visible, `false` if hidden).
-- `update()`: Clears the layout and recreates the UI. If the screen is visible, it updates the remaining time on the timer. If the timer reaches zero, the screen is hidden.
-- `draw(SpriteBatch batch)`: The drawing functionality is handled by the stage, so this method doesn't implement any custom drawing.
-- `setStage(Stage stage)`: A placeholder method to set the stage, allowing integration with the UI system.
+- `MoralDayOne()`: Initialises the class, setting up references to the game screen and setting initial visibility to `false`.
+
+# Methods
+
+- `create()`: Initialises the layout for the UI, setting up background images, labels, buttons, and attaching event listeners to trigger the moral decision screen when certain game events occur (e.g., the end of a day in the game).
+- `setQuestion(String question)`: Updates the question displayed on the moral decision screen, returning `true` to confirm the update.
+- `show()`: Makes the moral decision screen visible, pausing the game when the screen is shown.
+- `hide()`: Hides the screen and resumes the game, signalling the end of the decision.
+- `toggleVisibility(int day)`: Toggles between showing and hiding the moral decision screen based on its current state.
+- `getVisible()`: Returns the current visibility status of the screen.
+- `draw(SpriteBatch batch)`: Placeholder for rendering, with drawing handled by the stage.
+- `setStage(Stage stage)`: Placeholder method for integrating the UI with the stage.
+
+#
 
 ![Screenshot 2024-09-11 at 9 57 09 pm](https://github.com/user-attachments/assets/68512ead-914c-4f3a-90d4-c6e433572810)
 
