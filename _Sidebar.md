@@ -117,6 +117,7 @@
 
   * [NPC](NPC-Upgrades)
   * [Upgrades](Upgrades)
+  * [Test plan for RandomComboService](RandomComboService)
 </details>
 
 <details>
