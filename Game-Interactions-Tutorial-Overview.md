@@ -7,11 +7,13 @@ The tutorial system is designed to help new players familiarise themselves with 
 ### UML
 
 The UML below details the relations between the different classes created to successfully implement the tutorial system. 
-![uml](https://github.com/user-attachments/assets/43da837a-0efb-4017-b942-b41002284cd1)
+![bLPBZzem4BxdLrXxocg5r5vpg7RfRbT8h8eQshj9PeErmOxi2O-Y_lVQuuGu148h8IUUxvlt3F1ea6kiDsLaFeIikEORbfNSc2T4BLOrmYnJCXM_WNqAAAMGW8SAcDAuLb54AcnPezA2bscc0UIpC5N93-mOCJPXrW-AZCrLKO1c9Jq8U1UIb-mrtx_o3R327YHEhI_c7D9jOGs1VifG](https://github.com/user-attachments/assets/b2bf250e-918b-46ee-9a1b-55b6c63f7ecf)
+
 
 ### Sequence Diagram
 The sequence diagram below shows the order in which the tutorial is working and access data from different classes
-![sequence diagram](https://github.com/user-attachments/assets/da0a0303-c809-4618-a4a5-96e33dc1123f)
+
+![nLLDRzim3BtxLn0-gOSbzno6UaqG15YoOicsGr4CciIcGcn9aEXy_Fl9bZT4XHCulVGeFJu-yf6oxprnHtLLPboGSV1OyXEwp8PB9PJbcc1J1q3nSYqSefugRqDC4h56jrS2lnh1GsW2BRIjgSCJ80eLWfJHlbTlWqVgKvlBuvnNc6Kn1Npwt5_Y1CA94xAxh1TlY6db4zWYd](https://github.com/user-attachments/assets/de61a65f-f138-47e2-b7b5-78909f95a568)
 
 
 ## Usage Summary
@@ -19,15 +21,8 @@ The tutorial system progresses through different stages based on user input. It 
 
 For example, the first stage of the tutorial teaches movement by checking if any of the movement keys (W/A/S/D) are pressed. This check is handled inside the `update()` method:
 
-```java
 
-if (Gdx.input.isKeyJustPressed(Input.Keys.W) ||
-    Gdx.input.isKeyJustPressed(Input.Keys.A) ||
-    Gdx.input.isKeyJustPressed(Input.Keys.S) ||
-    Gdx.input.isKeyJustPressed(Input.Keys.D)) {
-    advanceTutorialStep();
-}
-```
+![WhatsApp Image 2024-10-03 at 08 16 51_e4ae8745](https://github.com/user-attachments/assets/bb44164e-cc5d-4626-87c0-31ba9ba2d7d9)
 
 When a valid input is detected, the system calls `advanceTutorialStep()`, which transitions to the next case in the switch statement, effectively advancing the tutorial.
 
@@ -81,7 +76,8 @@ The tutorial system design was inspired by simple and effective onboarding pract
 - **Step-by-Step Guidance**: The tutorial progresses only when the player successfully completes each step, ensuring that no critical information is missed. This structured approach helps reduce confusion and prevents players from skipping over key mechanics.
 
 The design decisions were made with **usability heuristics** in mind, particularly focusing on **recognition rather than recall**. Visual elements and familiar control schemes reduce the cognitive load on players, allowing them to focus on learning the mechanics without being overwhelmed.
-![Screenshot 2024-09-11 at 7 50 55 pm](https://github.com/user-attachments/assets/31ee5391-b116-4fa3-adb7-49372fccab34)
+![WhatsApp Image 2024-10-03 at 08 15 51_7e240ace](https://github.com/user-attachments/assets/302ee3f6-f584-4b0b-81d7-69f84f26c200)
+
 
 # Video testing
 
