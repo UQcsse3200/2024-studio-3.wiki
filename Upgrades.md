@@ -16,6 +16,11 @@ The `Upgrade` interface helps to **activate** the specific upgrade when it is ca
 
 The `UpgradesDisplay` class represents the **UI component** that displays the available upgrades to the player. It consists of two buttons: **‘YES’** and **‘NO’**. It handles the rendering of the upgrades menu, displays the upgrade image, and manages interactions with the menu. The only upgrade that cannot be activated through this menu display is `RageUpgrade`.
 
+If the player press YES button but don't have enough gold, the "Not Enough Gold" message will popup and resume the game.
+
+<img width="668" alt="Screenshot 2024-10-03 at 8 36 13 AM" src="https://github.com/user-attachments/assets/1943a9b3-ca11-4b03-a9dc-ff99a64475a8">
+
+
 > **UpgradesDisplay Class Implementation:**
 > - **`UpgradesDisplay(MainGameScreen game)`**: Initializes the class with the main game screen reference.
 > - **`void create()`**: Sets up the upgrades display UI, loads textures, and initializes buttons.
@@ -80,7 +85,7 @@ Once activated, each upgrade class applies its unique effects, often modifying p
 - **SpeedBootsUpgrade**: Displays a progress bar indicating the remaining boost time.
 
 # **UML Diagram**
-
+<img width="1089" alt="Screenshot 2024-10-03 at 8 35 06 AM" src="https://github.com/user-attachments/assets/da6042a3-e8a9-4cfa-aa65-ca0353e6aa16">
 
 
 # INTEGRATION AND USAGE 
