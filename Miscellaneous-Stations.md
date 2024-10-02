@@ -135,7 +135,8 @@ Removes the currently held item from the player inventory
 
 [put video here when main is working I guess] 
 
-![image](https://github.com/user-attachments/assets/c5c5343e-42e9-4614-85dc-f5532a3a02c4)
+
+![image](https://github.com/user-attachments/assets/52f18653-9de1-4b1e-8339-960974c1d4a0)
 
 
 ```
