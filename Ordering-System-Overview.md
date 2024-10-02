@@ -41,50 +41,6 @@ NOTE: updated with latest classes
 
 ![UML Order System](https://github.com/user-attachments/assets/55f21c50-38f3-4f96-b312-903bcb9f903a)
 
-## Usage summary
-
-In order to add a new docket on the screen, using the following statements will add a fresh docket on screen with currently place holder information, include an order number, a recipe name, ingredient names, a timer and a bar on the bottom that acts as the status indicator :
-
-`entity.getEvents().trigger("createOrder","recipeName");`
-
-Dockets can also be added by using triggers for specific recipe dockets
-``` Java
-ServiceLocator.getEntityService().getEvents().trigger("createAcaiDocket");
-ServiceLocator.getEntityService().getEvents().trigger("createSaladDocket");
-ServiceLocator.getEntityService().getEvents().trigger("createFruitSaladDocket");
-ServiceLocator.getEntityService().getEvents().trigger("createSteakDocket");
-ServiceLocator.getEntityService().getEvents().trigger("createBananaDocket");
-```
-
-**Examples of create docket usage:**
-
-receipe name is as per `core/assets/configs/recipe.json`
-
-``` Java
-// acaiBowl : 
-`entity.getEvents().trigger("createOrder","acaiBowl");`
-// steakMeal : 
-`entity.getEvents().trigger("createOrder","steakMeal");`
-// salad : 
-`entity.getEvents().trigger("createOrder","salad");`
-```
-
-For type safety, use `RecipeNameEnums` when passing the recipe name argument:
-
-``` Java
-// acaiBowl : 
-`entity.getEvents().trigger("createOrder", RecipeNameEnums.ACAI_BOWL.getRecipeName());`
-// steakMeal : 
-`entity.getEvents().trigger("createOrder", RecipeNameEnums.STEAK_MEAL.getRecipeName());`
-// salad : 
-`entity.getEvents().trigger("createOrder", RecipeNameEnums.SALAD.getRecipeName());`
-```
-
-
-Calling the events - as previously outlined - will create a fresh docket and automatically position it. The docket automatically handles updating its position when another docket is either removed from or added to the screen.
-
-
-
 ## Description
 
 In order to display dockets on screen, in the class `MainGameActions` a new entity was created, and had the component `MainGameTicketDisplay` added to it. It was then immediately registered in the entity service. An event listener is then created, registering an event called "createOrder", which calls the method `onCreateOrder()`. This method then calls the `addActors()` method in the `MainGameTicketDisplay` component. The `addActors()` method then creates a new `Table` object, which contains all appropriate UI elements. The `Table` object is added to an array, alongside other important variables for updating the docket background and the docket contents.
