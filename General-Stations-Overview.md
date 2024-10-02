@@ -6,7 +6,7 @@ The stations in the game are the components which the character can interact wit
 
 ## Types of Stations
 For now, we have 9 stations, but may add more as development continues
-### Bench
+### [Bench](https://github.com/UQcsse3200/2024-studio-3/wiki/Combining-Stations)
 ![left_corner_shadow](https://github.com/user-attachments/assets/af7f9c69-8944-4a23-917a-ba5bd7aa7185)
 ![shadow_bottom_top](https://github.com/user-attachments/assets/a11057a4-f551-42ae-bae1-bab537c94661)
 ![single](https://github.com/user-attachments/assets/2fe5fea9-f560-46ca-aa97-318f2cb10df1)
