@@ -26,6 +26,44 @@ currentTimeLeft = "24"
 
 
 # Usage
+The following statements will add a fresh docket on screen:
+
+`entity.getEvents().trigger("createOrder","recipeName");`
+
+Dockets can also be added by using triggers for specific recipe dockets
+``` Java
+ServiceLocator.getEntityService().getEvents().trigger("createAcaiDocket");
+ServiceLocator.getEntityService().getEvents().trigger("createSaladDocket");
+ServiceLocator.getEntityService().getEvents().trigger("createFruitSaladDocket");
+ServiceLocator.getEntityService().getEvents().trigger("createSteakDocket");
+ServiceLocator.getEntityService().getEvents().trigger("createBananaDocket");
+```
+
+**Examples of create docket usage:**
+
+receipe name is as per `core/assets/configs/recipe.json`
+
+``` Java
+// acaiBowl : 
+`entity.getEvents().trigger("createOrder","acaiBowl");`
+// steakMeal : 
+`entity.getEvents().trigger("createOrder","steakMeal");`
+// salad : 
+`entity.getEvents().trigger("createOrder","salad");`
+```
+
+For type safety, use `RecipeNameEnums` when passing the recipe name argument:
+
+``` Java
+// acaiBowl : 
+`entity.getEvents().trigger("createOrder", RecipeNameEnums.ACAI_BOWL.getRecipeName());`
+// steakMeal : 
+`entity.getEvents().trigger("createOrder", RecipeNameEnums.STEAK_MEAL.getRecipeName());`
+// salad : 
+`entity.getEvents().trigger("createOrder", RecipeNameEnums.SALAD.getRecipeName());`
+```
+
+Calling the events - as previously outlined - will create a fresh docket and automatically position it. The docket automatically handles updating its position when another docket is either removed from or added to the screen.
 
 
 ### Sequence Diagram 
