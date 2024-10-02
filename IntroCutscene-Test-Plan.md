@@ -1,5 +1,4 @@
 This test plan is used to test all cutscenes within the game system.
-### **Test Plan for `IntroCutscene` Component**
 
 **Test Environment:**  
 Framework: JUnit 4  
