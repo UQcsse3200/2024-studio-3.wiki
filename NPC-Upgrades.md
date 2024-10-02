@@ -57,10 +57,10 @@ This class provides factory methods for creating various types of NPCs in the ga
 - Once spawned, the penguin will move to its initial position and await player interaction.
 
 # **UML Diagram**
-
+<img width="753" alt="Screenshot 2024-10-03 at 8 30 10 AM" src="https://github.com/user-attachments/assets/fe89689e-8f12-4efb-aa14-23474d5e11f6">
 
 # **Sequential Diagram**
-
+<img width="777" alt="Screenshot 2024-10-03 at 8 30 36 AM" src="https://github.com/user-attachments/assets/14acc0ee-c6be-4873-b5ef-be0c145280c4">
 
 # **Conclusion**
 
