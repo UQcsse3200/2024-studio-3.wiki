@@ -116,7 +116,7 @@
   <summary>Upgrades</summary>
 
   * [NPC](NPC-Upgrades)
-  * [Upgrade Options] (Upgrades)
+  * [Upgrades](Upgrades)
 </details>
 
 <details>
