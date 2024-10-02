@@ -1,4 +1,4 @@
-These are the miscellaneous stations which don't fit under the other buckets.
+This wiki page is to explain miscellaneous stations which don't fit under the other buckets.
 
 # Fire Extinguisher Handler Component
 This is for team 3 to do themselves. 
@@ -21,6 +21,17 @@ When a food item is cooked, it a new static function is called in the GameArea c
 
 This function is called through an event listener with the key: "SpawnFlame". It will then spawn a flame at the current `staticX` and `staticY` position already set.
 
-# Bin Station Component
+# Station Bin Component
 
-This needs to be done, no documentation on how the bin work has been made yet. But for now, it essentially just removes the item currently held in the player inventory
+Removes the currently held item from the player inventory 
+[put video here when main is working I guess] 
+
+```
+    public void handleInteraction(InventoryComponent playerInventoryComponent, InventoryDisplay inventoryDisplay, String type) {
+        if (playerInventoryComponent.isFull()) {
+            ItemComponent item = playerInventoryComponent.getItemFirst();
+            playerInventoryComponent.removeAt(0);
+            inventoryDisplay.update();
+            disposeItem(item);
+        }
+```
