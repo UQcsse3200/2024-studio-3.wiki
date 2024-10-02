@@ -20,6 +20,7 @@ The InventoryDisplayHoverComponent is found in components/player. While this com
 (disclaimer: technically, the entity also requires a PhysicsComponent as that is how the position of the entity is determined, which is used to find where to place the item icons). 
 
 To add an InventoryDisplayHoverComponent, use the following:
+
 `entity.addComponent(new InventoryDisplayHoverComponent());`
 
 With this, any items stored in the InventoryComponent of the entity will be displayed as icons above the entity
@@ -35,9 +36,33 @@ You may also notice the red border shown on the topmost item icon. This is displ
 
 The mixing bench is currently the only station supporting this feature as it is the only station that can hold more than 1 item at a time. The mixing bench also has 'rotate' function which allows the player to press the 'k' key when near it to rotate the order of the items stored in its inventory (and thus changing the stack order). This will shift the order the items are displayed by the InventoryDisplayHoverComponent, rotating which item is at the top (i.e. is next to be taken out), allowing the player to take out any item in the mixing bench without having to take out any items placed after it first. This makes interacting with the mixing station quicker and smoother. 
 
-
 https://github.com/user-attachments/assets/72292580-0cf5-41aa-b786-a8cce1d022ff
 
 _Demo showing placing items into the mixing station and rotating them to change which item you want to take out next_
+
+# StationProgressDisplay
+
+The StationProgressDisplay is found in components/station. To use this component, add it to an entity that has a StationItemHandlerComponent (which is component used in station entities). Note that the entity MUST have a StationItemHandlerComponent, otherwise the StationProgressDisplay will not work.
+(disclaimer: like the InventoryDisplayHoverComponent, the entity also requires a PhysicsComponent to determine the position of the entity). 
+
+To add a StationItemHandlerComponent, use the following:
+`entity.addComponent(new StationProgressDisplay());`
+
+This component displays a progress bar indicating the chop/cook percentage of the item held in the station. The progress bar will only display if there is an item currently placed in the station inventory, and if the item has a ChopIngredientComponent or a CookIngredientComponent. The display will update as the chop/cook percentage of the item increases, which can be seen in the demo below.
+
+https://github.com/user-attachments/assets/4b1609af-03f6-46e1-a473-157a14a6e331
+
+_Demo showing progress bar advancing as ingredients on the chopping board are processed_ 
+
+As seen in the video, ingredients also save their chop/cook progress, so that if you take the ingredient out of the chopping board and place it back on to it, the progress bar will resume from the place it left off. Additionally, when the ingredient is fully processed (chop level reaches 100%), the progress bar disappears.
+
+## Burning ingredients
+
+For stations that can accept cookable ingredients (currently just the stove), these ingredients have a cook level that exceeds 100%, indicating the item is burning. Once the ingredient reaches a certain cook level threshold above 100%, it becomes burnt.
+The behaviour of the progress display for such ingredients differs slightly from choppable ingredients. Once the cook level exceeds 100%, the progress bar will not disappear, and will stay at 100% as the cook level continues to increase. Only once the ingredient is burnt will the progress bar then disappear. 
+In a later sprint, a different visual indicator may be added to more clearly show to the player that an item is burning. Some ideas include making the bar turn red as its burning, and possibly making it blink, faster and faster as the item becomes closer and closer to becoming burnt.
+
+
+
 
 
