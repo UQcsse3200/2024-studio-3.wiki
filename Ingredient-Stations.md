@@ -22,17 +22,22 @@ Meat: ![fridge_meat](https://github.com/user-attachments/assets/8ed8d44e-4e11-4e
 
 These are the base ingredients for the recipes, and the recipes can be seen below: 
 
-Salad - cut up tomato, cucumber & lettuce ![salad](https://github.com/user-attachments/assets/14a08ae2-36f2-42f6-b36c-6931a75812d2)
+Salad - cut up tomato, cucumber & lettuce
+<img src="https://github.com/user-attachments/assets/14a08ae2-36f2-42f6-b36c-6931a75812d2" alt="fruit_salad" width="75" height="50">
 
-SteakMeal - cut up tomato and cucumber in oven & cooked beef from frying pan ![steak_meal](https://github.com/user-attachments/assets/cd8eca4c-1238-4777-a396-ef1d12dfb2fa)
+SteakMeal - cut up tomato and cucumber in oven & cooked beef from frying pan 
+<img src="https://github.com/user-attachments/assets/cd8eca4c-1238-4777-a396-ef1d12dfb2fa" alt="fruit_salad" width="75" height="50">
 
-BananaSplit - cut up banana, strawberry and chocolate ![banana_split](https://github.com/user-attachments/assets/c7b04e58-c97d-42dd-9e27-df2d8fe40347)
 
-AcaiBowl - cut acai and banana ![acai_bowl](https://github.com/user-attachments/assets/2aa06f23-79be-4fdf-98a8-8536e8c9506f)
+BananaSplit - cut up banana, strawberry and chocolate
+<img src="https://github.com/user-attachments/assets/c7b04e58-c97d-42dd-9e27-df2d8fe40347" alt="fruit_salad" width="75" height="50">
 
+AcaiBowl - cut acai and banana 
+<img src="https://github.com/user-attachments/assets/2aa06f23-79be-4fdf-98a8-8536e8c9506f" alt="fruit_salad" width="75" height="50">
 
 FruitSalad - cut up banana and strawberry 
 <img src="https://github.com/user-attachments/assets/1693cd81-daf7-4bbc-8ddf-3d5dad409569" alt="fruit_salad" width="75" height="50">
 
 
-And if an invalid recipe is created, an invalid meal is created ![incorrect_meal](https://github.com/user-attachments/assets/facf6ad6-75e3-4f3e-96bc-5df5c74bc8fc)
+And if an invalid recipe is created, an invalid meal is created 
+<img src="https://github.com/user-attachments/assets/facf6ad6-75e3-4f3e-96bc-5df5c74bc8fc" alt="fruit_salad" width="75" height="50">
