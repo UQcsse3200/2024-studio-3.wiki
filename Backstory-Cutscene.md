@@ -7,7 +7,16 @@ The backstory cutscene introduces the world of the player, a former Michelin-sta
 ### **UML**
 
 The UML diagram outlines the relationships between BackstoryCutscene, Cutscene, and other core components such as Scene and ResourceService. The BackstoryCutscene inherits the core logic for managing transitions, asset loading, and entity handling from Cutscene. 
-uml diagram here
+
+BackstoryCutscene UML:
+
+<img width="564" alt="BackstoryCutsceneUML2" src="https://github.com/user-attachments/assets/1792328e-dde9-458b-8d6a-44174420e85c">
+
+BackstoryCutsceneDisplay UML:
+
+<img width="586" alt="BackstoryCutsceneDisplayUML" src="https://github.com/user-attachments/assets/addac2cd-3787-4c0b-b6f7-560a0258fb5a">
+
+
 
 ### **Sequence Diagram**
 
