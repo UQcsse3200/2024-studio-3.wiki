@@ -15,3 +15,29 @@ These two display elements allow the full functionality of stations to be visual
 Further details on how these components work and how to use them are detailed below
 
 # InventoryDisplayHoverComponent
+
+The InventoryDisplayHoverComponent is found in components/player. While this component is mainly used to display station inventories, it is designed so that it can be added to any entity, as long as that entity also has an [InventoryComponent](../wiki/Inventory-System). Note that the entity MUST have an InventoryComponent, otherwise the InventoryDisplayHoverComponent will not work.
+(disclaimer: technically, the entity also requires a PhysicsComponent as that is how the position of the entity is determined, which is used to find where to place the item icons). 
+
+To add an InventoryDisplayHoverComponent, use the following:
+`entity.addComponent(new InventoryDisplayHoverComponent());`
+
+With this, any items stored in the InventoryComponent of the entity will be displayed as icons above the entity
+
+## Multiple items
+If there are multiple items stored in entity's inventory, the item icons will be stacked on top of each other, as shown below:
+
+![image](https://github.com/user-attachments/assets/7cb9c41f-3502-4e72-91d1-c8f8f1e266e1)
+
+_The mixing bench is holding 3 items, which are displayed stacking on top of each other, with the last item placed onto the station being on top_
+
+You may also notice the red border shown on the topmost item icon. This is displayed when there is more than 1 item displayed, highlighting the last item placed into the inventory. This is primarily used to indicate which item will be retrieved next when taking an item out of the station. Since station inventories use a stack-like structure, the next item to take out will be the last item put in (LIFO/FILO). 
+
+The mixing bench is currently the only station supporting this feature as it is the only station that can hold more than 1 item at a time. The mixing bench also has 'rotate' function which allows the player to press the 'k' key when near it to rotate the order of the items stored in its inventory (and thus changing the stack order). This will shift the order the items are displayed by the InventoryDisplayHoverComponent, rotating which item is at the top (i.e. is next to be taken out), allowing the player to take out any item in the mixing bench without having to take out any items placed after it first. This makes interacting with the mixing station quicker and smoother. 
+
+
+https://github.com/user-attachments/assets/72292580-0cf5-41aa-b786-a8cce1d022ff
+
+_Demo showing placing items into the mixing station and rotating them to change which item you want to take out next_
+
+
