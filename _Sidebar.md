@@ -155,7 +155,7 @@
 </details>
 
 <details>
-  <summary>Ordering System</summary>
+  <summary>Backstory Cutscenes</summary>
 
   * [Backstory Cutscenes](Backstory-Cutscenes)
   * [BackstoryCutscene Test Plan](BackstoryCutscene-Test-Plan)
