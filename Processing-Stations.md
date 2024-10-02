@@ -1,4 +1,4 @@
-Processing stations are where a single item is put in to be processed. For example the servery station, the oven and stove, and the cutting board. 
+Processing stations are where a single item is put in to be processed. For example the servery station, the oven and stove, and the cutting board. Further information on descriptions of each system can be seen here, while a more indepth walkthrough explanation and showcase can be seen [in the Station Inventory and Visualisation wiki page](https://github.com/UQcsse3200/2024-studio-3/wiki/Station-Inventory-and-Visualisation)
 
 # Station Chopping Component
 StationChoppingComponent allows for an item within a station to be chopped and the item itself updated to reflect this state. If an item is within a station that supports chopping like the cutting board and blender, then the methods `chopIngredient()` and `stopChoppingIngredient()` will be used when an item is placed in a station or taken out of a station. The structure of this component is quite basic and doesn't act as a brain at all and is simply called through event triggers within that station itself specifically the StationItemHandlerComponent.
