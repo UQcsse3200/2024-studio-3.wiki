@@ -2,17 +2,17 @@ This wiki page is to explain miscellaneous stations which don't fit under the ot
 
 # Fire Extinguisher Handler Component
 
-The sprites used in the fire extinguisher were taken from:
-[Fire Extinguisher Inspiration] (https://www.vecteezy.com/vector-art/21847718-fire-extinguisher-in-pixel-art-style)
-[Flame Animation Inspiration](https://depositphotos.com/vector/pixel-art-style-fire-animation-isolated-vector-illustration-set-117684866.html)
-
-Each of these assets were resized and redrawn but heavily inspired by the initial sprites.
-
 The component allows for the player to interact with the station and if the player does not have a fire extinguisher, then they receive one, and if they already have one, then they hand it back. They interact with this station when they come in interaction range and this station is the closest to the player according to the interaction sensor.
 
 <p align="center">
     <img src="https://github.com/user-attachments/assets/8b3c7ce3-c876-4d1c-ae35-72aebce700f8" alt="UML class (1)" width="600"/>
 </p>
+
+The sprites used in the fire extinguisher were taken from:
+[Fire Extinguisher Inspiration] (https://www.vecteezy.com/vector-art/21847718-fire-extinguisher-in-pixel-art-style)
+[Flame Animation Inspiration](https://depositphotos.com/vector/pixel-art-style-fire-animation-isolated-vector-illustration-set-117684866.html)
+
+Each of these assets were resized and redrawn but heavily inspired by the initial sprites.
 
 The sprite is below:
 
