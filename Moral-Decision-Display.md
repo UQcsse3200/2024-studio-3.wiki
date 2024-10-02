@@ -39,9 +39,22 @@ For each moral decision (total 4), a different screen is created for each one. T
 - `draw(SpriteBatch batch)`: Placeholder for rendering, with drawing handled by the stage.
 - `setStage(Stage stage)`: Placeholder method for integrating the UI with the stage.
 
-#
+# MoralDayOne
+![moneylaunder copy](https://github.com/user-attachments/assets/d33962c5-4ab1-4bf4-a58a-6c843bcbd8b5)
 
-![Screenshot 2024-09-11 at 9 57 09 pm](https://github.com/user-attachments/assets/68512ead-914c-4f3a-90d4-c6e433572810)
+
+# MoralDayTwo
+![gamblingnight copy](https://github.com/user-attachments/assets/afafd346-7acb-4033-9d0a-8362bd22fc5a)
+
+
+# MoralDayThree
+![wanted copy](https://github.com/user-attachments/assets/85e95819-7f41-45d7-b8aa-eda2903d3b56)
+
+
+
+# MoralDayFour
+![drugs copy](https://github.com/user-attachments/assets/bf02a403-9706-4711-ae46-67f0e3009187)
+
 
 
 # **UML**
