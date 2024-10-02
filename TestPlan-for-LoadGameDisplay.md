@@ -30,6 +30,7 @@ Steps:
 2. Instantiate the LoadGameDisplay component.
 3. Call create() method.
 4. Check if the saves are displayed in the savesTable in a neat organized way.
+
 Expected Result:
 
 The number of save slots in the UI matches the number of save files.
@@ -43,6 +44,7 @@ Steps:
 2. Instantiate the LoadGameDisplay component and call create().
 3. Simulate a click on a save slot.
 4. Verify that the correct save file name (e.g., save1.json) is passed to the "start" event.
+
 Expected Result:
 
 The "start" event is triggered with the correct save file name.
@@ -55,6 +57,7 @@ Steps:
 2. Instantiate the LoadGameDisplay component and call create().
 3. Simulate a click on the back button.
 4. Verify that the "exit" event is triggered.
+
 Expected Result:
 
 The "exit" event is triggered when the back button is clicked.
