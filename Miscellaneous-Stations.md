@@ -1,4 +1,4 @@
-This wiki page is to explain miscellaneous stations which don't fit under the other buckets.
+This wiki page is to explain miscellaneous stations which don't fit under combining, ingredients or processing station wiki pages.
 
 # Fire Extinguisher Handler Component
 
