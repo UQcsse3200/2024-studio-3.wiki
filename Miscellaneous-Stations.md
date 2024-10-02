@@ -8,7 +8,6 @@ The sprites used in the fire extinguisher were taken from:
 
 Each of these assets were resized and redrawn but heavily inspired by the initial sprites.
 
-## Fire Extinguisher Station
 The component allows for the player to interact with the station and if the player does not have a fire extinguisher, then they receive one, and if they already have one, then they hand it back. They interact with this station when they come in interaction range and this station is the closest to the player according to the interaction sensor.
 
 <p align="center">
