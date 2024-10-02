@@ -22,3 +22,11 @@ currentOrderNumber = "1"
 currentMeal = "acaiBowl" 
 
 currentTimeLeft = "24" 
+
+
+
+# Usage
+
+
+### Sequence Diagram 
+![MainGameActions_onCreateOrder](https://github.com/user-attachments/assets/681658e0-5ff2-45a1-9487-95965db45b67)
