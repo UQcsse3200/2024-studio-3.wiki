@@ -31,9 +31,7 @@ Steps:
 3. Call create() method.
 4. Check if the saves are displayed in the savesTable in a neat organized way.
 
-Expected Result:
-
-The number of save slots in the UI matches the number of save files.
+Expected Result:The number of save slots in the UI matches the number of save files.
 Each save slot displays the correct file name without the .json extension.
 ### 3. Handle Save Selection
 Objective: Ensure that clicking a save slot triggers the correct event with the save file name.
@@ -45,9 +43,7 @@ Steps:
 3. Simulate a click on a save slot.
 4. Verify that the correct save file name (e.g., save1.json) is passed to the "start" event.
 
-Expected Result:
-
-The "start" event is triggered with the correct save file name.
+Expected Result: The "start" event is triggered with the correct save file name.
 ### 4. Handle Back Button Click
 Objective: Ensure that the back button triggers the correct event to exit the menu.
 
@@ -58,9 +54,7 @@ Steps:
 3. Simulate a click on the back button.
 4. Verify that the "exit" event is triggered.
 
-Expected Result:
-
-The "exit" event is triggered when the back button is clicked.
+Expected Result: The "exit" event is triggered when the back button is clicked.
 ### 5. Test with No Saves Present
 Objective: Verify the behavior when no save files are present.
 
@@ -70,6 +64,4 @@ Steps:
 2. Instantiate the LoadGameDisplay component.
 3. Call create().
 
-Expected Result:
-
-The savesTable is empty or shows a placeholder message (if implemented) indicating no saves are available.
+Expected Result: The savesTable is empty or shows a placeholder message (if implemented) indicating no saves are available.
