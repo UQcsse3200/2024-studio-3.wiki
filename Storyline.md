@@ -101,8 +101,14 @@ If the player fails to meet the rental requirements, they will be shown their gr
 (He walks away, leaving you in the rundown restaurant.)
 
 ## Day 2: Newspaper Rush
-### Mafia Boss:
-“So, the whole animal kingdom knows about you now. They’re calling it a reverse zoo. Ha! Everyone's coming to see the circus—your circus. You better keep up, human, or you won’t make it through the day.”
+### Reporter:
+“Good morning! Surprise, surprise! I hope you're ready. The whole animal kingdom has heard about your reverse zoo of a restaurant. A human running a restaurant? Its the story of the century.”
+
+### You:
+“A... reverse Zoo? Im sorry, what?”
+
+### Reporter:
+"Thats right! Animals from all over are dying to see what this circus act of a restaurant is all about. You will be seeing some familiar faces, and some exotic ones too. They are all very curious. Dont be surprised if you see a few more animals than your first day
 
 ## Day 3: Health Inspector's Test
 ### Mafia Boss:
