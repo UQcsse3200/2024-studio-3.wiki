@@ -30,6 +30,6 @@ BananaSplit - cut up banana, strawberry and chocolate ![banana_split](https://gi
 
 AcaiBowl - cut acai and banana ![acai_bowl](https://github.com/user-attachments/assets/2aa06f23-79be-4fdf-98a8-8536e8c9506f)
 
-FruitSalad - cut up banana and strawberry ![fruit_salad](https://github.com/user-attachments/assets/1693cd81-daf7-4bbc-8ddf-3d5dad409569)
+FruitSalad - cut up banana and strawberry ![fruit_salad](https://github.com/user-attachments/assets/1693cd81-daf7-4bbc-8ddf-3d5dad409569 | width=250 height=250)
 
 And if an invalid recipe is created, an invalid meal is created ![incorrect_meal](https://github.com/user-attachments/assets/facf6ad6-75e3-4f3e-96bc-5df5c74bc8fc)
