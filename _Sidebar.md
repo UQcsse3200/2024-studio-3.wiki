@@ -155,9 +155,10 @@
 </details>
 
 <details>
-  <summary>Backstory Cutscene</summary>
-  * [Backstory Cutscene](Backstory-Cutscene)
+  <summary>Ordering System</summary>
 
+  * [Backstory Cutscenes](Backstory-Cutscenes)
+  * [BackstoryCutscene Test Plan](BackstoryCutscene-Test-Plan)
 </details>
 
 
