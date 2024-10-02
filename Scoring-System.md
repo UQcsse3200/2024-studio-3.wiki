@@ -17,7 +17,9 @@ The display for the scoring system uses HoverBoxComponent which tracks the custo
 
 ![image](https://github.com/user-attachments/assets/bdf7acb5-9f62-4fb4-9e12-a3d6d1ebe675)
 
-After the player creates a meal and serves it to the customer, the HoverBoxComponent is updated, and the meal image is replaced with a face type (ranging from Angry, Frown, Neutral, Smiling, Happy) to display their satisfaction level with the meal that they received. In the image below, a Happy Face is shown after the player submits the correct meal to the NPC.
+After the player creates a meal and serves it to the customer, the HoverBoxComponent is updated, and the meal image is replaced with a face type (ranging from Angry, Frown, Neutral, Smiling, Happy) to display their satisfaction level with the meal that they received. 
+
+In the image below, a Happy Face is shown after the player submits the correct meal to the NPC.
 
 ![image](https://github.com/user-attachments/assets/bc96cf8b-deae-45e7-b5ee-d329f2c69334)
 
