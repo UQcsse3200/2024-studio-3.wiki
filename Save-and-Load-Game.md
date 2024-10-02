@@ -3,3 +3,5 @@
 The game can be saved from the game at any time through the pause menu which will open by pressing 'o'. The save button will become available to be able to save said data (See the photo below)
 ## Load
 The game can be loaded from the main menu currently and will eventually be able to be loaded from the pause menu. When opening the load menu, you will be able to see that the saves appear in a table format with two each row with information under each save. 
+# Designs Choices
+The design of the load/game system is centralized the SaveLoadService which is used with its primary method save() and load() in conjunction with a GameState objects to keep track of the needed saved information which is the day, money and morality and modification time. These functions are called either by the pause menu (pause) or through the forestGameArea where the load method is called and if the file set exist, then the save file exist and the system should read from it. For now, the game files are simple called by the time they were created for simplicity. 
