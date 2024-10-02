@@ -23,6 +23,29 @@ In the image below, a Happy Face is shown after the player submits the correct m
 
 ![image](https://github.com/user-attachments/assets/bc96cf8b-deae-45e7-b5ee-d329f2c69334)
 
+# scoreMeal() Method
+The scoreMeal() method, which can be found in StationServingComponent.java, is responsible for calling compareLists() method from ScoreSystem to generate a score, determining the face type to be shown based on the score, and updating the HoverBoxComponent to display the face after the player serves their meal. It is also responsible for incrementing the gold amount the player has, which will be discussed in more detail below.
+
+# Gold Incrementing Logic
+The gold amount is updated according to the satisfaction level of the customer and the actual price of the meal that the customer ordered. 
+
+For example, if the player starts with 50 gold, and they serve a customer who ordered a fruitSalad, and the customer is showing a Happy Face, the new gold amount would be (50 (initial gold amount) + 20 (fruitSalad price) + 10 (customer tip) = 80 gold). 
+
+On the other hand, if the player starts with 100 gold, and they serve a customer who ordered a steakMeal, and the customer is showing an Angry Face, the new gold amount would be (100 (initial gold amount) + 40 (steakMeal price) - 10 (customer underpaying) = 130 gold).
+
+The tip/underpay amount is dependent on the face shown:
+
+Angry Face = -10 gold
+
+Frown Face = -5 gold
+
+Neutral Face = 0 gold
+
+Smiling Face = +5 gold
+
+Happy Face = +10 gold
+
+These values can be manually updated or programmed to reflect the game difficulty as the player progresses. The gold incrementation is done through the scoreMeal() method, which also updates the player UI to reflect the updated gold amount.
 
 # Scoring System UML Class Diagram
 ![image](https://github.com/user-attachments/assets/fefa17a6-2780-4ccb-90ed-755d565efc56)
