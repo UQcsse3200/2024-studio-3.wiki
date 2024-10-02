@@ -87,3 +87,6 @@ if (imagePaths.length != imagePositions.length) {
 
 ## Summary:
 The `Scene` class is a modular building block that defines individual scenes within a cutscene. It provides methods to manage visual elements, text, and scene timing, and ensures smooth transitions between scenes. The class is designed to be flexible, allowing for various configurations of background images, animations, and static images, while also managing dialogue text and scene durations.
+
+# Testing:
+[Scene Test Plan](../wiki/Scene-Test-Plan)
