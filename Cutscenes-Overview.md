@@ -14,10 +14,10 @@ The possible cutscene commands are as follows:
 `cutscene day2`
 
 # Cutscene.java
-The `Cutscene` component is an abstract class that serves as the foundation for implementing specific cutscenes in the game. It outlines common functionality such as loading assets, transitioning between scenes, managing the entities displayed during a scene, and triggering events when the cutscene ends. Each cutscene, such as the `Day2Cutscene`, will extend the Cutscene class and provide specific scene data, images, animations, and other custom logic.
+The `Cutscene` component is an abstract class that serves as the foundation for implementing specific cutscenes in the game. It outlines common functionality such as loading assets, transitioning between [scenes](../wiki/Scene), managing the entities displayed during a [scene](../wiki/Scene), and triggering events when the cutscene ends. Each cutscene, such as the `Day2Cutscene`, will extend the Cutscene class and provide specific scene data, images, animations, and other custom logic.
 
 ## Key Responsibilities:
-1. **Scene Management**: The Cutscene class maintains a list of scenes (List<Scene> scenes) and manages the transition between these scenes. Each scene contains specific images, animations, and text to display during that scene. The class tracks the current scene using the currentSceneIndex and transitions to the next one when the current scene's duration ends.
+1. **[Scene](../wiki/Scene) Management**: The Cutscene class maintains a list of scenes (List<Scene> scenes) and manages the transition between these scenes. Each scene contains specific images, animations, and text to display during that scene. The class tracks the current scene using the currentSceneIndex and transitions to the next one when the current scene's duration ends.
 
 2. **Entity Management**: The entities list holds all the Entity objects (such as backgrounds, characters, and animations) that are displayed during a scene. The createEntitiesForScene() method is responsible for creating and adding entities to the scene. Once a scene ends, the disposeEntities() method is called to remove and clean up the entities before loading the next scene.
 
@@ -25,7 +25,7 @@ The `Cutscene` component is an abstract class that serves as the foundation for 
 
 4. **Asset Loading and Unloading**: The loadAssetsForScene() and unloadAssets() methods handle loading and unloading of textures, animations, and other resources for each scene. This ensures that only the necessary assets are in memory during the cutscene.
 
-5. **Scene Transitioning**: The update() method checks if the current scene has finished based on its duration. If the scene's time has elapsed, it triggers a transition to the next scene by calling nextCutscene(). If there are no more scenes, it triggers the "cutsceneEnded" event, signaling that the cutscene is complete.
+5. **[Scene](../wiki/Scene) Transitioning**: The update() method checks if the current scene has finished based on its duration. If the scene's time has elapsed, it triggers a transition to the next scene by calling nextCutscene(). If there are no more scenes, it triggers the "cutsceneEnded" event, signaling that the cutscene is complete.
 
 ## Abstract Methods:
 Each subclass (such as Day2Cutscene) is required to implement the following methods:
