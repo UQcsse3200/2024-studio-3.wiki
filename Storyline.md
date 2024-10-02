@@ -1,4 +1,5 @@
 # Characters:
+All artwork designed by Caleb Murphy
 ## Rhino / Mob Boss
 
 ![Rhino Mob Boss](https://github.com/UQcsse3200/2024-studio-3/blob/main/source/core/assets/images/Cutscenes/Character%20Artwork/rhino_sprite.png)
@@ -17,6 +18,15 @@
 
 ## Monkey Bandit
 ![Monkey Bandit](https://github.com/UQcsse3200/2024-studio-3/blob/main/source/core/assets/images/Cutscenes/Character%20Artwork/monkey_sprite.png)
+
+# Reporter
+![Reporter Fox](https://github.com/UQcsse3200/2024-studio-3/blob/main/source/core/assets/images/Cutscenes/Character%20Artwork/reporter_sprite.png)
+
+# Chef Back to Cam
+![Back to Cam Chef](https://github.com/UQcsse3200/2024-studio-3/blob/main/source/core/assets/images/Cutscenes/Character%20Artwork/player_sprite_back_turned.png)
+
+# Exclamation Mark - Taken from [here](https://www.dreamstime.com/pixel-bit-exclamation-mark-punctuation-vector-illustration-pixelated-special-symbol-pixel-bit-exclamation-mark-punctuation-image281124218)
+![Exclamation Mark](https://github.com/UQcsse3200/2024-studio-3/blob/main/source/core/assets/images/Cutscenes/ExclamationMark.png)
 
 
 # Introduction / Day 1
