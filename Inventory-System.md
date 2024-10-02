@@ -34,7 +34,7 @@ The above methods will throw errors if illegal or out of range inputs are provid
 # Player Inventory Component
 The player uses an InventoryComponent to keep track of the item/s held. Currently, the studio seems to be divided on how many item slots the player's inventory should. The initial plan was to have 2 slots - one for each hand. However, some teams have said they prefer just having a single slot, similar to Overcooked, which is what many of the gameplay mechanics are based off of. Currently, the player inventory is implemented to have just 1 slot. Regardless of what is chosen, the InventoryComponent can handle both options since it was designed to be a flexible size. It also supports increasing the capacity of the inventory if the studio decides to allow upgrading the inventory size.
 
-## Displaying the Inventory
+## Displaying the player inventory
 
 **UPDATE: InventoryDisplay is not longer intended to be used as a general component (it now should only be used for the player inventory). For a general inventory display component usable other entities, see [InventoryDisplayHoverComponent](../wiki/Station-Inventory-and-Visualisation/#InventoryDisplayHoverComponent).**
 
@@ -53,7 +53,7 @@ Once both an InventoryDisplay and InventoryComponent are added to an Entity, you
 ~Currently, all displays will be on the bottom left corner of the screen, but in the future, functionality will be added to be able to change where the display is shown, as well as hide and show the display (i.e. for inventories that should only appear when certain interactions occur).~ 
 **UPDATE: This functionality has been scrapped as the InventoryDisplay is not longer intended to be used as a general component (it now should only be used for the player inventory). For a general inventory display component usable other entities, see [InventoryDisplayHoverComponent](../wiki/Station-Inventory-and-Visualisation/#InventoryDisplayHoverComponent).**
 
-## Display Station Inventories
+# Displaying Station Inventories
 Station inventories (and other entities with an InventoryComponent) have their inventories displayed differently. See [Station Inventory and Visualisation](../wiki/Station-Inventory-and-Visualisation)
 
 # UML Class Diagram
