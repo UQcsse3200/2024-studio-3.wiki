@@ -11,6 +11,13 @@
 
 ![Mafia Henchman](https://github.com/UQcsse3200/2024-studio-3/blob/main/source/core/assets/images/Cutscenes/Character%20Artwork/tiger_sprite.png)
 
+## Health Inspector
+![Health Inspector](https://github.com/UQcsse3200/2024-studio-3/blob/main/source/core/assets/images/Cutscenes/Character%20Artwork/panda_sprite.png)
+
+
+## Monkey Bandit
+![Monkey Bandit](https://github.com/UQcsse3200/2024-studio-3/blob/main/source/core/assets/images/Cutscenes/Character%20Artwork/monkey_sprite.png)
+
 # Introduction / Day 1
 You are the last human on earth who hasn't been killed by the Mafia. They do not believe human have a place in this world, but he is feeling generous today. He asked what a simple human has to offer that would help the animals in their new empire. You, having only ever been an aspiring chef, lie and say you are the best chef in the world. 
 Skeptical, the rhino mob boss considers your offer, and decided to give you a proposition:
