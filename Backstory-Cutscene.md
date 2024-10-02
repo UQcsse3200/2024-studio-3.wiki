@@ -41,11 +41,11 @@ Below is a rough storyboard that helped guide the creation of the backstory cuts
 
 ## **Usage Summary**
 
-The `BackstoryCutscene` class defines the sequence of scenes that present Marcus' backstory, using inherited methods from `Cutscene` to handle transitions and asset management. Each scene is set up with a background image and text that progress the narrative.
+The `BackstoryCutscene` class defines the sequence of scenes that present player' backstory, using inherited methods from `Cutscene` to handle transitions and asset management. Each scene is set up with a background image and text that progress the narrative.
 
 ### Scene Setup
 
-The `setupScenes()` method defines the specific scenes for Marcus' backstory, loading them in sequence and providing visual and textual elements to guide the player through the narrative:
+The `setupScenes()` method defines the specific scenes for player's backstory, loading them in sequence and providing visual and textual elements to guide the player through the narrative:
 
 ```java
 java
@@ -80,18 +80,18 @@ protected void setupScenes() {
 
 Each scene progresses through:
 
-- **Background Image**: Visualizes the setting of Marcus’ past.
-- **Text**: Provides narrative context, describing Marcus’ rise to fame and his view of animals as resources.
+- **Background Image**: Visualises the setting of player's past.
+- **Text**: Provides narrative context, describing player’s rise to fame and his view of animals as resources.
 - **Duration**: Sets the time each scene remains on screen before transitioning.
 
 ### Scene Transitions
 
-The `advanceCutsceneStep()` method inherited from `Cutscene` handles transitions between these scenes, ensuring a smooth progression through Marcus’ story based on time or player input.
+The `advanceCutsceneStep()` method inherited from `Cutscene` handles transitions between these scenes, ensuring a smooth progression through player’s story based on time or player input.
 
 
 ## **Description**
 
-The `BackstoryCutscene` class builds on the `Cutscene` class to create a structured, engaging backstory experience for players. By extending `Cutscene`, the backstory cutscene gains core functionality for managing scene transitions, loading and unloading assets, and creating or disposing of entities. This allows the `BackstoryCutscene` class to focus on the specific content and narrative for Marcus' journey.
+The `BackstoryCutscene` class builds on the `Cutscene` class to create a structured, engaging backstory experience for players. By extending `Cutscene`, the backstory cutscene gains core functionality for managing scene transitions, loading and unloading assets, and creating or disposing of entities. This allows the `BackstoryCutscene` class to focus on the specific content and narrative for player's journey.
 
 ### Key Methods from `Cutscene` (Inherited by `BackstoryCutscene`)
 
