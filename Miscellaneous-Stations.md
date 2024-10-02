@@ -132,7 +132,11 @@ This function is called through an event listener with the key: "SpawnFlame". It
 # Station Bin Component
 
 Removes the currently held item from the player inventory 
+
 [put video here when main is working I guess] 
+
+![image](https://github.com/user-attachments/assets/c5c5343e-42e9-4614-85dc-f5532a3a02c4)
+
 
 ```
     public void handleInteraction(InventoryComponent playerInventoryComponent, InventoryDisplay inventoryDisplay, String type) {
