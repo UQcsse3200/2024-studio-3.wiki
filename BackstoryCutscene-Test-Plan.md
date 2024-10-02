@@ -11,15 +11,15 @@
 
 ### **Test Cases**
 
-### **1. Initialization Test**
+### **1. Initialisation Test**
 
-- **Purpose:** Verify that `BackstoryCutscene` is properly initialized with the necessary services and entity setup.
+- **Purpose:** Verify that `BackstoryCutscene` is properly initialised with the necessary services and entity setup.
 - **Setup:**
     - Mock `ResourceService`, `GameTime`, `Entity`, and other dependencies.
     - Register necessary services in the `ServiceLocator`.
-    - Initialize `BackstoryCutscene` and set the mock entity.
+    - Initialise `BackstoryCutscene` and set the mock entity.
 - **Expected Outcome:**
-    - `BackstoryCutscene` is initialized without errors.
+    - `BackstoryCutscene` is initialised without errors.
     - The mock services are correctly set up in the `ServiceLocator`.
     - The `Entity` is correctly attached to the cutscene.
 
