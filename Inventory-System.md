@@ -36,7 +36,7 @@ The player uses an InventoryComponent to keep track of the item/s held. Currentl
 
 ## Displaying the Inventory
 
-** UDPATE: InventoryDisplay is not longer intended to be used as a general component (it now should only be used for the player inventory). For a general inventory display component usable other entities, see [InventoryDisplayHoverComponent](../wiki/Station-Inventory-and-Visualisation/#InventoryDisplayHoverComponent).**
+**UPDATE: InventoryDisplay is not longer intended to be used as a general component (it now should only be used for the player inventory). For a general inventory display component usable other entities, see [InventoryDisplayHoverComponent](../wiki/Station-Inventory-and-Visualisation/#InventoryDisplayHoverComponent).**
 
 In order to display the slots of an inventory and the items being held, an InventoryDisplay component is used, which extends UIComponent. The InventoryDisplay component can be added to any Entity that also has an InventoryComponent, allowing the inventory to be displayed to the user. **UPDATE: However, for this game, it is just used to display the player's inventory**, using the following code in the PlayerFactory.java file:
 
