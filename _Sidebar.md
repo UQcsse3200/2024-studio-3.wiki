@@ -153,6 +153,11 @@
   * [Backstory Cutscene](Backstory-Cutscene)
 </details>
 
+<details>
+  <summary>Upgrades</summary>
+  * [NPC] (NPC Upgrades)
+</details>
+
 
 
 
