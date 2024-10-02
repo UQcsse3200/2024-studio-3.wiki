@@ -18,9 +18,3 @@ Tomato: ![basket_tomato](https://github.com/user-attachments/assets/1b9136fd-701
 Chocolate: ![fridge_choc](https://github.com/user-attachments/assets/85299ce0-58e0-4d07-96b9-b58d44063ccf)
 
 Meat: ![fridge_meat](https://github.com/user-attachments/assets/8ed8d44e-4e11-4e74-b73d-0c9773a432a7)
-
-
-
-These stations are the ones which serve ingredients to the user, aka the produce baskets and fridge 
-
-?
