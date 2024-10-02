@@ -4,13 +4,16 @@ Processing stations are where a single item is put in to be processed. For examp
 StationChoppingComponent allows for an item within a station to be chopped and the item itself updated to reflect this state. If an item is within a station that supports chopping like the cutting board and blender, then the methods `chopIngredient()` and `stopChoppingIngredient()` will be used when an item is placed in a station or taken out of a station. The structure of this component is quite basic and doesn't act as a brain at all and is simply called through event triggers within that station itself specifically the StationItemHandlerComponent.
 
 **List of ingredients which can be chopped:**
+
 all fresh produce (lettuce, bananana, strawberry, acai, cucumber, tomato)
+
 chocolate
 
 # Station Cooking Component
 StationCookingComponent is highly similar to StationChoppingComponent in that it updates items, however, it is specifically for stations which can cook items like the stove and the oven. Again, this component has 2 methods, `cookIngredient()` and `stopCookingIngredient()`, these are again called from within the StationItemHandlerComponent and called by triggers. Again, the structure of this component is intended to be basic, and simply acts upon what the item handler calls.
 
 **List of ingredients which can be cooked:**
+
 Steak
 
 # Station Submission Component
