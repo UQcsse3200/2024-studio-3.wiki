@@ -1,1 +1,0 @@
-This is where the cutscene day 2 will go.
