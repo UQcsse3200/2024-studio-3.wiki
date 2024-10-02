@@ -42,9 +42,23 @@ Method
 
 
 # **UML**
-UML diagram of MoralDecisionDisplay
+UML diagram of MoralDayOne
+
+<img width="158" alt="Screenshot 2024-10-02 at 10 33 07 pm" src="https://github.com/user-attachments/assets/15b9d0f9-2b74-45f2-a36f-8cff062caaec">
 
 
-<img width="255" alt="Screenshot 2024-09-11 at 9 52 16 pm" src="https://github.com/user-attachments/assets/ebd8f59b-09d1-4817-9d76-dfc9bbd08fce">
+UML diagram of MoralDayTwo (follows same structure of MoralDayOne)
+
+<img width="98" alt="Screenshot 2024-10-02 at 10 33 53 pm" src="https://github.com/user-attachments/assets/7119cb76-f7b7-4723-8d9b-01a8b3c4cff1">
+
+UML diagram of MoralDayThree (follows same structure of MoralDayOne)
+
+<img width="149" alt="Screenshot 2024-10-02 at 10 34 16 pm" src="https://github.com/user-attachments/assets/a0c60edd-0b4e-4954-853a-230d0880219a">
+
+UML diagram of MoralDayFour (follows same structure of MoralDayOne)
+
+<img width="159" alt="Screenshot 2024-10-02 at 10 34 38 pm" src="https://github.com/user-attachments/assets/402b840d-dcc0-4db5-b963-0935531b0301">
+
+
 
 
