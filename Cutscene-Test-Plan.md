@@ -1,6 +1,6 @@
 # Test Environment
 * **Framework:** JUnit 4
-* _Objects Used: Cutscene, ResourceService (mocked), GameTime (mocked), Entity (mocked), EventHandler (mocked), Scene (mocked)
+* Objects Used: Cutscene, ResourceService (mocked), GameTime (mocked), Entity (mocked), EventHandler (mocked), Scene (mocked)
 
 # Test Cases - Testing SensorComponent Methods
 1. Cutscene Initialisation - The purpose is to verify that the Cutscene is properly initialised with necessary components like ResourceService, GameTime, and the entity's event system. The expected result is that the Cutscene object, GameTime, and ResourceService should not be null, and the event handler from entity.getEvents() should be correctly set up.
