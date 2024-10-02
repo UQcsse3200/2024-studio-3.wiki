@@ -113,6 +113,12 @@
 </details>
 
 <details>
+  <summary>Upgrades</summary>
+
+  * [NPC](NPC-Upgrades)
+</details>
+
+<details>
   <summary>End of Day Display</summary>
 
   * [End of Day Display](End-of-Day-Display)
@@ -151,11 +157,6 @@
   <summary>Backstory Cutscene</summary>
 
   * [Backstory Cutscene](Backstory-Cutscene)
-</details>
-
-<details>
-  <summary>Upgrades</summary>
-  * [NPC] (NPC Upgrades)
 </details>
 
 
