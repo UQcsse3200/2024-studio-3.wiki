@@ -67,6 +67,10 @@ When the `ExtortionUpgrade` class is activated, it temporarily doubles gold earn
 - **`boolean isActive()`**: Checks if the extortion upgrade is currently active.
 - **`MainGameOrderTicketDisplay getTickets()`**: Retrieves the current `MainGameOrderTicketDisplay` component for modifying order earnings.
 
+### **DancePartyUpgrade**
+
+When `Z` is pressed, the order timing is paused. However, it requires 20 gold to activate.
+
 # **Integration and Usage**
 
 **Activating Upgrades**: Upgrades can be triggered in response to player actions or specific game events. Each upgrade listens for specific events via the `ServiceLocator.getRandomComboService().getEvents()` handler.
