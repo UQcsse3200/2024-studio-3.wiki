@@ -13,7 +13,7 @@
 * **Setup**: Initialise `RandomComboService` with a mocked `EventHandler`
 * **Expected Outcome**: Returns a string that matches a valid upgrade
 
-## Test Cases
+
 **2. testActivateUpgrade**
 * **Purpose**: To verify that `activateUpgrade` triggers correct event based on selected upgrade
 * **Setup**: 
@@ -21,7 +21,7 @@
     * Override the `getSelectedUpgrade` method
 * **Expected**: The `activateUpgrade()` method triggers the event with mocked `EventHandler`
 
-## Test Cases
+
 **3. testGetEvents**
 * **Purpose**: To verify that `getEvents` returns the correct `EventHandler`
 * **Setup**: Initialise `RandomComboService` with a mocked `EventHandler`
