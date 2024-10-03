@@ -154,7 +154,7 @@
   <summary>Game Interactions Tutorial</summary>
 
   * [Game Interactions Tutorial](Game-Interactions-Tutorial-Overview)
-  * [Test Plan for Tutorial](Test Plan for Tutorial)
+  * [Test Plan for Tutorial](https://github.com/UQcsse3200/2024-studio-3/wiki/Test-Plan-for-Tutorial)
 </details>
 
 <details>
