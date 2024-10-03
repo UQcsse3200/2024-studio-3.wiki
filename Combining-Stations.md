@@ -1,72 +1,8 @@
-These are relating to stations where items are being combined, for example the combining station and how that works. 
+These are relating to stations where items are being combined, for example those containing the StationMealComponent and how that works. Multiple items can be processed on these stations, compared to the Processing Stations. Further information on how each system works as well as a visual walk through can be seen in the [Station Inventory and Visualisation](https://github.com/UQcsse3200/2024-studio-3/wiki/Station-Inventory-and-Visualisation) wiki page. 
 
 # Station Meal Component
-StationMealComponent is based on the structure of StationItemHandlerComponent, adapted to store more than 1 item in the station inventory due to the current set of defined recipes and to trigger meal creation on the correct items being added by the player. The player will only be able to take MealComponent items from the station currently.
+StationMealComponent is based on the structure of StationItemHandlerComponent, adapted to store more than 1 item in the station inventory due to the current set of defined recipes and allow customised meal creation with the correct items added. The player is able to place ingredients, and receive either meal items or the original ingredient items, as well as choose a number of interactions with the inventory of items. 
 
-On receiving an item from the player, this component will add the item to the station inventory, making room if required, and then check if the new inventory contains the items for a valid meal. 
-
-
-```java
-public void stationReceiveItem(ItemComponent item, InventoryComponent playerInventoryComponent, InventoryDisplay inventoryDisplay) {
-    // increase the capacity of the inventory if needed
-    if (this.inventoryComponent.isFull()) {
-        this.inventoryComponent.increaseCapacity(this.inventoryComponent.getCapacity() + 1);
-    }
-    this.inventoryComponent.addItemAt(item, this.inventoryComponent.getSize());
-    playerInventoryComponent.removeAt(0);
-    
-    // processes a meal from the station inventory if possible
-    if (this.inventoryComponent.getSize() > 1) {
-        this.processMeal();
-    }
-}
-```
-
-If a valid meal exists, as defined by recipes.json, this meal is created by processMeal() (by removing the relevant items from the station) and returned to the station inventory.
+If the player chooses to 'chop' on the station, nothing occurs. If the player chooses to place an item on the station, the current player item is removed from the player and placed in the station inventory. This can be visualised by the InventoryDisplayHoverComponent. If the player chooses to 'rotate' the items in the inventory to select a different item for removal, this is completed and visualised by the InventoryDisplayHoverComponent. If the player chooses to 'combine' on the station, a valid meal is created with the required items on the station and returned into the station inventory, on the condition that the items on the station create a valid meal (as defined in the recipes.json file).
 
 
-```java
-private void processMeal() {
-    List<String> possibleRecipes = mealFactory.getRecipe(this.inventoryComponent.getItemNames());
-    
-    if (!possibleRecipes.isEmpty()) {
-        // get first valid recipe
-        // String currentRecipe = possibleRecipes.getFirst();
-        List<IngredientComponent> ingredients = new ArrayList<>();
-
-        // process items to be IngredientComponents
-        for (int index = 0; index < this.inventoryComponent.getCapacity(); index++) {
-            ItemComponent item = this.inventoryComponent.getItemAt(index);
-            if (item != null) {
-                this.inventoryComponent.removeAt(index);
-                ingredients.add((IngredientComponent) item);
-            }
-        }
-        
-        // create and return the first possible meal
-        MealComponent meal = new MealComponent(possibleRecipes.getFirst(), ItemType.MEAL, 0, ingredients, 0);
-        this.inventoryComponent.addItem(meal);
-    }
-}
-```
-
-On a player reaching for an item from the station, a check is done for if a meal exists in the station inventory -- if true, the meal component is given to the player.
-
-
-```java
-public void stationGiveItem(InventoryComponent playerInventoryComponent, InventoryDisplay inventoryDisplay) {
-    // check if there is a meal in the inventory
-    int mealIndex = this.mealExists();
-    
-    if (mealIndex > 0) {
-        // item swapping
-        ItemComponent item = inventoryComponent.getItemAt(mealIndex);
-        playerInventoryComponent.addItemAt(item,0);
-        
-        // Remove single item in station
-        this.inventoryComponent.removeAt(mealIndex);
-
-        entity.getEvents().trigger("interactionEnd");
-    }
-}
-```
