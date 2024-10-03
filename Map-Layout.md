@@ -21,8 +21,6 @@ As you can see from the images above, we decided that it would be best to decrea
 
 To better accommodate the new map changes and addition of extra UI elements in the future, the original docket sizes were too large and needed to be smaller. This was implemented by modifying the tickets to be displayed more horizontal as seen in the images above where the listed ingredients are in the same row as opposed to being separate 
 
-## UI elements 
-
 # Day 1
 This is the first day the player will play on, so is made to be as simple as possible so that the player can learn the basics of the game. Only one meal is required, and minimal stations are provided.
 
@@ -37,6 +35,11 @@ This is the first day the player will play on, so is made to be as simple as pos
 
 <img width="481" alt="Screenshot 2024-10-03 at 11 06 37 am" src="https://github.com/user-attachments/assets/cbe5e93c-7a0c-4172-a311-8e5acd3df4d9">
 <img width="479" alt="Screenshot 2024-10-03 at 11 06 56 am" src="https://github.com/user-attachments/assets/af6c75e5-21ff-4c01-8d17-e07f8ac08bc1">
+
+## Evaluation 
+
+- Simplified map layout to accomodate newer players unfamiliar with how to play the game
+- More open and free map design
 
 # Day 2
 This day aims to up the ante by getting players to manage different types of dishes and making the ingredients for the right one.
@@ -55,6 +58,12 @@ This day aims to up the ante by getting players to manage different types of dis
 
 <img width="478" alt="Screenshot 2024-10-03 at 11 07 27 am" src="https://github.com/user-attachments/assets/e4225374-6cf3-4c2e-a07c-124baee492af">
 <img width="480" alt="Screenshot 2024-10-03 at 11 07 37 am" src="https://github.com/user-attachments/assets/31c7e0a9-8975-4056-864c-f3f1d57033d7">
+
+## Evaluation 
+
+- Still relatively simple and easy layout for new players
+- Slight increase in difficulty with stations and ingredients more spread out from each other 
+- More stations and recipes
 
 # Day 3
 This day builds off day 2 by getting the user to both juggle multiple dishes, while also learning the cooking mechanic.
@@ -76,6 +85,11 @@ This day builds off day 2 by getting the user to both juggle multiple dishes, wh
 <img width="477" alt="Screenshot 2024-10-03 at 11 10 26 am" src="https://github.com/user-attachments/assets/c46f2ff9-afb9-4797-a423-dc6b42afd91f">
 <img width="476" alt="Screenshot 2024-10-03 at 11 10 36 am" src="https://github.com/user-attachments/assets/b228d719-d778-4763-863c-62a95d42abd1">
 
+## Evaluation 
+
+- Oven and ingredient strategically placed as far as possible from each other
+- Increased difficulty with more eccentric map layout
+
 # Day 4 
 Day four is introducing new meals and the blender which hasn't been introduced beforehand. This should be easier then day 3, but will help the player relax a bit before Day 5.
 
@@ -95,6 +109,10 @@ Day four is introducing new meals and the blender which hasn't been introduced b
 <img width="472" alt="Screenshot 2024-10-03 at 11 10 50 am" src="https://github.com/user-attachments/assets/4a50094d-795c-48f0-932d-44a6d664ed71">
 <img width="478" alt="Screenshot 2024-10-03 at 11 10 59 am" src="https://github.com/user-attachments/assets/953bec8c-eb0a-4d51-9557-fc7e7fbd925a">
 
+## Evaluation 
+
+- Cutting board placed as far as possible from ingredients as well as the servery position
+- Increased difficulty do to longer travel time
 
 # Day 5
 Day 5 aims to truely test the players skills they have gained through playing the game. In this day, every recipe and every station is present. 
@@ -122,4 +140,15 @@ Day 5 aims to truely test the players skills they have gained through playing th
 
 <img width="482" alt="Screenshot 2024-10-03 at 11 11 14 am" src="https://github.com/user-attachments/assets/d077adc6-4499-46b6-bed7-841e63378ab8">
 <img width="477" alt="Screenshot 2024-10-03 at 11 12 10 am" src="https://github.com/user-attachments/assets/02826a92-3cd4-4da4-937b-431f6a05a5ee">
+
+## Evaluation 
+
+- Drastic increase in number of stations and ingredients
+- Maze like path to servery to increase travel time and difficulty
+
+# Map text files
+
+
+
+
 
