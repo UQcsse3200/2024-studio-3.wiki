@@ -13,5 +13,3 @@ The `BadEndCutscene` class defines the scenes for the ending cutscene. It inheri
 ## Creating Scenes
 The `setupScenes()` scenes method, inherited from `Cutscene`, defines the scenes for the animated cutscene, loading them in sequence to `animatedScenes` which stores the atlas information needed for each scene. <br/>
 Scene transitions are handled by the `advanceCutsceneStep()` method inherited from `Cutscene`, deleting old assets and loading new ones as needed for each new scene, based on player input.
-## Explanation
-The cutscene functions inherit core functionality from the `Cutscene` class and each one utilises a modular system to define unique scenes and easily add and remove them as needed within the bounds of individual classes.
