@@ -1,4 +1,3 @@
-### **BackstoryCutsceneDisplay Test Plan**
 
 ### **Test Environment**
 
@@ -24,6 +23,12 @@
 
 - Ensure that all key actions (e.g., button presses, stage setup, resource disposal) are logged appropriately.
 - Log messages should be verified through mock loggers, ensuring that event-based logging provides sufficient information for debugging.
+
+### **Visual Testing**
+
+
+https://github.com/user-attachments/assets/c9e23889-f03a-4355-8069-665394b87e2f
+
 
 ### **Conclusion**
 
