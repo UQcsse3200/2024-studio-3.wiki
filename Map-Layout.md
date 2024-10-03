@@ -177,14 +177,14 @@ Example: assets/images/map/map_one.txt
 1
 3
 =
-X08 Y07 Y97
+```X08 Y07 Y97
 S00
 Y63 X13
 O00
 N61
 X21 Y32 X70 G70 X50
 000
-X12 X44 t21 c51 u71`
+X12 X44 t21 c51 u71```
 
 
 
