@@ -6,13 +6,16 @@ The Win/Loss logic is an essential mechanic in the game, ensuring players are aw
 The CheckWinLoseComponent is the core class responsible for determining if a player has won or lost. It pulls key variables like the player's gold and compares them against pre-set thresholds.
 
 Win Condition: Triggered if the player's total gold equals or exceeds the win amount.
+
 Lose Condition: Triggered if the player's gold falls below the lose threshold.
 
 ### Multi-Day Progression
 The Win/Loss logic has been extended to support multi-day gameplay. This multi-day structure has been primarily implemented in DayNightService. This new system evaluates the player's progress across five in-game days, with progressively increasing gold thresholds. A loss can be triggered on any day if the player's gold falls below the daily required threshold, while the win condition is only evaluated at the end of Day 5.
 
 Daily Loss Condition: If the player does not meet the required gold (e.g., 55 gold on Day 1, 70 gold on Day 2), they will lose at the end of that day.
+
 Daily Progression: If the player meets or exceeds the daily loss threshold but does not reach the win threshold, they will progress to the next day.
+
 Final Day Win Condition: If the player meets the gold requirement on Day 5, they will win. However, if their gold falls between the win and loss thresholds on Day 5, they will lose.
 
 ### Game Variables
@@ -23,12 +26,14 @@ The player's gold is set in the player.json config, and it updates in real time 
 The game now includes a feature where high-quality meals contribute to a bonus at the end of each day. This bonus is tallied and applied to the player's gold before the win/loss evaluation.
 
 Bonus Calculation: Each meal with 100% quality will grant an additional 1 gold at the end of the day. For example, three 100%-quality meals will result in a 3-gold bonus.
+
 Bonus Application: This bonus is applied to the player’s total gold before the win/loss condition is evaluated, impacting the final evaluation of the player's status.
 
 ### Moral Decision Integration
 Moral decisions have been integrated into the Win/Loss logic, affecting the final outcome of the game. These decisions are tracked throughout the game but only affect the player at the conclusion, determining whether they receive a good or bad ending if they win.
 
 Effect of Bad Decisions: If the player makes morally "bad" decisions, this is recorded in an array in MoralDecision. If the player wins but has made bad decisions, a bad ending will be triggered.
+
 End-Game Moral Evaluation: If the player wins with only good decisions, they will receive a good ending. If they lose, moral decisions are not factored into the outcome, and a losing cutscene is triggered.
 
 ### End-of-Day Check
@@ -38,7 +43,9 @@ The Win/Loss logic is checked at the end of each day, triggered by the DayNightS
 Upon triggering a win or lose condition, the system displays the appropriate ending through cutscenes.
 
 Good Ending: Triggered when the player wins and has made only good moral decisions, showing a positive outcome.
+
 Bad Ending: Triggered when the player wins but has made bad moral decisions, showing a negative outcome.
+
 Losing Cutscene (Morality Ignored): If the player loses by failing to meet the gold threshold on any day, a losing cutscene is triggered. In this case, the player's moral decisions are ignored, and the game immediately plays a negative ending cutscene to signify failure.
 
 ## UML
