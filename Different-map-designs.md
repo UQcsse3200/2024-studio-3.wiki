@@ -5,11 +5,11 @@
 <img width="472" alt="Screenshot 2024-10-03 at 11 27 25 am" src="https://github.com/user-attachments/assets/3d33570f-c3a7-442b-9f6e-3a1d9b4303c1">
 <img width="477" alt="Screenshot 2024-10-03 at 11 27 34 am" src="https://github.com/user-attachments/assets/5c40b903-defe-436e-a041-cc2c83112aae">
 
-As you can see from the images above, we decided that it would be best to decrease the size of the map. This would be done by reducing the number of tiles. It was also decided that the front customer bench would be replaced by a longer vertical bench that completely covers the left side of the map to promote more flexible map designs.
+As you can see from the images above, we decided that it would be best to decrease the size of the map. This would be done by reducing the number of tiles. It was also decided that the front customer bench would be replaced by a longer vertical bench that completely covers the left side of the map to promote more flexible map designs. This was done by changing the size in `TerrainFactory`. We also changed the border in `ForestGameArea`. 
 
 ## Order docket sizes
 
 <img width="80" alt="Screenshot 2024-10-03 at 11 43 52 am" src="https://github.com/user-attachments/assets/aa11665f-5df7-4b89-a9ab-6aee9f05e051">
 <img width="92" alt="Screenshot 2024-10-03 at 11 44 50 am" src="https://github.com/user-attachments/assets/8d8e0738-5a5b-4768-863e-1b7349b2be28">
 
-To better accommodate the new map changes and addition of extra UI elements in the future, the original docket sizes were too large and needed to be smaller. This was implemented by modifying the tickets to be displayed more horizontal as seen in the images above where the listed ingredients are in the same row as opposed to being separate 
+To better accommodate the new map changes and addition of extra UI elements in the future, the original docket sizes were too large and needed to be smaller. This was implemented by modifying the tickets to be displayed more horizontal as seen in the images above where the listed ingredients are in the same row as opposed to being separate. This was done by modifying the png for pin line png and the `OrderSystem` (a few coordinates). 
