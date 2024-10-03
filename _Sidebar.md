@@ -126,6 +126,7 @@
 
   * [End of Day Display](End-of-Day-Display)
   * [End Day Display Testing Plan](https://github.com/UQcsse3200/2024-studio-3/wiki/Test-Plan-for-End-day-display-Component)
+  * [End Day Display Test](https://github.com/UQcsse3200/2024-studio-3/wiki/End-Day-Display-Test)
 </details>
 
 <details>
