@@ -11,6 +11,11 @@ Other stations not described in these buckets will be described in the [miscella
 
 Functionality to provide animations to the stations also exits in the form of the [Station Animation Controller](#station-animation-controller).
 
+![qwerqweq drawio](https://github.com/user-attachments/assets/c398cb12-299b-4ff9-bc8c-05b62b027fdb)
+
+
+
+
 # Station Item Handler Component:
 This is where interaction with the station & items will work, and is used in all the station components. The handler handles the manipulation & tracking items within stations, as well as identifying the type of station and keeping track of the allowed ingredients for a given station.
 
