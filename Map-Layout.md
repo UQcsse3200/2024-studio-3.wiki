@@ -173,11 +173,11 @@ Stations:
 
 The first 4 lines of the file are ignored.
 Example: assets/images/map/map_one.txt
-`Hel
+```Hel
 1
 3
 =
-```X08 Y07 Y97
+X08 Y07 Y97
 S00
 Y63 X13
 O00
