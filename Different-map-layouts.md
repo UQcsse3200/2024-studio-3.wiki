@@ -9,12 +9,8 @@ The first week of this sprint we have not pushed that much code and made PRs sin
 
 3. One last idea was using a text file to handle map layouts, where each level's terrain is represented in a simple format, like a grid of characters. The tutor helped us come up with this idea. The TerrainFactory could read this file and interpret each symbol as a different terrain type—like # for walls, . for open space, or ~ for water. This approach would keep the game logic separate from the layout design, allowing me to edit or add new levels just by modifying the text file, without touching the code. It also gives me the flexibility to easily visualize and design levels by hand. Plus, parsing a text file is relatively straightforward, and the simplicity of the format would make it quick to load and manage within the game.
 
-# Bench refactoring
-I’m thinking of refactoring the Bench class to improve how objects are placed on benches and to make the spawning of bench tiles more efficient. It would involve implementing a system where benches can hold one or more objects, with logic to manage their placement and visibility. Additionally, when spawning bench tiles, I want to optimize the process by making sure that benches are properly aligned with elements and don't overlap with other objects. This refactor would make the bench more dynamic. 
 
-We added up doing that by using the `BenchGenerator` class and the `BenchLayout` classes. These classes handle generating a bench by using the previously created `Bench` class as well as uses `addAll` to add multiple bench tiles together. 
-
-# Introduction
+# Different layouts implemented
 It was decided that we would implement 5 stages of the game all with different map layouts. The idea is that as the stages progress, the difficulty of the game would increase. This implemented through the increased prevalence of different ingredients and stations requiring more complex recipes for the player to create.
 
 Here you will see the [stations](https://github.com/UQcsse3200/2024-studio-3/wiki/General-Stations-Overview) and [recipes](https://github.com/UQcsse3200/2024-studio-3/wiki/Recipe) required for each day. Further recipe information can be seen in the [Ingredient Station](https://github.com/UQcsse3200/2024-studio-3/wiki/Ingredient-Stations) wiki page. There will also be a description of the purpose of the day, and an image of the final map design of that day after it has been completed.
