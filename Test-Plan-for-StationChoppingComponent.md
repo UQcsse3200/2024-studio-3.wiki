@@ -28,3 +28,11 @@ The purpose of this test is to verify that an ingredient completes chopping afte
 ### Expected Outcome:
 * When the 'Chop Ingredient' event is triggered, the ``getIsChopping()`` method should return ``true``.
 * After ``chopEntity.update()`` is called, ``chopItem()`` should be triggered, and ``getIsChopping()`` should return ``false``.
+
+## Test that rage mode reduces chopping time
+### Purpose:
+The purpose of this test is to verify that the ``rageMode`` event triggers reduced chopping time. 
+### Test Method:
+``testRageMode()``
+### Expected Outcome:
+* When the ``rageModeOn`` event is triggered, the ingredient should be chopped instantly as set by the ``chopIngredient`` trigger called as soon as rage mode is turned on.
