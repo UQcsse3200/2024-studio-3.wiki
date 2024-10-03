@@ -148,7 +148,30 @@ Day 5 aims to truely test the players skills they have gained through playing th
 - Maze like path to servery to increase travel time and difficulty
 
 # Map text files
+The map for each level is loaded through a text file formatted as follows:
+(note: the row that the object begins at corresponds to the row of the file where the text is written)
+Benches:
+- Xab creates a horizontal bench beginning at column a that is b cells long
+- Yab creates a vertical bench beginning at column a that is b cells long
 
+Stations:
+- all stations use the same code of Za1 where a is the column and Z is a letter from the following
+- b: banana basket
+- s: strawberry basket
+- u: lettuce basket
+- t: tomato basket
+- c: cucumber basket
+- a: acai basket
+- E: stove
+- O: oven
+- B: beef fridge
+- C: chocolate fridge
+- G: cutting board
+- N: bin
+- S: submission window
+- F: fire extinguisher
+
+The first 4 lines of the file are ignored.
 
 
 
