@@ -69,7 +69,7 @@ When the `ExtortionUpgrade` class is activated, it temporarily doubles gold earn
 
 ### **DancePartyUpgrade**
 
-When `Z` is pressed, the order timing is paused. However, it requires 20 gold to activate.
+When `Z` is pressed, the order timing is paused. However, it requires 20 gold to activate, and will only be activated for 30 seconds.
 This function will be added to the RandomComboService once the order ticket functionalities are completed. 
 
 - **`DacePartyUpgrade()`**: Constructor. Sets up references to player stats and initializes internal states.
@@ -93,7 +93,7 @@ Once activated, each upgrade class applies its unique effects, often modifying p
 - **SpeedBootsUpgrade**: Displays a progress bar indicating the remaining boost time.
 
 # **UML Diagram**
-<img width="1089" alt="Screenshot 2024-10-03 at 8 35 06 AM" src="https://github.com/user-attachments/assets/da6042a3-e8a9-4cfa-aa65-ca0353e6aa16">
+<img width="1084" alt="Screenshot 2024-10-03 at 12 28 38 PM" src="https://github.com/user-attachments/assets/7d5ebe33-68bd-475e-b640-76075186ccd8">
 
 
 # INTEGRATION AND USAGE 
