@@ -11,6 +11,8 @@ Other stations not described in these buckets will be described in the [miscella
 
 Functionality to provide animations to the stations also exits in the form of the [Station Animation Controller](#station-animation-controller).
 
+# UML Diagram
+The UML here shows the relationships each of the components in the station overview, as well as relevant components from the [Ingredient Stations](https://github.com/UQcsse3200/2024-studio-3/wiki/Ingredient-Stations), [Processing Stations](https://github.com/UQcsse3200/2024-studio-3/wiki/Processing-Stations) and [Combining Stations](https://github.com/UQcsse3200/2024-studio-3/wiki/Combining-Stations).
 ![qwerqweq drawio](https://github.com/user-attachments/assets/c398cb12-299b-4ff9-bc8c-05b62b027fdb)
 
 
