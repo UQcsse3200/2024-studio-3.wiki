@@ -3,23 +3,6 @@ It was decided that we would implement 5 stages of the game all with different m
 
 Here you will see the [stations](https://github.com/UQcsse3200/2024-studio-3/wiki/General-Stations-Overview) and [recipes](https://github.com/UQcsse3200/2024-studio-3/wiki/Recipe) required for each day. Further recipe information can be seen in the [Ingredient Station](https://github.com/UQcsse3200/2024-studio-3/wiki/Ingredient-Stations) wiki page. There will also be a description of the purpose of the day, and an image of the final map design of that day after it has been completed.
 
-However, these changes 
-
-# Changes to original designs
-
-## Map size
-
-<img width="472" alt="Screenshot 2024-10-03 at 11 27 25 am" src="https://github.com/user-attachments/assets/3d33570f-c3a7-442b-9f6e-3a1d9b4303c1">
-<img width="477" alt="Screenshot 2024-10-03 at 11 27 34 am" src="https://github.com/user-attachments/assets/5c40b903-defe-436e-a041-cc2c83112aae">
-
-As you can see from the images above, we decided that it would be best to decrease the size of the map. This would be done by reducing the number of tiles. It was also decided that the front customer bench would be replaced by a longer vertical bench that completely covers the left side of the map to promote more flexible map designs.
-
-## Order docket sizes
-
-<img width="80" alt="Screenshot 2024-10-03 at 11 43 52 am" src="https://github.com/user-attachments/assets/aa11665f-5df7-4b89-a9ab-6aee9f05e051">
-<img width="92" alt="Screenshot 2024-10-03 at 11 44 50 am" src="https://github.com/user-attachments/assets/8d8e0738-5a5b-4768-863e-1b7349b2be28">
-
-To better accommodate the new map changes and addition of extra UI elements in the future, the original docket sizes were too large and needed to be smaller. This was implemented by modifying the tickets to be displayed more horizontal as seen in the images above where the listed ingredients are in the same row as opposed to being separate 
 
 # Day 1
 This is the first day the player will play on, so is made to be as simple as possible so that the player can learn the basics of the game. Only one meal is required, and minimal stations are provided.
