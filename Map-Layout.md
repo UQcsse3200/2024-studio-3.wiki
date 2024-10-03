@@ -1,5 +1,5 @@
 # Introduction
-There is going to be 5 days based on the current goals of the project for us to get to a finished state. The aim of each day is to further test the player by increasing the difficulty of the levels, or to introduce new functions, so as to not make it overwhelming. 
+It was decided that we would implement 5 stages of the game all with different map layouts. The idea is that as the stages progress, the difficulty of the game would increase. This implemented through the increased prevalence of different ingredients and stations requiring more complex recipes for the player to create.
 
 Here you will see the [stations](https://github.com/UQcsse3200/2024-studio-3/wiki/General-Stations-Overview) and [recipes](https://github.com/UQcsse3200/2024-studio-3/wiki/Recipe) required for each day. Further recipe information can be seen in the [Ingredient Station](https://github.com/UQcsse3200/2024-studio-3/wiki/Ingredient-Stations) wiki page. There will also be a description of the purpose of the day, and an image of the final map design of that day after it has been completed.
 
@@ -15,7 +15,8 @@ This is the first day the player will play on, so is made to be as simple as pos
 **Recipes:** 
 1. Salad - cut up tomato, cucumber & lettuce 
 
-[Put image here of final design]
+<img width="481" alt="Screenshot 2024-10-03 at 11 06 37 am" src="https://github.com/user-attachments/assets/cbe5e93c-7a0c-4172-a311-8e5acd3df4d9">
+<img width="479" alt="Screenshot 2024-10-03 at 11 06 56 am" src="https://github.com/user-attachments/assets/af6c75e5-21ff-4c01-8d17-e07f8ac08bc1">
 
 # Day 2
 This day aims to up the ante by getting players to manage different types of dishes and making the ingredients for the right one
@@ -32,6 +33,8 @@ This day aims to up the ante by getting players to manage different types of dis
 1. Salad - cut up tomato, cucumber & lettuce
 1. Fruit salad - cut up banana & strawberry
 
+<img width="478" alt="Screenshot 2024-10-03 at 11 07 27 am" src="https://github.com/user-attachments/assets/e4225374-6cf3-4c2e-a07c-124baee492af">
+<img width="480" alt="Screenshot 2024-10-03 at 11 07 37 am" src="https://github.com/user-attachments/assets/31c7e0a9-8975-4056-864c-f3f1d57033d7">
 
 # Day 3
 This day builds off day 2 by getting the user to both juggle multiple dishes, while also learning the cooking mechanic.
@@ -50,6 +53,9 @@ This day builds off day 2 by getting the user to both juggle multiple dishes, wh
 1. Salad - cut up tomato, cucumber, lettuce
 1. SteakMeal - cut up tomato and cucumber, put cut up ingredients in oven. Beef on frying pan
 
+<img width="477" alt="Screenshot 2024-10-03 at 11 10 26 am" src="https://github.com/user-attachments/assets/c46f2ff9-afb9-4797-a423-dc6b42afd91f">
+<img width="476" alt="Screenshot 2024-10-03 at 11 10 36 am" src="https://github.com/user-attachments/assets/b228d719-d778-4763-863c-62a95d42abd1">
+
 # Day 4 
 Day four is introducing new meals and the blender which hasn't been introduced beforehand. This should be easier then day 3, but will help the player relax a bit before Day 5
 
@@ -65,6 +71,10 @@ Day four is introducing new meals and the blender which hasn't been introduced b
 1. BananaSplit - cut up banana, strawberry and chocolate
 1. AcaiBowl - cut up or blended up (?) acai and banana
 1. FruitSalad - cut up banana and strawberry
+
+<img width="472" alt="Screenshot 2024-10-03 at 11 10 50 am" src="https://github.com/user-attachments/assets/4a50094d-795c-48f0-932d-44a6d664ed71">
+<img width="478" alt="Screenshot 2024-10-03 at 11 10 59 am" src="https://github.com/user-attachments/assets/953bec8c-eb0a-4d51-9557-fc7e7fbd925a">
+
 
 # Day 5
 Day 5 aims to truely test the players skills they have gained through playing the game. In this day, every recipe and every station is present. 
@@ -89,3 +99,7 @@ Day 5 aims to truely test the players skills they have gained through playing th
 1. BananaSplit - cut up banana, strawberry and chocolate
 1. AcaiBowl - cut or blended up (?) acai and banana 
 1. FruitSalad - cut up banana and strawberry
+
+<img width="482" alt="Screenshot 2024-10-03 at 11 11 14 am" src="https://github.com/user-attachments/assets/d077adc6-4499-46b6-bed7-841e63378ab8">
+<img width="477" alt="Screenshot 2024-10-03 at 11 12 10 am" src="https://github.com/user-attachments/assets/02826a92-3cd4-4da4-937b-431f6a05a5ee">
+
