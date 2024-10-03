@@ -9,7 +9,7 @@ Win Condition: Triggered if the player's total gold equals or exceeds the win am
 Lose Condition: Triggered if the player's gold falls below the lose threshold.
 
 ### Multi-Day Progression
-The Win/Loss logic has been extended (primarily implemented in DayNightService) to support multi-day gameplay. This new system evaluates the player's progress across five in-game days, with progressively increasing gold thresholds. A loss can be triggered on any day if the player's gold falls below the daily required threshold, while the win condition is only evaluated at the end of Day 5.
+The Win/Loss logic has been extended to support multi-day gameplay. This multi-day structure has been primarily implemented in DayNightService. This new system evaluates the player's progress across five in-game days, with progressively increasing gold thresholds. A loss can be triggered on any day if the player's gold falls below the daily required threshold, while the win condition is only evaluated at the end of Day 5.
 
 Daily Loss Condition: If the player does not meet the required gold (e.g., 55 gold on Day 1, 70 gold on Day 2), they will lose at the end of that day.
 Daily Progression: If the player meets or exceeds the daily loss threshold but does not reach the win threshold, they will progress to the next day.
