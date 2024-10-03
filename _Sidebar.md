@@ -250,6 +250,8 @@
 
 [End Day Display Component](https://github.com/UQcsse3200/2024-studio-3/wiki/Test-Plan-for-End-day-display-Component)
 
+[Cutscene Area](https://github.com/UQcsse3200/2024-studio-3/wiki/CutsceneArea-TestPlan)
+
 ## Troubleshooting
 
 [MacOS Setup Guide](MacOS-Setup-Guide)
