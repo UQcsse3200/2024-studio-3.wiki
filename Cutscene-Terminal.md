@@ -18,7 +18,7 @@ Commands can be triggered by typing into the terminal and pressing `enter`. When
 
 Commands must be added to the commands map in `Terminal.java` using `addCommand()`. They are composed of a name and an instance of the `Command` interface.  The following is an example for adding the debug command: 
 ``` Java
-addCommand("debug", new CutsceneCommand());
+addCommand("cutscene", new CutsceneCommand());
 ```
 
 
