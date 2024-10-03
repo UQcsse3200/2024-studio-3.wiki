@@ -9,6 +9,8 @@ The possible cutscene commands are as follows:
 
 `cutscene day2`
 
+_for more information about the cutscene commands: [here](../wiki/Cutscene-Terminal)_
+
 # Cutscene.java
 The `Cutscene` component is an abstract class that serves as the foundation for implementing specific cutscenes in the game. It outlines common functionality such as loading assets, transitioning between [scenes](../wiki/Scene), managing the entities displayed during a [scene](../wiki/Scene), and triggering events when the cutscene ends. Each cutscene, such as the `Day2Cutscene`, will extend the Cutscene class and provide specific scene data, images, animations, and other custom logic.
 
