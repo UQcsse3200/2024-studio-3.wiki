@@ -235,6 +235,8 @@
 
 [Inventory Component](Test-Plan-for-Inventory-Component)
 
+[Station Meal Component](Test-Plan-for-Station-Meal-Component)
+
 [Keyboard Input Component](KeyboardInputComponent)
 
 [Fire Extinguisher Handler Component](Test-Plan-for-FireExtinguisherHandlerComponent)
