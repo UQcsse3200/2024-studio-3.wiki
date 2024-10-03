@@ -42,6 +42,22 @@ The Day2Cutscene class extends the Cutscene class and provides the specifics for
 
 3. **Entity Creation**: While no additional logic is added in createEntities(), this method provides a place for adding any entities that need to be present throughout the cutscene, outside of individual scenes.
 
+# Day3Cutscene
+The Day3Cutscene class follows directly from the events of Day 2. The story takes a more intense turn, with a focus on the interaction between the player, the Mafia Boss, and the Health Inspector.
+
+## Key Features of Day3Cutscene:
+The setupScenes() method creates two scenes:
+
+1. The first scene features the Mafia Boss warning the player about potential penalties if mistakes are made.
+2. The second scene introduces the Health Inspector, who sets the challenge for the player: five perfect meals with penalties for mistakes.
+Each scene has its own set of images (e.g., Mafia Boss, Health Inspector, player), text, and a background image. Each scene is given a duration to control how long it is displayed before transitioning to the next scene.
+
+# Day4Cutscene
+The Day4Cutscene continues the narrative established in Days 2 and 3. The tension rises with the threat of a riot outside the restaurant, and the player must keep calm to handle the situation.
+
+## Key Features of Day4Cutscene:
+The setupScenes() method creates a single, tense scene where the Mafia Boss warns the player about an impending riot. The player must stay calm while serving customers, or risk even bigger trouble. The scene uses the same Mafia Boss and player images from the previous days, with a new background.
+
 # Cutscene Workflow
 Here’s a high-level summary of how a cutscene works:
 
