@@ -16,6 +16,11 @@ BackstoryCutsceneDisplay UML:
 
 <img width="586" alt="BackstoryCutsceneDisplayUML" src="https://github.com/user-attachments/assets/addac2cd-3787-4c0b-b6f7-560a0258fb5a">
 
+### Sequence Diagram
+
+The sequence diagram details the order in which the cutscene advances through text and scenes, based on player input (such as clicking the "Next Scene" button). 
+![IMG_1624](https://github.com/user-attachments/assets/e72b5560-1ff5-42c3-adcd-ce356a5de00c)
+
 
 ### **Key Stages in the Cutscene:**
 
