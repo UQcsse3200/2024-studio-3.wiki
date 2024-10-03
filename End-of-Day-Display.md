@@ -37,6 +37,8 @@ Method
 **UPDATED**
 ![Screenshot 2024-09-12 at 4 44 19 am](https://github.com/user-attachments/assets/ac8fa4e9-e4cb-4f18-8985-3d3a1d23e874)
 
+**UPDATED**
+![截屏2024-10-03 下午1 38 31](https://github.com/user-attachments/assets/4becd5eb-9144-4d3e-b958-13ec2a02bed4)
 
 # **UML**
 
