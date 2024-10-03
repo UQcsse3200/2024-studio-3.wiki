@@ -1,0 +1,2 @@
+# Ending Cutscene Overview
+The ending cutscenes act as the final media presented to the player after finishing the game and detail the outcome of their play session. <br/>There are three ending cutscenes currently implemented: <br/>The good ending cutscene 
