@@ -11,5 +11,5 @@ There are three ending cutscenes currently implemented:
 ## Use Explanation
 The `BadEndCutscene` class defines the scenes for the ending cutscene. It inherits methods from `Cutscene` to handle scene transitions and asset management. Each scene is composed of a sprite sheet and atlas file which work in tandem to generate the animation.
 ## Creating Scenes
-The `setupScenes()` scenes method, inherited from `Cutscene`, defines the scenes for the animated cutscene, loading them in sequence to `animatedScenes` which stores the atlas information needed for each scene. <br/>
+The `setupScenes()` method, inherited from `Cutscene`, defines the scenes for the animated cutscene, loading them in sequence to `animatedScenes` which stores the atlas information needed for each scene. <br/>
 Scene transitions are handled by the `advanceCutsceneStep()` method inherited from `Cutscene`, deleting old assets and loading new ones as needed for each new scene, based on player input.
