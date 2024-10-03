@@ -144,6 +144,7 @@ Day 5 aims to truely test the players skills they have gained through playing th
 ## Evaluation 
 
 - Drastic increase in number of stations and ingredients
+- Addition of more complex recipes
 - Maze like path to servery to increase travel time and difficulty
 
 # Map text files
