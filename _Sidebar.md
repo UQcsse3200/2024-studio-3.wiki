@@ -125,7 +125,7 @@
   <summary>End of Day Display</summary>
 
   * [End of Day Display](End-of-Day-Display)
-  * [EndDayDisplayTest](https://github.com/UQcsse3200/2024-studio-3/wiki/Test-Plan-for-End-day-display-Component)
+  * [End Day Display Testing Plan](https://github.com/UQcsse3200/2024-studio-3/wiki/Test-Plan-for-End-day-display-Component)
 </details>
 
 <details>
@@ -247,7 +247,7 @@
 
 [MainGameActions Create Docket Triggers](Test-Plan-for-MainGameActions-create-docket-triggers)
 
-[EndDayDisplayTest](https://github.com/UQcsse3200/2024-studio-3/wiki/Test-Plan-for-End-day-display-Component)
+[End Day Display Component](https://github.com/UQcsse3200/2024-studio-3/wiki/Test-Plan-for-End-day-display-Component)
 
 ## Troubleshooting
 
