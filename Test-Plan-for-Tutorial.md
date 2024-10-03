@@ -1,6 +1,6 @@
-# Test Environment
+##  Test Environment
 Framework: JUnit 5
-# Dependencies:
+##  Dependencies:
 GdxGame: The main class under test.
 ServiceLocator: Manages the services used in the game.
 Mocked components like RenderService to simulate their behavior.
@@ -11,6 +11,7 @@ Mock and statically mock input handling to simulate user input.
 
 Purpose: check whether it moves to next tutorial step with right input
 Setup: start the  TutorialScreenDisplay and call advanceTutorialStep() 
+
 Expected Outcome: The tutorial step advances on right input .
 
 ## 2.Advance Tutorial Step with Invalid Input
