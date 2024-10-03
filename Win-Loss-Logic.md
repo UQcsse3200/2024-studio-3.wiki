@@ -48,5 +48,5 @@ Bad Ending: Triggered when the player wins but has made bad moral decisions, sho
 
 Losing Cutscene (Morality Ignored): If the player loses by failing to meet the gold threshold on any day, a losing cutscene is triggered. In this case, the player's moral decisions are ignored, and the game immediately plays a negative ending cutscene to signify failure.
 
-## UML
+## UML (Core Flow)
 ![win_loss_uml_diagram_updated (1)](https://github.com/user-attachments/assets/d604c00a-b6e4-4ad3-aeb6-521566bcde2c)
