@@ -29,7 +29,7 @@ You can use the navigation bar on the right to find the page you're looking for.
 * Game Screens and Areas
   * [Game Screens](Game-Screens)
   * [Game Area](Game-Areas)
-  * [Test Plan for Tutorial](Test Plan for Tutorial)
+  * [Test Plan for Tutorial](https://github.com/UQcsse3200/2024-studio-3/wiki/Test-Plan-for-Tutorial)
 * [Terrain](Terrain)
 * [Concurrency & Threading](Concurrency-&-Threading): General-purpose multi-threading through the Job System.
 * [Settings](Settings): The Settings Screen.
