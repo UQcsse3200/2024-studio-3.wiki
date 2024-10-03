@@ -118,6 +118,7 @@
   * [NPC](NPC-Upgrades)
   * [Upgrades](Upgrades)
   * [Test plan for RandomComboService](RandomComboService)
+  * [Test plan for LoanUpgrade](LoanUpgrade)
 </details>
 
 <details>
