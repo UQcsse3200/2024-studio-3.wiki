@@ -161,6 +161,7 @@
 
   * [Backstory Cutscenes](Backstory-Cutscenes)
   * [BackstoryCutscene Test Plan](BackstoryCutscene-Test-Plan)
+  * [BackstoryCutsceneDisplay Test Plan](BackstoryCutsceneDisplay-Test-Plan)
 </details>
 
 
