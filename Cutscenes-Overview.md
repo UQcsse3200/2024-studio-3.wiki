@@ -7,7 +7,7 @@ And you will be taken to the specified cutscene implementation if it exists.
 
 The possible cutscene commands are as follows:
 
-`cutscene day2`
+`cutscene Day2`
 
 _for more information about the cutscene commands: [here](../wiki/Cutscene-Terminal)_
 
