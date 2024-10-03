@@ -154,6 +154,7 @@
   <summary>Game Interactions Tutorial</summary>
 
   * [Game Interactions Tutorial](Game-Interactions-Tutorial-Overview)
+  * [Test Plan for Tutorial](Test Plan for Tutorial)
 </details>
 
 <details>
