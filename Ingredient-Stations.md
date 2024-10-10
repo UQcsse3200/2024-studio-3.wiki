@@ -43,6 +43,6 @@ And if an invalid recipe is created, an invalid meal is created
 <img src="https://github.com/user-attachments/assets/facf6ad6-75e3-4f3e-96bc-5df5c74bc8fc" alt="fruit_salad" width="75" height="50">
 
 
-#UML Diagram
+### UML Diagram
 ![image](https://github.com/user-attachments/assets/88aced9a-01a2-49d2-9e0c-4b710c8fa3a0)
 
