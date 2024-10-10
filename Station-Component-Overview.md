@@ -13,7 +13,7 @@ Functionality to provide animations to the stations also exits in the form of th
 
 # UML Diagram
 The UML here shows the relationships each of the components in the station overview, as well as relevant components from the [Ingredient Stations](https://github.com/UQcsse3200/2024-studio-3/wiki/Ingredient-Stations), [Processing Stations](https://github.com/UQcsse3200/2024-studio-3/wiki/Processing-Stations) and [Combining Stations](https://github.com/UQcsse3200/2024-studio-3/wiki/Combining-Stations).
-![qwerqweq drawio](https://github.com/user-attachments/assets/c398cb12-299b-4ff9-bc8c-05b62b027fdb)
+![image](https://github.com/user-attachments/assets/e6fa36a1-0770-45c0-8d28-3b95a29773d5)
 
 
 
