@@ -8,7 +8,8 @@ Processing stations are where a single item is put in to be processed. For examp
 
 ## Sequence Diagram 
 
-Overview: 
+## Overview: 
+
 StationChoppingComponent allows for an item within a station to be chopped and the item itself updated to reflect this state. If an item is within a station that supports chopping like the cutting board and blender, then the methods `chopIngredient()` and `stopChoppingIngredient()` will be used when an item is placed in a station or taken out of a station. The structure of this component is quite basic and doesn't act as a brain at all and is simply called through event triggers within that station itself specifically the StationItemHandlerComponent.
 
 **List of ingredients which can be chopped:**
@@ -19,13 +20,24 @@ chocolate
 
 
 # Station Cooking Component
+
+## Sequence Diagram: 
+
+## Overview 
+
 StationCookingComponent is highly similar to StationChoppingComponent in that it updates items, however, it is specifically for stations which can cook items like the stove and the oven. Again, this component has 2 methods, `cookIngredient()` and `stopCookingIngredient()`, these are again called from within the StationItemHandlerComponent and called by triggers. Again, the structure of this component is intended to be basic, and simply acts upon what the item handler calls.
 
 **List of ingredients which can be cooked:**
 
 Steak
 
+
 # Station Submission Component
+
+## Sequence Diagram
+
+## Overview
+
 The submission component is the station where the player can submits an item which will be marked against the criteria given from the selected customer.
 This station used an animation to clearly identify where meals need to be submitted by the player. It's initialised to retrieve the ticketDetails class so that it can be called to compare against the items submitted by the player.
  
