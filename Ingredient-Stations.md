@@ -46,3 +46,11 @@ And if an invalid recipe is created, an invalid meal is created
 ### UML Diagram
 ![image](https://github.com/user-attachments/assets/88aced9a-01a2-49d2-9e0c-4b710c8fa3a0)
 
+
+### Sequence Diagram 
+The following is a step through of how interacting with an ingredient station works. This involves the process of identifying the interaction, creating the item, checking the player's inventory and finally adding it to the players inventory so that the user can see it. The diagram uses technical naming schemes and follows the naming scheme of how it works in the actual program 
+
+![image](https://github.com/user-attachments/assets/9ea019a5-fb23-418c-95ae-a89bcd22b30e)
+
+
+
