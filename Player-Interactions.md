@@ -5,57 +5,8 @@ This component allows the player to interact with objects within the game. It ut
 </p>
 
 ## SensorComponent
+The sensor component uses the interactable service to gain knowledge of all of the interactable stations. It then finds the nearest one within a certain radius (if any exist within it), and updates the current interactable to be that entity. This entity is then notified of any events if necessary. It should be noted that the sensor component only updates what the nearest entity is if the player is moving. 
 
-### create() Method
-
-Initialises the component. 
-
-```java
-@Override
-public void create() {
-    entity.getEvents().addListener("interactClose", this::onCollisionStart);
-    entity.getEvents().addListener("interactLost", this::onCollisionEnd);
-    this.interactionComponent = entity.getComponent(InteractionComponent.class);
-    super.create();
-}
-```
-### onCollisionStart(Fixture me, Fixture other) Method
-
-Checks if the collision was triggered by the correct 'InteractionComponent' and if the other fixture belongs to the right target layer. If it is within the 'sensorDistance', then the fixture is added to 'collidingFixtures'.
-
-```java
-public void onCollisionStart(Fixture me, Fixture other) {
-    if (interactionComponent.getFixture() != me) {
-        return;
-    }
-    if (!PhysicsLayer.contains(targetLayer, other.getFilterData().categoryBits)) {
-        return;
-    }
-    if (isWithinDistance(other, sensorDistance)) {
-        collidingFixtures.add(other);
-    }
-    updateFixtures();
-}
-```
-### updateFixtures() Method
-
-Iterates through 'collidingFixtures' and removes fixtures that are now out of the range of the player. It also updates 'closestFixture' and 'closestDistance' to that closest to the sensor.
-
-```java
-private void updateFixtures() {
-    Set<Fixture> toRemove = new HashSet<>();
-    for (Fixture fixture : collidingFixtures) {
-        float dist = getFixtureDistance(fixture);
-        if (dist > sensorDistance) {
-            toRemove.add(fixture);
-        } else if (closestDistance < sensorDistance || dist < closestDistance) {
-            closestDistance = dist;
-            closestFixture = fixture;
-        }
-    }
-    collidingFixtures.removeAll(toRemove);
-}
-```
 ## Outline Feature
 An outline effect has been added to highlight interactable objects when the player is nearby, giving a clear visual cue. This outline is dynamically applied based on proximity to the object.
 The OutlineComponent is responsible for adding and removing an outline effect on interactable objects.
