@@ -35,6 +35,7 @@ Steak
 # Station Submission Component
 
 ## Sequence Diagram
+![image](https://github.com/user-attachments/assets/31012d0d-2f4a-44b2-be28-682219b381be)
 
 ## Overview
 
