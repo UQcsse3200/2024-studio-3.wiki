@@ -7,6 +7,7 @@ Processing stations are where a single item is put in to be processed. For examp
 # Station Chopping Component
 
 ## Sequence Diagram 
+![image](https://github.com/user-attachments/assets/829ba73b-e27c-4a54-8e93-f868720c5b58)
 
 ## Overview: 
 
