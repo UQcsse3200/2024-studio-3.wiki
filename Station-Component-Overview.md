@@ -3,7 +3,7 @@ As per the entity component system, a single station entity contains many differ
 
 In general, the components that provide the necessary functionality between the station and the player are the [StationItemHandlerComponent](#station-item-handler-component) used for cooking and chopping stations, or the [IngredientStationHandlerComponent](#ingredient-station-handler-component) used by stations which items can be collected from. 
 
-Additionally, components to facilate cooking, chopping, combining and collecting items are added to the station. Interactions where the user has to input an item such as cooking, chopping and serving, can be further explained in the [Processing Stations page](https://github.com/UQcsse3200/2024-studio-3/wiki/Processing-Stations)
+Additionally, components to facilate cooking, chopping, combining and collecting items are added to the station. These interactions can be further explained in the [Processing Stations page](https://github.com/UQcsse3200/2024-studio-3/wiki/Processing-Stations)
 
 As for combining meals together, that can be further discussed in the [combining stations page](https://github.com/UQcsse3200/2024-studio-3/wiki/Combining-Stations)
 
@@ -26,14 +26,9 @@ Further functionality which is unique to the type of station will be covered in 
 # Ingredient Station Handler Component 
 IngredientStationHandlerComponent is similar to StationItemHandlerComponent in that is enables the interaction between that player and the station entity. Like the item handler component this handles the manipulation and tracking of items within stations, as well as keeping track of the type of station it is. This components publically available methods are `handleInteraction()`, `stationGiveItem()`, and `getType()`. In the order written, these implement the logic for handling item interaction, take the item from the station and return it to the player, and return the type of the station to the caller. Presently, the station simply generates a list of items from an internal list, however, the plan is to implement a list of items that can be received from a specific station, however, that was not within scope from the current sprint.
 
-# Station Animation Controller
-[stuff here]
-
 # Station Collection Component:
 StationCollectionComponent acts as a component which enables the player to collect items from a station. This component only has one method which is `collectItem()` this method acts as a layer between the station and the item factory, enabling the creation of new items into the game so that orders can be created. Again this component acts as a layer between that station and the player.
 
-# Station Bin Component
-StationBinComponent is the main component used by the station bin which enables the player to dispose of items. If used on a station, this component should be the only component that provides functionality to handle interactions on that station. This is due to the fact that it disposes of items by removing them from the service locator, and removing any references to them. 
 
 # Extra info:
 [Ingredient Stations](https://github.com/UQcsse3200/2024-studio-3/wiki/Ingredient-Stations)
