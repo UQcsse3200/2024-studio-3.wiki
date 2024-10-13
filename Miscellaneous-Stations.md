@@ -133,9 +133,6 @@ This function is called through an event listener with the key: "SpawnFlame". It
 
 Removes the currently held item from the player inventory 
 
-[put video here when main is working I guess] 
-
-
 ![image](https://github.com/user-attachments/assets/759dbcdc-4924-4cd7-bec4-c1de56d18ca0)
 
 
