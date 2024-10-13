@@ -30,8 +30,6 @@ chocolate
 
 # Station Cooking Component
 
-## Sequence Diagram: 
-
 ## Overview 
 
 StationCookingComponent is highly similar to StationChoppingComponent in that it updates items, however, it is specifically for stations which can cook items like the stove and the oven. Again, this component has 2 methods, `cookIngredient()` and `stopCookingIngredient()`, these are again called from within the StationItemHandlerComponent and called by triggers. Again, the structure of this component is intended to be basic, and simply acts upon what the item handler calls.
