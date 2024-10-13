@@ -32,6 +32,9 @@ IngredientStationHandlerComponent is similar to StationItemHandlerComponent in t
 # Station Collection Component:
 StationCollectionComponent acts as a component which enables the player to collect items from a station. This component only has one method which is `collectItem()` this method acts as a layer between the station and the item factory, enabling the creation of new items into the game so that orders can be created. Again this component acts as a layer between that station and the player.
 
+# Station Bin Component
+StationBinComponent is the main component used by the station bin which enables the player to dispose of items. If used on a station, this component should be the only component that provides functionality to handle interactions on that station. This is due to the fact that it disposes of items by removing them from the service locator, and removing any references to them. 
+
 # Extra info:
 [Ingredient Stations](https://github.com/UQcsse3200/2024-studio-3/wiki/Ingredient-Stations)
 
