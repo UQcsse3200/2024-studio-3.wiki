@@ -1,11 +1,11 @@
 # **Introduction**
 
-The **`NPCFactory`** class provides methods for creating different types of **NPC (Non-Player Character)** entities in the game. This documentation covers the creation of a special **upgrade NPC (penguin)** that interacts with players to offer random upgrades. This NPC appears in the game area, and players can click on it to access the upgrades menu.
+The **`NPCFactory`** class provides methods for creating different types of **NPC (Non-Player Character)** entities in the game. This documentation covers the creation of a special **upgrade NPC (penguin)** that interacts with players to offer random upgrades. This NPC appears in the game area, and players can press **"U"** to access the upgrades menu when the **press U** hover box is shown.
 
 # **Purpose**
 
 ### **`createUpgradeNPC(Vector2 firstPosition, UpgradesDisplay upgradesDisplay)`**
-Creates a special upgrade NPC, represented as a **penguin**, that offers upgrades to the player. The penguin is animated, follows a defined path, and displays a clickable hover box when ready.
+Creates a special upgrade NPC, represented as a **penguin**, that offers upgrades to the player. The penguin is animated, follows a defined path, and displays a hover box when ready.
 
 ### **`createStandard(Vector2 targetPosition)`**
 Creates a standard NPC entity with basic movement and collision components. This serves as a base for other NPC types.
@@ -16,7 +16,7 @@ Creates a standard NPC entity with basic movement and collision components. This
 This class provides factory methods for creating various types of NPCs in the game. It uses different game components, such as physics and AI tasks, to define the behavior and interactions of the created NPCs.
 
 ### Method: **`createUpgradeNPC(Vector2 firstPosition, UpgradesDisplay upgradesDisplay)`**
-**Description**: Creates an upgrade NPC that moves to a specified position, displays a hover box when ready, and opens the upgrades menu upon being clicked.
+**Description**: Creates an upgrade NPC that moves to a specified position, displays a hover box when ready, and opens the upgrades menu when U is pressed.
 
 **Parameters**:
 - `firstPosition`: The initial position where the NPC will be placed in the game.
@@ -25,8 +25,8 @@ This class provides factory methods for creating various types of NPCs in the ga
 **Behavior**:
 - The NPC starts moving to the specified position.
 - Once it reaches the destination, the hover box becomes visible, indicating it’s ready to interact.
-- When clicked, the hover box is hidden, and the upgrades menu is displayed.
-- If conditions are met, the NPC is disposed of after interaction.
+- When U is pressed, the upgrades menu is displayed.
+- NPC will be disposed of after interaction.
 
 ### Method: **`createStandard(Vector2 targetPosition)`**
 **Description**: Creates a basic NPC entity with physics and movement capabilities.
