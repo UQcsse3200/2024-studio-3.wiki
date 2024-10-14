@@ -57,6 +57,7 @@ Each button in the pause menu triggers a specific action:
 - **Restart**: Restarts the game (onRestart()).
 - **Main Menu**: Exits to the main menu (onExit()).
 - **Quit**: Quits the game (onQuit()).
+- **Save/Load**: [Save and Load](https://github.com/UQcsse3200/2024-studio-3/wiki/Save-and-Load-Game)
 
 ## Integration Between `PauseMenuDisplay` and `PauseMenuActions`
 
