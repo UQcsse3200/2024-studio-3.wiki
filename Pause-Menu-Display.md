@@ -4,11 +4,10 @@ This documentation describes the structure and functionality of the PauseMenuDis
 ## Purpose
 
 - **PauseMenuDisplay**: Displays the pause menu, allowing the player to interact with the game by using the buttons provided.
-- **PauseMenuActions**: Handles the actions triggered by the buttons on the pause menu (e.g., resume, restart, settings, quit).
+- **PauseMenuActions**: Handles the actions triggered by the buttons on the pause menu (e.g., resume, restart, quit).
 
 ## Description
-![image](https://github.com/user-attachments/assets/426e8e69-9495-4b2b-b67c-b3c0bbdc6354)
-
+<img width="435" alt="image" src="https://github.com/user-attachments/assets/1e70e6be-8489-449a-b42d-6bccfa54ea91">
 
 ## Components of `PauseMenuDisplay`
 
@@ -29,7 +28,7 @@ The PauseMenuDisplay class consists of several key components for rendering the 
 
 ### Input Handling
 
-- `displayScreen()`: This method listens for a specific key input (the "O" key) to toggle the visibility of the pause menu. When "O" is pressed, the pause menu appears, pausing the game. Pressing "O" again hides the menu and resumes the game.
+- `displayScreen()`: This method listens for a specific key input (the "ESC" key) to toggle the visibility of the pause menu. When "ESC" is pressed, the pause menu appears, pausing the game. Pressing "ESC" again hides the menu and resumes the game.
 toggleVisibility(): Manages the visibility of the pause menu and pauses/resumes the game accordingly.
 
 ## Components of `PauseMenuActions`
@@ -49,7 +48,6 @@ The `PauseMenuActions` class listens for specific events, each tied to a button 
 - `onRestart()`: Triggered when the "Restart" button is clicked. It restarts the game by setting the game screen to MAIN_GAME.
 - `onExit()`: Triggered when the "Exit to Main Menu" button is clicked. It returns the player to the MAIN_MENU screen.
 - `onQuit()`: Triggered when the "Quit" button is clicked. It exits the game entirely.
-- `onSettings()`: Triggered when the "Settings" button is clicked. It switches the screen to the SETTINGS screen.
 
 ### Pause Menu Button Actions
 
@@ -57,7 +55,6 @@ Each button in the pause menu triggers a specific action:
 
 - **Resume**: Closes the pause menu and resumes gameplay.
 - **Restart**: Restarts the game (onRestart()).
-- **Settings**: Opens the settings menu (onSettings()).
 - **Main Menu**: Exits to the main menu (onExit()).
 - **Quit**: Quits the game (onQuit()).
 
@@ -72,5 +69,5 @@ Each button in the pause menu triggers a specific action:
 
 
 ## Summary
-The PauseMenuDisplay and PauseMenuActions classes work together to manage the visual and functional aspects of the pause menu. While PauseMenuDisplay handles rendering and layout, PauseMenuActions is responsible for reacting to user interactions and triggering corresponding actions in the game. These two components ensure that the pause menu is interactive, responsive, and integrated seamlessly into the gameplay. The menu can be triggered by pressing the "O" key, pausing the game and bringing up the menu for the player to interact with.
+The PauseMenuDisplay and PauseMenuActions classes work together to manage the visual and functional aspects of the pause menu. While PauseMenuDisplay handles rendering and layout, PauseMenuActions is responsible for reacting to user interactions and triggering corresponding actions in the game. These two components ensure that the pause menu is interactive, responsive, and integrated seamlessly into the gameplay. The menu can be triggered by pressing the "ESC" key, pausing the game and bringing up the menu for the player to interact with.
 
