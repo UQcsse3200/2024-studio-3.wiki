@@ -20,6 +20,8 @@
 >
 >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Using Gold](#using-gold)
 >
+>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Prelude Levels](#prelude-levels)
+>
 >[Test Plan](#test-plan)
 
 # Introduction
@@ -155,6 +157,17 @@ In order to use gold, there are two very simple set and get methods that can be 
 int gold = ServiceLocator.getLevelService.getCurrGold();
 ServiceLocator.getLevelService.setCurrGold(50);
 ```
+
+#### Prelude Levels
+
+There are, 7 prelude levels in total. It is an enum in GDXGame.java
+
+![image](https://github.com/user-attachments/assets/e8660116-a2c0-43e3-9419-10cfd257b5bd)
+
+Level 0 -> is only used in Tutorials as it has not increment. 
+Level 1,2,3,4,5,Done -> Are playable levels in the MainGame.
+
+![image](https://github.com/user-attachments/assets/720c6c50-ef4e-4af1-81fe-36c981878c5f)
 
 [To Top](#table-of-contents)
 
