@@ -18,7 +18,7 @@ The `UpgradesDisplay` class represents the **UI component** that displays the av
 
 If the player press YES button but don't have enough gold, the "Not Enough Gold" message will popup and resume the game.
 
-<img width="668" alt="Screenshot 2024-10-03 at 8 36 13 AM" src="https://github.com/user-attachments/assets/1943a9b3-ca11-4b03-a9dc-ff99a64475a8">
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/f15942bc-e1d9-4e9d-9ace-59c1a71bdf07">
 
 
 > **UpgradesDisplay Class Implementation:**
