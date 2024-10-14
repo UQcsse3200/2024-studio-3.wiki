@@ -1,5 +1,9 @@
 Ingredient Stations are the stations where ingredients for recipes can be gathered. This is done by interacting ("E") with the ingredient station while having an empty inventory. How these ingredients can be used can be seen in the [processing wiki page](https://github.com/UQcsse3200/2024-studio-3/wiki/Processing-Stations)
 
+https://github.com/user-attachments/assets/e29d2008-56c6-4db1-8e5e-a429edebad84
+
+
+
 ### Produce basket
 Acai: ![basket_acai](https://github.com/user-attachments/assets/6e745fc7-8010-4843-936d-57db58f81e7c)
 
