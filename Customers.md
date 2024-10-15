@@ -41,6 +41,10 @@ The following customer types have been implemented: Gorilla, Goose, Wolf, Monkey
 
 # **Spawning and Movement**
 ## Customer Spawning
+### Number of Customers Spawning
+Customer spawning should be staggered throughout the day, so that the player has time to complete orders and serve these to the customer without getting overwhelmed by 5 entities spawning at the very start of the day. It was decided to base this spawn time off the timers on the dockets (1 min for all meals except steak meal with a recipe timer of 2 mins). Therefore, each customer spawns 1 minute after each other, with caps to stop customers from spawning if the level spawn cap or number of customers in line cap is reached.
+
+### Types of Customers Spawning
 As only certain recipes can be created each day (based on the availability of ingredients, see [here](../wiki/Map-Layout)), only certain customers should be permitted to spawn on each day so that the player never has a customer spawn who they cannot make a meal for.
 
 The list of ingredients, recipes, and thus customers who are able to spawn on each day is as follows:
