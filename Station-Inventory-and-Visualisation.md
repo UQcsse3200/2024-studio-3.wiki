@@ -3,7 +3,7 @@ Stations use an [InventoryComponent](../wiki/Inventory-System) to hold items pla
 
 ![image](https://github.com/user-attachments/assets/f6c50102-ef23-4aa3-b920-f79a162d6473)
 
-_A chopped is lettuce is displayed on the mixing bench (left), and a strawberry is display on the chopping board (right)_
+_A chopped is lettuce is displayed on the mixing bench (left), and a strawberry is displayed on the chopping board (right)_
 
 Each station type has a concrete display class that extends StationHoverComponent. For instance, chopping boards use a ChoppingBoardHoverComponent. While the inventory displaying functionality shown above is provided in the parent StationHoverComponent class, the concrete classes must implement specific key tooltips that display on the station when the player is able to interact with it.
 
