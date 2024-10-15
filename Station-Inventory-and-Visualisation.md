@@ -17,7 +17,7 @@ Additionally, another crucial requirement for providing feedback to the player i
 
 _A progress bar being shown for a lettuce ingredient while its being chopped. It is currently at just over 50%_
 
-These two display elements allow the full functionality of stations to be visualised, which is something that was lacking before as previously there were no visual indicators to determine what the stations were doing, apart from seeing that an item disappeared from the player's inventory when placing it into a station. These elements allow the storing and cook/chop functionality of the stations to be visualised, providing important information to the player, as well as making debugging easier during development. 
+These three display elements allow the full functionality of stations to be visualised, which is something that was lacking before as previously there were no visual indicators to determine what the stations were doing, apart from seeing that an item disappeared from the player's inventory when placing it into a station. These elements allow the storing and cook/chop functionality of the stations to be visualised, providing important information to the player, as well as making debugging easier during development. It also allows for available interactions and keybinds to be shown, improving the user experience as players won't have to memorise which keys to press for what actions.
 Further details on how these components work and how to use them are detailed below
 
 # StationHoverComponent 
