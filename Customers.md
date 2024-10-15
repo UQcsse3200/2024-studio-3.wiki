@@ -46,29 +46,29 @@ As only certain recipes can be created each day (based on the availability of in
 The list of ingredients, recipes, and thus customers who are able to spawn on each day is as follows:
 
 **Day 1** 
-*Ingredients:* tomato, cucumber, lettuce
-*Recipe(s):* salad
-*Customer(s):* John (goat)
+- *Ingredients:* tomato, cucumber, lettuce
+- *Recipe(s):* salad
+- *Customer(s):* John (goat)
 
 **Day 2**
-*Ingredients:* banana, strawberry, lettuce, tomato, cucumber
-*Recipe(s):* salad, fruit salad
-*Customers(s):* John (goat), Hank (gorilla)
+- *Ingredients:* banana, strawberry, lettuce, tomato, cucumber
+- *Recipe(s):* salad, fruit salad
+- *Customers(s):* John (goat), Hank (gorilla)
 
 **Day 3**
-*Ingredients:* tomato, cucumber, lettuce, beef
-*Recipe(s):* salad, steak meal
-*Customers(s):* John (goat), Silver (snow fox)
+- *Ingredients:* tomato, cucumber, lettuce, beef
+- *Recipe(s):* salad, steak meal
+- *Customers(s):* John (goat), Silver (snow fox)
 
 **Day 4**
-*Ingredients:* banana, acai, chocolate, strawberry
-*Recipe(s):* banana split, acai bowl, fruit salad
-*Customers(s):* Moonki (monkey), Lewis (goose), Hank (gorilla)
+- *Ingredients:* banana, acai, chocolate, strawberry
+- *Recipe(s):* banana split, acai bowl, fruit salad
+- *Customers(s):* Moonki (monkey), Lewis (goose), Hank (gorilla)
 
 **Day 5:**
-*Ingredients:* all -> banana, acai, chocolate, strawberry, lettuce, tomato, beef
-*Recipe(s):* all -> salad, steak meal, banana split, acai bowl, fruit salad
-*Customers(s):* all -> John (goat), Silver (snow fox), Hank (gorilla), Moonki (monkey), Lewis (goose)
+- *Ingredients:* all -> banana, acai, chocolate, strawberry, lettuce, tomato, beef
+- *Recipe(s):* all -> salad, steak meal, banana split, acai bowl, fruit salad
+- *Customers(s):* all -> John (goat), Silver (snow fox), Hank (gorilla), Moonki (monkey), Lewis (goose)
 
 ### Movement
 Each customer sprite for the customer will be spawned at the entrance door of the restaurant as per given by Team 7 (maps) - see [Maps Design](https://github.com/UQcsse3200/2024-studio-3/wiki/Map-Design).
