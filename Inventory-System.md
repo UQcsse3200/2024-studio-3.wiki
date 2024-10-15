@@ -36,7 +36,7 @@ The player uses an InventoryComponent to keep track of the item/s held. Currentl
 
 ## Displaying the player inventory
 
-**UPDATE: InventoryDisplay is not longer intended to be used as a general component (it now should only be used for the player inventory). For a general inventory display component usable other entities, see [InventoryDisplayHoverComponent](../wiki/Station-Inventory-and-Visualisation/#InventoryDisplayHoverComponent).**
+**UPDATE: InventoryDisplay is not longer intended to be used as a general component (it now should only be used for the player inventory). For an inventory display component usable by station entities, see [StationHoverComponent](../wiki/Station-Inventory-and-Visualisation/StationHoverComponent).**
 
 In order to display the slots of an inventory and the items being held, an InventoryDisplay component is used, which extends UIComponent. The InventoryDisplay component can be added to any Entity that also has an InventoryComponent, allowing the inventory to be displayed to the user. **UPDATE: However, for this game, it is just used to display the player's inventory**, using the following code in the PlayerFactory.java file:
 
@@ -46,12 +46,12 @@ The result is an empty slot image being shown for each slot of the inventory (th
 
 ![image](https://github.com/user-attachments/assets/6d7738ae-52bb-47fb-bec9-de55b7ba4a3c)
 
-Any other entity can also use the InventoryDisplay component to display their inventory, as long as it has an InventoryComponent: just simply add the component like shown with the player above. **(UPDATE: there should only be ONE InventoryDisplay being used in the game at once (for the player), since it is a UI element, so duplicates will just overlay on top of existing ones. To display the inventories of other entities, an [InventoryDisplayHoverComponent](../wiki/Station-Inventory-and-Visualisation/#InventoryDisplayHoverComponent) should be used instead)** NOTE: do not try to add an InventoryDisplay component to an Entity that does not have a InventoryComponent, as it will not work. The InventoryDisplay component renders and updates itself based on the state and events fired by the InventoryComponent, so it is important that an InventoryComponent exists on the entity. 
+Any other entity can also use the InventoryDisplay component to display their inventory, as long as it has an InventoryComponent: just simply add the component like shown with the player above. **(UPDATE: there should only be ONE InventoryDisplay being used in the game at once (for the player), since it is a UI element, so duplicates will just overlay on top of existing ones. To display the inventories of stations, a subclass of a [StationHoverComponent](../wiki/Station-Inventory-and-Visualisation/#StationHoverComponent) should be used instead)** NOTE: do not try to add an InventoryDisplay component to an Entity that does not have a InventoryComponent, as it will not work. The InventoryDisplay component renders and updates itself based on the state and events fired by the InventoryComponent, so it is important that an InventoryComponent exists on the entity. 
 
 Once both an InventoryDisplay and InventoryComponent are added to an Entity, you only need to change the InventoryComponent's state (via its methods), and the InventoryDisplay will update itself using events fired by the InventoryComponent. 
 
 ~Currently, all displays will be on the bottom left corner of the screen, but in the future, functionality will be added to be able to change where the display is shown, as well as hide and show the display (i.e. for inventories that should only appear when certain interactions occur).~ 
-**UPDATE: This functionality has been scrapped as the InventoryDisplay is not longer intended to be used as a general component (it now should only be used for the player inventory). For a general inventory display component usable other entities, see [InventoryDisplayHoverComponent](../wiki/Station-Inventory-and-Visualisation/#InventoryDisplayHoverComponent).**
+**UPDATE: This functionality has been scrapped as the InventoryDisplay is not longer intended to be used as a general component (it now should only be used for the player inventory). For an inventory display component usable by stations, see [StationHoverComponent](../wiki/Station-Inventory-and-Visualisation/#StationHoverComponent).**
 
 # Displaying Station Inventories
 Station inventories (and other entities with an InventoryComponent) have their inventories displayed differently. See [Station Inventory and Visualisation](../wiki/Station-Inventory-and-Visualisation)
