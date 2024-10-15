@@ -84,6 +84,7 @@ For some stations, we do not want to display the inventory of the station (i.e. 
         }
     }
 `
+
 showKeys tracks whether the player is close enough to interact with the station.
 
 ## Multiple items
