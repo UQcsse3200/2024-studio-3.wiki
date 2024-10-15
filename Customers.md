@@ -40,7 +40,7 @@ The following customer types have been implemented: Gorilla, Goose, Wolf, Monkey
 
 
 # **Spawning and Movement**
-### Spawning
+## Customer Spawning
 As only certain recipes can be created each day (based on the availability of ingredients, see [here](../wiki/Map-Layout)), only certain customers should be permitted to spawn on each day so that the player never has a customer spawn who they cannot make a meal for.
 
 The list of ingredients, recipes, and thus customers who are able to spawn on each day is as follows:
@@ -70,15 +70,13 @@ The list of ingredients, recipes, and thus customers who are able to spawn on ea
 - *Recipe(s):* all -> salad, steak meal, banana split, acai bowl, fruit salad
 - *Customers(s):* all -> John (goat), Silver (snow fox), Hank (gorilla), Moonki (monkey), Lewis (goose)
 
-### Movement
+## Customer Movement 
 Each customer sprite for the customer will be spawned at the entrance door of the restaurant as per given by Team 7 (maps) - see [Maps Design](https://github.com/UQcsse3200/2024-studio-3/wiki/Map-Design).
 
 **1, 2, 3, 4, 5** represent the positions that the customers can move to in order to place their order. They will stay in their position until their order is fulfilled or until their patience timer has reached 0 seconds - this result will impact the customer's patience and reputation for the next time that they respawn to order. 
 
 ![Image 28-8-2024 at 7 47 pm](https://github.com/user-attachments/assets/c4e63e55-5629-47dc-ba6e-8647830f5525)
 
-
-## Customer Movement 
 
 The `PathFollowTask` class is intended to manage an NPC's movements within a game. The objective of this task is to move the NPC, step by step, in a horizontal, vertical, or vice versa manner to a designated target place on the screen. Once it arrives at its destination, the NPC will cease its actions.
 
