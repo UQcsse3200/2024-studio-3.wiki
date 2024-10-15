@@ -1,9 +1,15 @@
 # Introduction
-Stations use an [InventoryComponent](../wiki/Inventory-System) to hold items placed into the station, but their inventories are displayed differently to the player Inventory. Instead of using an InventoryDisplay component, which is a UI component, they use a InventoryDisplayHoverComponent, which extends a RenderComponent. This component displays items in a station's inventory as small icons hovering above the station itself, as shown in the image below.
+Stations use an [InventoryComponent](../wiki/Inventory-System) to hold items placed into the station, but their inventories are displayed differently to the player Inventory. Instead of using an InventoryDisplay component, which is a UI component, they use subclass of StationHoverComponent, which extends a RenderComponent. StationHoverComponent is an abstract class that provides functionality that displays items in a station's inventory as small icons hovering above the station itself, as shown in the image below.
 
 ![image](https://github.com/user-attachments/assets/f6c50102-ef23-4aa3-b920-f79a162d6473)
 
 _A chopped is lettuce is displayed on the mixing bench (left), and a strawberry is display on the chopping board (right)_
+
+Each station type has a concrete display class that extends StationHoverComponent. For instance, chopping boards use a ChoppingBoardHoverComponent. While the inventory displaying functionality shown above is provided in the parent StationHoverComponent class, the concrete classes must implement specific key tooltips that display on the station when the player is able to interact with it.
+
+![image](https://github.com/user-attachments/assets/a0aec432-8804-46f7-bf0a-c82dd8c4bfbb)
+
+_Key tooltips are shown for the mixing bench the player can currently interact with, showing what buttons to press to take an item from the bench, rotate items, or combine them_
 
 Additionally, another crucial requirement for providing feedback to the player is to display the progress of chopped or cooked ingredients when they are placed on the chopping board or into a cooking station (i.e. oven, stove). To do this, a StationProgressDisplay component is used, which displays a small progress bar when an item placed on a station is being chopped/cooked, so the player can easily determine how close it is to completion. 
 
@@ -14,16 +20,71 @@ _A progress bar being shown for a lettuce ingredient while its being chopped. It
 These two display elements allow the full functionality of stations to be visualised, which is something that was lacking before as previously there were no visual indicators to determine what the stations were doing, apart from seeing that an item disappeared from the player's inventory when placing it into a station. These elements allow the storing and cook/chop functionality of the stations to be visualised, providing important information to the player, as well as making debugging easier during development. 
 Further details on how these components work and how to use them are detailed below
 
-# InventoryDisplayHoverComponent
+# StationHoverComponent 
 
-The InventoryDisplayHoverComponent is found in components/player. While this component is mainly used to display station inventories, it is designed so that it can be added to any entity, as long as that entity also has an [InventoryComponent](../wiki/Inventory-System). Note that the entity MUST have an InventoryComponent, otherwise the InventoryDisplayHoverComponent will not work.
-(disclaimer: technically, the entity also requires a PhysicsComponent as that is how the position of the entity is determined, which is used to find where to place the item icons). 
+The StationHoverComponent is found in components/station. It is an abstract class that provides station inventory display functionality, as well as most of the core logic for implementing tooltips. There are tooltip icons for the following actions in the game:
+ - [E] Place item, Take item, Dispose (replaces place for bins), Submit (replaces place for submission stations), Cook (replaces place for cooking stations)
+ - [K] Rotate items (for stations holding more than 1 item at once)
+ - [J] Combine items into a meal
+ - [Q] Chop item
 
-To add an InventoryDisplayHoverComponent, use the following:
+Since each station type has a different subset of applicable actions from this list, a concrete class has been created for each station type, extending StationHoverComponent. In each of these classes, the relevant tooltips are implemented for the station type. 
 
-`entity.addComponent(new InventoryDisplayHoverComponent());`
+This includes:
+ - BasketHoverComponent, for ingredient baskets
+ - BinHoverComponent, for bins
+ - ChoppingBoardHoverComponent, for chopping boards
+ - CookingHoverComponent, for cooking stations
+ - MixingBenchHoverComponent, for benches
+ - SubmitHoverComponent, for submission stations
 
-With this, any items stored in the InventoryComponent of the entity will be displayed as icons above the entity
+For instance, a ChoppingBoardHoverComponent can be added to a chopping board using the following:
+
+`entity.addComponent(new ChoppingBoardHoverComponent());`
+
+With this, any items stored in the InventoryComponent of the chopping board will be displayed as icons above the entity. 
+Chopping boards can support 3 action types: place, take and chop. Thus, if the player is able to place, take or chop an item on the chopping board, key tooltips will appear to notify of this:
+
+![image](https://github.com/user-attachments/assets/fe09db8a-0baf-4293-bc4c-cf302dd26333)
+
+_The player can take the item on the chopping board into their inventory by pressing E, or chop the item currently placed on the chopping board by pressing Q_
+
+## Extending the StationHoverComponent
+
+If you wish to create a new concrete class extending from StationHoverComponent for a new station type, it is quite simple. Most of the logic for tooltips is already set up in the abstract StationHoverComponent class, you just need to specify which actions to shown and when to show them. The abstract class already handles showing tooltips when the player is close enough to interact with the station.
+
+The main requirement is to implement the abstract method, `drawToolTips(SpriteBatch batch);`
+This method is called when the player is close enough to interact with the station. You can then call draw on the provided SpriteBatch parameter to draw the key tooltips when required. For instance, the following code is used to display the take key when the player's inventory is empty and the station's inventory has an item in it:
+
+`public void drawToolTips(SpriteBatch batch) {
+
+       inventory = entity.getComponent(InventoryComponent.class);
+
+        if (!hasItem && inventory.getSize() > 0) {
+            // player can take item
+            batch.draw(takeKeyImage,
+                    position.x,
+                    position.y + KEY_Y_OFFSET,
+                    KEY_WIDTH,
+                    KEY_HEIGHT
+            );
+        }
+    }`
+
+The hasItem member is a boolean that tracks whether the player is currently holding an item or not.
+
+For some stations, we do not want to display the inventory of the station (i.e. for bins, baskets, submission stations). By default, the base StationHoverComponent does display the inventory of the station it is added to, but this can be disabled for specific stations by overriding the draw() method and only calling drawToolTips() in it:
+
+`   @Override
+    public void draw(SpriteBatch batch)  {
+        if (entity == null || position == null || scale == null)
+            return;
+        if (this.showKeys) {
+            drawToolTips(batch);
+        }
+    }
+`
+showKeys tracks whether the player is close enough to interact with the station.
 
 ## Multiple items
 If there are multiple items stored in entity's inventory, the item icons will be stacked on top of each other, as shown below:
@@ -34,7 +95,7 @@ _The mixing bench is holding 3 items, which are displayed stacking on top of eac
 
 You may also notice the red border shown on the topmost item icon. This is displayed when there is more than 1 item displayed, highlighting the last item placed into the inventory. This is primarily used to indicate which item will be retrieved next when taking an item out of the station. Since station inventories use a stack-like structure, the next item to take out will be the last item put in (LIFO/FILO). 
 
-The mixing bench is currently the only station supporting this feature as it is the only station that can hold more than 1 item at a time. The mixing bench also has 'rotate' function which allows the player to press the 'k' key when near it to rotate the order of the items stored in its inventory (and thus changing the stack order). This will shift the order the items are displayed by the InventoryDisplayHoverComponent, rotating which item is at the top (i.e. is next to be taken out), allowing the player to take out any item in the mixing bench without having to take out any items placed after it first. This makes interacting with the mixing station quicker and smoother. 
+The mixing bench is currently the only station supporting this feature as it is the only station that can hold more than 1 item at a time. The mixing bench also has 'rotate' function which allows the player to press the 'k' key when near it to rotate the order of the items stored in its inventory (and thus changing the stack order). This will shift the order the items are displayed by the StationHoverComponent, rotating which item is at the top (i.e. is next to be taken out), allowing the player to take out any item in the mixing bench without having to take out any items placed after it first. This makes interacting with the mixing station quicker and smoother. 
 
 https://github.com/user-attachments/assets/72292580-0cf5-41aa-b786-a8cce1d022ff
 
@@ -43,9 +104,9 @@ _Demo showing placing items into the mixing station and rotating them to change 
 # StationProgressDisplay
 
 The StationProgressDisplay is found in components/station. To use this component, add it to an entity that has a StationItemHandlerComponent (which is component used in station entities). Note that the entity MUST have a StationItemHandlerComponent, otherwise the StationProgressDisplay will not work.
-(disclaimer: like the InventoryDisplayHoverComponent, the entity also requires a PhysicsComponent to determine the position of the entity). 
+(disclaimer: the entity also requires a PhysicsComponent to determine the position of the entity). 
 
-To add a StationItemHandlerComponent, use the following:
+To add a StationProgressDisplay, use the following:
 `entity.addComponent(new StationProgressDisplay());`
 
 This component displays a progress bar indicating the chop/cook percentage of the item held in the station. The progress bar will only display if there is an item currently placed in the station inventory, and if the item has a ChopIngredientComponent or a CookIngredientComponent. The display will update as the chop/cook percentage of the item increases, which can be seen in the demo below.
