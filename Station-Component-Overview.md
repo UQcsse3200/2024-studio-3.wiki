@@ -13,9 +13,8 @@ Functionality to provide animations to the stations also exits in the form of th
 
 # UML Diagram
 The UML here shows the relationships each of the components in the station overview, as well as relevant components from the [Ingredient Stations](https://github.com/UQcsse3200/2024-studio-3/wiki/Ingredient-Stations), [Processing Stations](https://github.com/UQcsse3200/2024-studio-3/wiki/Processing-Stations) and [Combining Stations](https://github.com/UQcsse3200/2024-studio-3/wiki/Combining-Stations).
-![image](https://github.com/user-attachments/assets/e6fa36a1-0770-45c0-8d28-3b95a29773d5)
 
-
+![image](https://github.com/user-attachments/assets/de74f9c2-154f-47ab-abe8-0d86052ad5aa)
 
 
 # Station Item Handler Component:
