@@ -57,7 +57,7 @@ If you accept, you will start the next day with some extra bit of cash, and wont
 
 ## Money laundering icon
 ![laundering_icon](https://github.com/user-attachments/assets/dc5a28af-4c91-48d5-9835-17f869fb2ae4)
-a906-8048-4d1e-9e38-5aa65ff73d1e)
+
 
 
 
