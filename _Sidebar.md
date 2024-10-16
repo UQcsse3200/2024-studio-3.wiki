@@ -258,6 +258,8 @@
 
 [Docket Line Display](https://github.com/UQcsse3200/2024-studio-3/wiki/DocketLineDisplay)
 
+[Docket Meal Display](https://github.com/UQcsse3200/2024-studio-3/wiki/Docket-Meal-Display)
+
 ## Troubleshooting
 
 [MacOS Setup Guide](MacOS-Setup-Guide)
