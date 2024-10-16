@@ -264,6 +264,8 @@
 
 [Order Actions](https://github.com/UQcsse3200/2024-studio-3/wiki/Order-Actions)
 
+[Recipe](https://github.com/UQcsse3200/2024-studio-3/wiki/Recipie) 
+
 ## Troubleshooting
 
 [MacOS Setup Guide](MacOS-Setup-Guide)
