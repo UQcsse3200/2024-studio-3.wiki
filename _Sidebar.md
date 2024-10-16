@@ -88,7 +88,6 @@
 
   * [Map Design](Map-Design)
   * [Map Layout](Map-Layout)
-  * [Map UI](Map-UI)
 </details>
 
 <details>
