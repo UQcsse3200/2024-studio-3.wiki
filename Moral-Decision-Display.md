@@ -36,21 +36,25 @@ For each moral decision (total 4), a different screen is created for each one. T
 - `loadAssets()`: Preloads the necessary textures (backgrounds, character sprites, and icons) using the ResourceService to ensure the assets are ready before the cutscene begins.
 - `createEntities()`: Placeholder method for creating specific entities related to the cutscene, if needed in future expansions of the game.
 
-# MoralDayOne
-![moneylaunder copy](https://github.com/user-attachments/assets/d33962c5-4ab1-4bf4-a58a-6c843bcbd8b5)
+# MoralDayOne & MoralDayOne with yes/no
+![Screenshot 2024-10-17 at 1 44 35 am](https://github.com/user-attachments/assets/0e9d2a16-9e67-4299-8276-fa3c80ef7659)
+![Screenshot 2024-10-17 at 1 44 54 am](https://github.com/user-attachments/assets/949326fb-3057-4374-99b1-8f3d78aa66b0)
 
 
-# MoralDayTwo
-![gamblingnight copy](https://github.com/user-attachments/assets/afafd346-7acb-4033-9d0a-8362bd22fc5a)
+# MoralDayTwo & MoralDayTwo with yes/no
+![Screenshot 2024-10-17 at 1 46 07 am](https://github.com/user-attachments/assets/c55db906-a2c3-4c46-9106-1bd264733035)
+![Screenshot 2024-10-17 at 1 46 23 am](https://github.com/user-attachments/assets/189c2e12-5ae5-407b-b854-9f02a5e17851)
 
 
-# MoralDayThree
-![wanted copy](https://github.com/user-attachments/assets/85e95819-7f41-45d7-b8aa-eda2903d3b56)
+# MoralDayThree & MoralDayThree with yes/no
+![Screenshot 2024-10-17 at 1 47 21 am](https://github.com/user-attachments/assets/998824eb-5b46-4c38-926f-9d3a9766c17a)
+![Screenshot 2024-10-17 at 1 47 36 am](https://github.com/user-attachments/assets/1420fc1c-6545-4d1d-a920-42f2e0058213)
 
 
 
-# MoralDayFour
-![drugs copy](https://github.com/user-attachments/assets/bf02a403-9706-4711-ae46-67f0e3009187)
+# MoralDayFour & MoralDayFour with yes/no
+![Screenshot 2024-10-17 at 1 48 31 am](https://github.com/user-attachments/assets/ca00cc6e-8d51-494a-b1c7-4675355d4a88)
+![Screenshot 2024-10-17 at 1 49 03 am](https://github.com/user-attachments/assets/a94c49e8-f764-4201-bdc4-5cc5d84bfa6b)
 
 
 
@@ -73,6 +77,7 @@ UML diagram of MoralDayThree (follows same structure of MoralDayOne)
 UML diagram of MoralDayFour (follows same structure of MoralDayOne)
 
 <img width="111" alt="image" src="https://github.com/user-attachments/assets/8e61451c-7e93-495c-b4ad-5cf1dab7d495">
+
 
 
 
