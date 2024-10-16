@@ -25,5 +25,4 @@ Inspiration from Overcooked
 ![image](https://github.com/user-attachments/assets/c3941485-667c-498f-9a56-2526f33b9aa1)
 
 ### Implementation
-Each UI component was added by creating a container in a certain area and padding it to fit appropriately within the game area.
-
+`PlayerStatsDisplay` - This file was modified by creating a container in a certain area and padding it to fit appropriately within the game area
