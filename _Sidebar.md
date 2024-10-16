@@ -114,6 +114,7 @@
   * [Upgrades](Upgrades)
   * [Test plan for RandomComboService](RandomComboService)
   * [Test plan for LoanUpgrade](LoanUpgrade)
+  * [Test plan for UpgradesDisplay](UpgradesDisplay)
 </details>
 
 <details>
