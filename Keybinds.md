@@ -3,7 +3,7 @@ There is a button on MainGameScreen which can be clicked to show the list of key
 <img width="386" alt="image" src="https://github.com/user-attachments/assets/310f00b5-9163-4a6f-84e7-a09c17dc7479">
 
 
-### List of Keybinds
+# List of Keybinds
 
 Movement
 - `WASD` and `up` `down` `left` `right` - move player
