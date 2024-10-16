@@ -266,6 +266,8 @@
 
 [Recipe](https://github.com/UQcsse3200/2024-studio-3/wiki/Recipie) 
 
+[Ticket Details Component](https://github.com/UQcsse3200/2024-studio-3/wiki/Ticket-Details-Component)
+
 ## Troubleshooting
 
 [MacOS Setup Guide](MacOS-Setup-Guide)
