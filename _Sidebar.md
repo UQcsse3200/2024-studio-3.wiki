@@ -48,12 +48,7 @@
   <summary>Ordering System</summary>
 
   * [Ordering System Overview](Ordering-System-Overview)
-  * [Test Plan for MainGameOrderTicketDisplay](Test-Plan-for-MainGameOrderTicketDisplay)
-  * [Test Plan for MainGameOrderBtnDisplay](Test-Plan-for-MainGameOrderBtnDisplay)
-  * [Test Plan for Docket](Test-Plan-for-Docket)
-  * [Test Plan for DocketLineDisplay](Test-Plan-for-DocketLineDisplay)
-  * [Test Plan for OrderActions](Test-Plan-for-OrderActions)
-  * [Ticket Details](Ticket-Details)
+ 
 </details>
 
 <details>
@@ -273,6 +268,18 @@
 [Keybinds](https://github.com/UQcsse3200/2024-studio-3/wiki/Keybinds)
 
 [Keybinds Test Plan](https://github.com/UQcsse3200/2024-studio-3/wiki/Keybinds-Test-Plan)
+
+[Test Plan for MainGameOrderTicketDisplay](Test-Plan-for-MainGameOrderTicketDisplay)
+
+[Test Plan for MainGameOrderBtnDisplay](Test-Plan-for-MainGameOrderBtnDisplay)
+
+[Test Plan for Docket](Test-Plan-for-Docket)
+
+[Test Plan for DocketLineDisplay](Test-Plan-for-DocketLineDisplay)
+
+[Test Plan for OrderActions](Test-Plan-for-OrderActions)
+
+[Ticket Details](Ticket-Details)
 
 ## Troubleshooting
 
