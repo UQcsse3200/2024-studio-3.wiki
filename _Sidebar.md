@@ -115,6 +115,7 @@
   * [Test plan for RandomComboService](RandomComboService)
   * [Test plan for LoanUpgrade](LoanUpgrade)
   * [Test plan for UpgradesDisplay](UpgradesDisplay)
+  * [Test plan for RageUpgrade](RageUpgrade)
 </details>
 
 <details>
