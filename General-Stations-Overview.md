@@ -59,7 +59,7 @@ Each station requires a set of components for it to function as required. Look a
 
 - `TextureRenderComponent` - this renders the image 
 
-- `PhysicsComponent` & `ColliderComponent` - this enables collisions with the station and hitboxes to 
+- `PhysicsComponent` & `ColliderComponent` - this enables collisions with the station and hitboxes to identify interactions
 
 - `StationItemHandlerComponent` - which allows the station to interact with items
 
