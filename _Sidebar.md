@@ -156,11 +156,6 @@
   <summary>Game Interactions Tutorial</summary>
 
   * [Game Interactions Tutorial](Game-Interactions-Tutorial-Overview)
-  * [Test Plan for Tutorial](https://github.com/UQcsse3200/2024-studio-3/wiki/Test-Plan-for-Tutorial)
-  * [Keybinds](https://github.com/UQcsse3200/2024-studio-3/wiki/Keybinds)
-  * [Keybinds Test Plan](https://github.com/UQcsse3200/2024-studio-3/wiki/Keybinds-Test-Plan)
-
-
 
 </details>
 
@@ -168,8 +163,6 @@
   <summary>Backstory Cutscenes</summary>
 
   * [Backstory Cutscenes](Backstory-Cutscenes)
-  * [BackstoryCutscene Test Plan](BackstoryCutscene-Test-Plan)
-  * [BackstoryCutsceneDisplay Test Plan](BackstoryCutsceneDisplay-Test-Plan)
 </details>
 
 
@@ -270,6 +263,16 @@
 [Recipe](https://github.com/UQcsse3200/2024-studio-3/wiki/Recipie) 
 
 [Ticket Details Component](https://github.com/UQcsse3200/2024-studio-3/wiki/Ticket-Details-Component)
+
+[BackstoryCutscene Test Plan](BackstoryCutscene-Test-Plan)
+
+[BackstoryCutsceneDisplay Test Plan](BackstoryCutsceneDisplay-Test-Plan)
+
+[Test Plan for Tutorial](https://github.com/UQcsse3200/2024-studio-3/wiki/Test-Plan-for-Tutorial)
+
+[Keybinds](https://github.com/UQcsse3200/2024-studio-3/wiki/Keybinds)
+
+[Keybinds Test Plan](https://github.com/UQcsse3200/2024-studio-3/wiki/Keybinds-Test-Plan)
 
 ## Troubleshooting
 
