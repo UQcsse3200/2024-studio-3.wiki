@@ -79,6 +79,9 @@ UML diagram of MoralDayFour (follows same structure of MoralDayOne)
 <img width="111" alt="image" src="https://github.com/user-attachments/assets/8e61451c-7e93-495c-b4ad-5cf1dab7d495">
 
 
+Sequence Diagram of the general MoralDayX sequence
+![sequence diagram for moralday class](https://1drv.ms/i/c/0dac0ba03d0bad45/ERR4yRQ4y-NNhOZXbzJrCYkBChf8UFawAxDLuyiyT87Lng?e=ehqA5U)
+
 
 
 
