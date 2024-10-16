@@ -15,6 +15,7 @@ The placement of the new UI would have to be somewhere that is still readable wi
 
 ### Inspiration
 Inspiration from Overcooked
+
 ![image](https://github.com/user-attachments/assets/713d12bf-2d17-413d-b70a-5e177374853d)
 
 # Implementation of the UI
