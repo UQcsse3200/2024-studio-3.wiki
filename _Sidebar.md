@@ -262,6 +262,8 @@
 
 [Main Game Order Button Display](https://github.com/UQcsse3200/2024-studio-3/wiki/Main-Game-Order-Button-Display)
 
+[Order Actions](https://github.com/UQcsse3200/2024-studio-3/wiki/Order-Actions)
+
 ## Troubleshooting
 
 [MacOS Setup Guide](MacOS-Setup-Guide)
