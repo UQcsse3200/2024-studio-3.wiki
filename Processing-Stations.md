@@ -37,15 +37,15 @@ Steak
 
 
 # Station Submission Component
-
-## Sequence Diagram
-![image](https://github.com/user-attachments/assets/31012d0d-2f4a-44b2-be28-682219b381be)
-
-## Overview
-
 The submission component is the station where the player can submits an item which will be marked against the criteria given from the selected customer.
 This station used an animation to clearly identify where meals need to be submitted by the player. It's initialised to retrieve the ticketDetails class using the ServiceLocator so that it can be called to compare against the items submitted by the player.
  
 Interactions with the station are handled in `handleInteraction()` by getting the first item in the players inventory and removing it (as well as it's display in the game). After this, it submits to an external function (`submitMeal`) which is where the item submitted by the player will be graded against the item that was wanted.
 
 How the item that was wanted by the customer can be determined is further discussed in the ticket detail wiki page [here](https://github.com/UQcsse3200/2024-studio-3/wiki/Ticket-Details). 
+
+## Sequence Diagram
+
+<img src="https://github.com/user-attachments/assets/31012d0d-2f4a-44b2-be28-682219b381be" width="600" alt="Your image description">
+
+
