@@ -9,22 +9,22 @@ Movement
 - `WASD` and `up` `down` `left` `right` - move player
 
 Interactions
-- `e` - pick up / put down / interact
-- `q` - chop
+- `e` - Pick up / Put down / Interact
+- `q` - Chop
 
 Screens
-- `p` - end day screen
-- `ESC` - pause 
-- `F1` - debug terminal
+- `p` - End day screen
+- `ESC` - Pause 
+- `F1` - Debug terminal
+- `0` - Recipe card
 
 Enter
 - `enter` - Cutscene skip and scroll
-- `enter` - start game after completing tutorial
-- `enter` - recipe card display
-- `enter` - text display
+- `enter` - Start game after completing tutorial
+- `enter` - Text display
 
 Dockets:
-- `[` `]` - move dockets
+- `[` `]` - Move dockets, left and right, respectively
 
 Upgrades:
 - `L` - Loan upgrade (increases currency)
