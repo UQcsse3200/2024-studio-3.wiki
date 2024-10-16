@@ -254,6 +254,8 @@
 
 [Cutscene Area](https://github.com/UQcsse3200/2024-studio-3/wiki/CutsceneArea-TestPlan)
 
+[Docket](https://github.com/UQcsse3200/2024-studio-3/wiki/Docket)
+
 ## Troubleshooting
 
 [MacOS Setup Guide](MacOS-Setup-Guide)
