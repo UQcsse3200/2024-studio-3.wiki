@@ -69,7 +69,7 @@ UML diagram of MoralDayTwo (follows same structure of MoralDayOne)
 
 UML diagram of MoralDayThree (follows same structure of MoralDayOne)
 
-<img width="149" alt="Screenshot 2024-10-02 at 10 34 16 pm" src="https://github.com/user-attachments/assets/a0c60edd-0b4e-4954-853a-230d0880219a">
+<img width="111" alt="image" src="https://github.com/user-attachments/assets/688ba31e-515f-4b50-86e1-dc0fb2a20be6">
 
 UML diagram of MoralDayFour (follows same structure of MoralDayOne)
 
