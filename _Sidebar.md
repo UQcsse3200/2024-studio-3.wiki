@@ -240,6 +240,8 @@
 
 [Station Meal Component](https://github.com/UQcsse3200/2024-studio-3/wiki/Test-Plan-for-Station-Meal-Component)
 
+[Station Progress Display](https://github.com/UQcsse3200/2024-studio-3/wiki/Test-Plan-for-Station-Progress-Display)
+
 [Keyboard Input Component](KeyboardInputComponent)
 
 [Fire Extinguisher Handler Component](Test-Plan-for-FireExtinguisherHandlerComponent)
