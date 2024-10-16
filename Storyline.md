@@ -25,8 +25,20 @@ All artwork designed by Caleb Murphy
 # Chef Back to Cam
 ![Back to Cam Chef](https://github.com/UQcsse3200/2024-studio-3/blob/main/source/core/assets/images/Cutscenes/Character%20Artwork/player_sprite_back_turned.png)
 
+# Racoon drug dealer (by Amber Team 8)
+![racoon](https://github.com/user-attachments/assets/0dc44c88-23ec-464e-a4ed-7040066f8fcd)
+
+
+
 # Exclamation Mark - Taken from [here](https://www.dreamstime.com/pixel-bit-exclamation-mark-punctuation-vector-illustration-pixelated-special-symbol-pixel-bit-exclamation-mark-punctuation-image281124218)
 ![Exclamation Mark](https://github.com/UQcsse3200/2024-studio-3/blob/main/source/core/assets/images/Cutscenes/ExclamationMark.png)
+
+# Yes button (by Amber Team 8)
+![yes_icon](https://github.com/user-attachments/assets/a0799e8b-b86f-4d00-8aca-98df8b9418d9)
+
+
+# No button (by Amber Team 8)
+![no_icon](https://github.com/user-attachments/assets/7d505a17-e371-4839-8149-57b70d47e2f3)
 
 
 # Introduction / Day 1
@@ -44,7 +56,8 @@ The rhino boss has already notified the press about the opening of this new rest
 If you accept, you will start the next day with some extra bit of cash, and wont need to worry as much about making the budget. But is this the right thing to do?
 
 ## Money laundering icon
-![launder](https://github.com/user-attachments/assets/cbf3a906-8048-4d1e-9e38-5aa65ff73d1e)
+![laundering_icon](https://github.com/user-attachments/assets/dc5a28af-4c91-48d5-9835-17f869fb2ae4)
+a906-8048-4d1e-9e38-5aa65ff73d1e)
 
 
 
@@ -56,7 +69,7 @@ The whole animal kingdom wants a chance to see a human somehow run a restaurant.
 The rhino boss is impressed, you handled the influx of customers well, for a human. The restaurant is the talk of the town, everyone wants a piece of it even the boss himself. Tonight, he wants to hold a gambling night with his buddies. They stole some money from some small group of sheep, they don't need it more than I need fun. Will you hold this gambling night or is it wrong to give him a place to use his exploited winnings.
 
 ## Gambling night icon
-![gambling](https://github.com/user-attachments/assets/d61ece2c-0183-4c1a-a6d8-309c17356d59)
+![gambling_icon](https://github.com/user-attachments/assets/11863e4e-0058-4035-a1cb-712274a88685)
 
 
 
@@ -68,7 +81,7 @@ You need to pass a test, there will be 5 orders, that if not made exactly as ord
 The Rhino Boss was not impressed that the health inspector was looking into his enterprise. He might not like you, but he hates anyone trying to ruin his fun. He knows the health inspector will come back tomorrow, and he wants you to put some poison in the meal. If you accept, the meal will automatically be poisoned when you make it. Do you take you anger out on the health inspector for having a stressful day, or do you not let a mob boss dictate who lives in the world or not.
 
 ## Kill icon
-![kill](https://github.com/user-attachments/assets/e17ad1cd-6e53-43d3-8e31-f9d21036ad17)
+![kill_icon](https://github.com/user-attachments/assets/baef73f3-54e3-46cc-b78f-6abd1ea3ec69)
 
 
 
@@ -80,7 +93,8 @@ The animal kingdom has had enough of humans. The humor has worn off and they are
 The Rhino Boss is becoming fond you a little. He always dealt with his stress through drugs and thinks that you could benefit as well. You will be able to work and cook faster than you otherwise could but are you willing to stoop that low.
 
 ## Drug icon
-![drugs](https://github.com/user-attachments/assets/da1f0156-95aa-4359-a72c-07dc801df1be)
+![drug_icon](https://github.com/user-attachments/assets/5f2db7f6-eeba-45ff-8bc1-164241989773)
+
 
 
 # Day 5
