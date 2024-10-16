@@ -116,6 +116,7 @@
   * [Test plan for LoanUpgrade](LoanUpgrade)
   * [Test plan for UpgradesDisplay](UpgradesDisplay)
   * [Test plan for RageUpgrade](RageUpgrade)
+  * [Test plan for SpeedBoostUpgrade](SpeedBoostUpgrade)
 </details>
 
 <details>
