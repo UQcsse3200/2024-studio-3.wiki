@@ -9,12 +9,9 @@ The following goes into the process of the user interacting with a chopping stat
 
 The Station Cooking works the exact same way with the exact same process, with different files being used. Instead it utilizes StationCookingComponent instead of StationChoppingComponent, CookIngredientComponent instead of ChopIngredientComponent, and uses the "cookIngredient" and "stopCookingIngredient" as listeners/triggers. 
 
-![image](https://github.com/user-attachments/assets/829ba73b-e27c-4a54-8e93-f868720c5b58)
-
+<img src="https://github.com/user-attachments/assets/829ba73b-e27c-4a54-8e93-f868720c5b58" width="600" alt="Your image description">
 
 # Station Chopping Component
-
-
 
 
 ## Overview: 
