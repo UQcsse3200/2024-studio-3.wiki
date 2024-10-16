@@ -27,6 +27,3 @@ Inspiration from Overcooked
 ### Implementation
 Each UI component was added by creating a container in a certain area and padding it to fit appropriately within the game area.
 
-### Evaluation
-Shown in the image above, 
-
