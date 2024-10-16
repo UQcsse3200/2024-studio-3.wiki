@@ -117,6 +117,7 @@
   * [Test plan for UpgradesDisplay](UpgradesDisplay)
   * [Test plan for RageUpgrade](RageUpgrade)
   * [Test plan for SpeedBoostUpgrade](SpeedBoostUpgrade)
+  * [Test plan for DancePartyUpgrade](DancePartyUpgrade)
 </details>
 
 <details>
