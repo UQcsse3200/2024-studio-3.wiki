@@ -11,7 +11,7 @@ For each moral decision (total 4), a different screen is created for each one. T
 # Key Features
 
 1. **Scene Setup**: The class creates two key scenes, which introduce the moral dilemma and the player's decision. Each scene displays specific background images, characters, and dialogue related to the story.
-2. **Customizable Scene Text**: The class allows for customizable dialogue through `sceneText`, which provides the Mafia Boss's dialogue and instructions for player input.
+2. **Customisable Scene Text**: The class allows for customisable dialogue through `sceneText`, which provides the Mafia Boss's dialogue and instructions for player input.
 3. **Multiple Visual Elements**: Scenes feature various images, such as the Mafia Boss character, decision icons (yes/no), and thematic icons representing the dilemma (e.g., laundering money). Each image has a defined position and scale for proper in-game display.
 4. **Asset Management**: The class efficiently manages the loading and display of textures, including background images, character artwork, and icons, via the `ResourceService`. The assets are preloaded to ensure smooth cutscene transitions.
 5. **Modular Design**: The class structure is modular, making it easy to adapt the cutscene for future days (e.g., MoralDay2, MoralDay3) with minimal changes in dialogue and image paths, while maintaining the core logic.
@@ -26,7 +26,7 @@ For each moral decision (total 4), a different screen is created for each one. T
 
 # Constructor
 
-- `MoralDay1Cutscene()`: Initializes the cutscene by calling the parent constructor from the `Cutscene` class and preparing the scenes to be shown.
+- `MoralDayXCutscene()`: Initialises the cutscene by calling the parent constructor from the `Cutscene` class and preparing the scenes to be shown.
 
 # Methods
 
