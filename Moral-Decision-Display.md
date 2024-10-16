@@ -6,38 +6,35 @@ In the updated moral system, players must make decisions that affect the next da
 
 # MoralDayX
 
-For each moral decision (total 4), a different screen is created for each one. These classes have the same core code, but changes in background image to represent the choice being given to the player, as well as character dialogue. The classes are named MoralDayOne, MoralDayTwo, MoralDayThree, MoralDayFour - and hence will be referred to as MoralDayX. (this may be simplified in future sprints to extend the CutScene class). 
+For each moral decision (total 4), a different screen is created for each one. These classes have the same core code, but changes in background image to represent the choice being given to the player, as well as character dialogue. The classes are named MoralDay1Cutscene, MoralDay2Cutscene, MoralDay3Cutscene, MoralDay4Cutscene - and hence will be referred to as MoralDayX.
 
 # Key Features
 
-1. **Visibility Control**: The screen can be toggled between visible and hidden states using the `toggleVisibility` method, which also controls the game’s pause and resume functionality.
-2. **Background and UI Layout**: The layout is structured using a table, allowing flexibility in adding background images, buttons, and labels.
-3. **Question Display**: The moral dilemma is customisable via the `setQuestion` method, letting the game dynamically change the decision text.
-4. **Event-Driven Activation**: The screen is activated through event listeners, such as the end of a day (`TOMORAL` event), making the UI reactive to in-game events.
+1. **Scene Setup**: The class creates two key scenes, which introduce the moral dilemma and the player's decision. Each scene displays specific background images, characters, and dialogue related to the story.
+2. **Customizable Scene Text**: The class allows for customizable dialogue through `sceneText`, which provides the Mafia Boss's dialogue and instructions for player input.
+3. **Multiple Visual Elements**: Scenes feature various images, such as the Mafia Boss character, decision icons (yes/no), and thematic icons representing the dilemma (e.g., laundering money). Each image has a defined position and scale for proper in-game display.
+4. **Asset Management**: The class efficiently manages the loading and display of textures, including background images, character artwork, and icons, via the `ResourceService`. The assets are preloaded to ensure smooth cutscene transitions.
+5. **Modular Design**: The class structure is modular, making it easy to adapt the cutscene for future days (e.g., MoralDay2, MoralDay3) with minimal changes in dialogue and image paths, while maintaining the core logic.
 
 # Fields
 
-- `layout (Table)`: Manages the layout of UI elements for the moral decision screen.
-- `moralStep (int)`: Tracks the progress of moral decision events or tutorials.
-- `isVisible (boolean)`: Indicates whether the moral decision screen is visible.
-- `game (MainGameScreen)`: Provides access to the main game screen, enabling pausing/resuming based on the visibility of the decision screen.
-- `backgroundImage (Image)`: Stores the background image for the moral decision screen.
-- `question (String)`: The text of the moral dilemma or question displayed to the player.
+- `textures (String[])`: Stores file paths to the background images used in the cutscene.
+- `animations (String[])`: Placeholder for animations, if required in future scenes.
+- `images (String[])`: Stores file paths for character sprites, moral icons, and decision icons.
+- `scenes (Array<Scene>)`: Contains the individual scenes that make up the cutscene, each with its own dialogue and visual elements.
+
 
 # Constructor
 
-- `MoralDayOne()`: Initialises the class, setting up references to the game screen and setting initial visibility to `false`.
+- `MoralDay1Cutscene()`: Initializes the cutscene by calling the parent constructor from the `Cutscene` class and preparing the scenes to be shown.
 
 # Methods
 
-- `create()`: Initialises the layout for the UI, setting up background images, labels, buttons, and attaching event listeners to trigger the moral decision screen when certain game events occur (e.g., the end of a day in the game).
-- `setQuestion(String question)`: Updates the question displayed on the moral decision screen, returning `true` to confirm the update.
-- `show()`: Makes the moral decision screen visible, pausing the game when the screen is shown.
-- `hide()`: Hides the screen and resumes the game, signalling the end of the decision.
-- `toggleVisibility(int day)`: Toggles between showing and hiding the moral decision screen based on its current state.
-- `getVisible()`: Returns the current visibility status of the screen.
-- `draw(SpriteBatch batch)`: Placeholder for rendering, with drawing handled by the stage.
-- `setStage(Stage stage)`: Placeholder method for integrating the UI with the stage.
+- `setupScenes()`: This method sets up the two main scenes (createScene and createScene2), each with its own set of dialogue and visual elements.
+- `createScene()`: The first scene presents the player with dialogue from the Mafia Boss about laundering money, setting up the moral dilemma. It also displays the Mafia Boss character and thematic icons.
+- `createScene2()`: The second scene gives the player instructions to press "yes" or "no" to make their decision. It displays decision icons (yes/no) and the Mafia Boss character.
+- `loadAssets()`: Preloads the necessary textures (backgrounds, character sprites, and icons) using the ResourceService to ensure the assets are ready before the cutscene begins.
+- `createEntities()`: Placeholder method for creating specific entities related to the cutscene, if needed in future expansions of the game.
 
 # MoralDayOne
 ![moneylaunder copy](https://github.com/user-attachments/assets/d33962c5-4ab1-4bf4-a58a-6c843bcbd8b5)
