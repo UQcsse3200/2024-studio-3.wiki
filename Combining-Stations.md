@@ -4,7 +4,8 @@ These are relating to stations where items are being combined, for example those
 
 ## Sequence Diagram:
 Here you can see the process done when using rotating and combining interactions on a combining station. 
-![image](https://github.com/user-attachments/assets/3dda0e15-6c61-45e5-9975-fa6dfa9779f4)
+
+<img src="https://github.com/user-attachments/assets/3dda0e15-6c61-45e5-9975-fa6dfa9779f4" width="600" alt="Your image description">
 
 ## Overview: 
 
