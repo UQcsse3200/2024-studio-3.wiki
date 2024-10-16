@@ -53,64 +53,16 @@ Items not wanted by the player can be placed in here, and they will be removed f
 The fire extinguisher can be picked up by the player and used to put out fires created from stoves and ovens overheating. 
 
 ## StationFactory
-Stations are defined within StationFactory.Java
+Stations are defined within StationFactory.Java, this is where stations are created. This creation code is called in the ForestGameArea.java, which is where we spawn our entities.
 
-For example to create a new station:
-```java
-  public static Entity createExample() {
-    Entity example = new Entity()
-        .addComponent(new TextureRenderComponent("images/stations/example.png"))
-        .addComponent(new PhysicsComponent())
-        .addComponent(new ColliderComponent().setLayer(PhysicsLayer.OBSTACLE))
-        .addComponent(new StationItemHandlerComponent("example", new ArrayList<>()));
+Each station requires a set of components for it to function as required. Look at functions in StationFactory for examples of components, and for further explanation of them check the corresponding wiki pages, but the main ones are: 
 
+- `TextureRenderComponent` - this renders the image 
 
-    example.getComponent(PhysicsComponent.class).setBodyType(BodyType.StaticBody);
-    example.getComponent(TextureRenderComponent.class).scaleEntity();
-    example.scaleHeight(1.5f);
+- `PhysicsComponent` & `ColliderComponent` - this enables collisions with the station and hitboxes to 
 
-    PhysicsUtils.setScaledCollider(example, 0.3f, 0.2f);
-    
-    return example;
-}
-```
-1. Start with a standard new entity with `TextureRenderComponent`,`PhysicsComponent`,`ColliderComponent`
-2. Add a `StationItemHandlerComponent` which allows the station to interact with items
-The above code refers to a basic station which does not have any animations. For an station with an attached animation the following code strcuture should be used:
-```java
-public static Entity createOven() {
-    AnimationRenderComponent animator =
-            new AnimationRenderComponent(ServiceLocator.getResourceService().getAsset("images/stations/oven/oven.atlas", TextureAtlas.class));
-    System.out.println("Adding Oven animation");
-    animator.addAnimation("Oven", 0.2f, Animation.PlayMode.LOOP);
-    animator.addAnimation("OvenDefault", 0.2f, Animation.PlayMode.LOOP);
-    
-    
-    Entity oven = new Entity()
-       
-        .addComponent(new PhysicsComponent())
-        .addComponent(new ColliderComponent().setLayer(PhysicsLayer.OBSTACLE))
-        .addComponent(new InteractionComponent(PhysicsLayer.INTERACTABLE))
-        .addComponent(new TooltipsDisplay())
-        .addComponent(new StationCookingComponent())
-        .addComponent(new StationItemHandlerComponent("oven", new ArrayList<>()))
-        .addComponent(new InventoryComponent(1, 0));
+- `StationItemHandlerComponent` - which allows the station to interact with items
 
-    
-    oven.scaleHeight(0.64f);
-    PhysicsUtils.setScaledCollider(oven, 1f, 1f);
-
-    // Add station reference
-    PhysicsComponent physicsComponent = oven.getComponent(PhysicsComponent.class);
-    Body body = physicsComponent.getBody();
-    body.setUserData(oven);
-    oven.addComponent(animator);
-    animator.startAnimation("Oven");
-    return oven;
-  }
-```
-
-This creation code is called in the ForestGameArea.java, which is where we spawn our entities.
-
+- `AnimationRenderComponent` - this animates the station, if the station needs to be animated
 
 
