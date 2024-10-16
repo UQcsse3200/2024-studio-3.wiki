@@ -260,6 +260,8 @@
 
 [Docket Meal Display](https://github.com/UQcsse3200/2024-studio-3/wiki/Docket-Meal-Display)
 
+[Main Game Order Button Display](https://github.com/UQcsse3200/2024-studio-3/wiki/Main-Game-Order-Button-Display)
+
 ## Troubleshooting
 
 [MacOS Setup Guide](MacOS-Setup-Guide)
