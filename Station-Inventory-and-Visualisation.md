@@ -51,7 +51,7 @@ _The player can take the item on the chopping board into their inventory by pres
 
 ## Extending the StationHoverComponent
 
-If you wish to create a new concrete class extending from StationHoverComponent for a new station type, it is quite simple. Most of the logic for tooltips is already set up in the abstract StationHoverComponent class, you just need to specify which actions to shown and when to show them. The abstract class already handles showing tooltips when the player is close enough to interact with the station.
+If you wish to create a new concrete class extending from StationHoverComponent for a new station type, it is quite simple. Most of the logic for tooltips is already set up in the abstract StationHoverComponent class, you just need to specify which actions to show and when to show them. The abstract class already handles showing tooltips when the player is close enough to interact with the station.
 
 The main requirement is to implement the abstract method, `drawToolTips(SpriteBatch batch);`
 This method is called when the player is close enough to interact with the station. You can then call draw on the provided SpriteBatch parameter to draw the key tooltips when required. For instance, the following code is used to display the take key when the player's inventory is empty and the station's inventory has an item in it:
