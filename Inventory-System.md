@@ -54,7 +54,7 @@ Once both an InventoryDisplay and InventoryComponent are added to an Entity, you
 **UPDATE: This functionality has been scrapped as the InventoryDisplay is not longer intended to be used as a general component (it now should only be used for the player inventory). For an inventory display component usable by stations, see [StationHoverComponent](../wiki/Station-Inventory-and-Visualisation/#StationHoverComponent).**
 
 # Displaying Station Inventories
-Station inventories (and other entities with an InventoryComponent) have their inventories displayed differently. See [Station Inventory and Visualisation](../wiki/Station-Inventory-and-Visualisation)
+Station inventories have their inventories displayed differently. See [Station Inventory and Visualisation](../wiki/Station-Inventory-and-Visualisation)
 
 # UML Class Diagram
 The UML Class Diagram provides a visual guide to understanding the conceptual design behind the inventory system component. At this current moment in time, the UML Diagram only serve to represent a surface level of accuracy with the real inventory component. This is due to the fact that not all class attributes and operations has been listed on the diagram that is part of the program itself, but rather only a select few as an example. As the studio has not yet reached a general consensus on how the inventory system is expected to operate, the production of a highly accurate UML Diagram is to be delayed since most class attributes and operations have not been finalised.
