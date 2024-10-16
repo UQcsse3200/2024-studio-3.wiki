@@ -60,7 +60,7 @@ For each moral decision (total 4), a different screen is created for each one. T
 # **UML**
 UML diagram of MoralDayOne
 
-<img width="158" alt="Screenshot 2024-10-02 at 10 33 07 pm" src="https://github.com/user-attachments/assets/15b9d0f9-2b74-45f2-a36f-8cff062caaec">
+<img width="111" alt="image" src="https://github.com/user-attachments/assets/327f5067-7376-4926-9bdc-ce1eec99a6b7">
 
 
 UML diagram of MoralDayTwo (follows same structure of MoralDayOne)
