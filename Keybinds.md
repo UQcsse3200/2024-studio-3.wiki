@@ -18,7 +18,6 @@ Screens
 - `F1` - debug terminal
 
 Enter
-- `enter` - pause
 - `enter` - Cutscene skip and scroll
 - `enter` - start game after completing tutorial
 - `enter` - recipe card display
@@ -36,6 +35,6 @@ Upgrades:
 Add keybind information to `String[] keybindsLabels` in `KeybindsButtonDisplay` class
 ```Java
 private String[] keybindsLabels = {"W - Move Up\nA - Move Left\nS - Move Down\nD - Move Right", "E - Pick Up",
-		"Q - Chop", "P - End Day Screen", "O - Pause", "F1 - Debug Terminal", "[ - Move Docket Left",
+		"Q - Chop", "P - End Day Screen", "ESCAPE - Pause", "F1 - Debug Terminal", "[ - Move Docket Left",
 		"] - Move Docket Right", "L - Loan Upgrade", "Z - Dance Party Upgrade", "R - Rage Upgrade", "0 - Recipe Card"};
 ```
