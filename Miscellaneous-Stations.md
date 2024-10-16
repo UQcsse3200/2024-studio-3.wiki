@@ -18,5 +18,7 @@ There is also a system where flames are spawned (`spawnFlame()`) for the extingu
 
 Interacting with the Station Bin Component with `handleInteraction()` will remove the currently held item from the players inventory by calling `disposeItem()`. 
 
-![image](https://github.com/user-attachments/assets/a17402d5-08d9-456d-8ef1-b5c4d87fe07c)
+<img src="https://github.com/user-attachments/assets/a17402d5-08d9-456d-8ef1-b5c4d87fe07c" width="600" alt="Your image description">
+
+
 
