@@ -1,7 +1,7 @@
 Processing stations are where a single item is put in to be processed. For example the servery station, the oven and stove, and the cutting board. This page focuses on the developmental implementation, as well as listing compartible items with each component. Further information on how each system works as well as a visual walk through can be seen [in the Station Inventory and Visualisation wiki page](https://github.com/UQcsse3200/2024-studio-3/wiki/Station-Inventory-and-Visualisation)
 
 # UML Diagram
-![image](https://github.com/user-attachments/assets/5294d468-0180-47a0-bc91-5c310550932f)
+<img src="https://github.com/user-attachments/assets/e0ad42aa-a5f3-4688-a3a3-905bd66e0971" width="600" alt="Your image description">
 
 ## Sequence Diagram (Station Chopping & Station Cooking)
 
