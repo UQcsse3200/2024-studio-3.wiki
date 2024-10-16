@@ -2,7 +2,7 @@
 
 # **Description**
 
-In the updated moral system, players must make decisions that affect the next day as well as the game's ending. On screen, the Rhino Mafia Boss will present the player with a moral dilemma. See the Storyline wiki for all moral dilemmas [here](https://github.com/UQcsse3200/2024-studio-3/wiki/Storyline)
+In the updated moral system, players must make decisions that affect the next day as well as the game's ending. On screen, the Rhino Mafia Boss will present the player with a moral dilemma. See the Storyline wiki for all moral dilemmas [here](https://github.com/UQcsse3200/2024-studio-3/wiki/Storyline).
 
 # MoralDayX
 
