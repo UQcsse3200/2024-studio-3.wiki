@@ -11,12 +11,12 @@ Expected Results: CustomerSensorComponent, its InteractionComponent, and its fix
 Purpose: To verify that the entity is correctly initialised with the InteractionComponent and that its fixture is properly configured.
 Expected Results: The fixture for the InteractionComponent should not be null. The fixture should be a part of the PLAYER physics layer.
 
-3. Customer Initialisation
-Purpose: To verify that a customer entity is correctly initialised with the CustomerComponent and its fixture is properly configured.
-Expected Results: The fixture for the InteractionComponent should not be null. The fixture should be a part of the NPC physics layer.
+3. Update Docket Textures
+Purpose: To verify that the Docket updates its textures correctly based on the remaining recipe time.
+Expected Results: When paused, the texture should not change regardless of time updates. When resumed, the texture should update appropriately based on the remaining time: Remaining time = 1.5s → First texture. Remaining time = 0.3s → Second texture. Remaining time = 1s, total recipe time = 10s → Third texture. Remaining time < 0 → Final texture.
 
-4. Adding Customers to the List
-Purpose: To verify that when a customer is within range of the player, the CustomerSensorComponent correctly detects and adds the customer to the list of colliding fixtures.
+4. Set and Get Recipe Time
+Purpose: To verify that the recipe time is correctly set and retrieved.
 Expected Results: Before colliding with a customer, the closest customer object should be null. After colliding with a customer within range, there should be one value inside the collidingFixtures variable.
 
 5. Detecting Closest Customer
