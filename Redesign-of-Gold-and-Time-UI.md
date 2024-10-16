@@ -9,6 +9,9 @@ This wiki will outline the design decisions involved with the redesign of the go
 - Imagery to represent the new UI
 - Font of the new UI
 
+
+
+
 # Implementation of the UI
 ## Overview
 - How the implementation was handled
