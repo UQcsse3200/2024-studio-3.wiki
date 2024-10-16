@@ -235,6 +235,8 @@
 
 [Inventory Component](Test-Plan-for-Inventory-Component)
 
+[Inventory Display](https://github.com/UQcsse3200/2024-studio-3/wiki/Test-Plan-for-Inventory-Display)
+
 [Station Meal Component](https://github.com/UQcsse3200/2024-studio-3/wiki/Test-Plan-for-Station-Meal-Component)
 
 [Keyboard Input Component](KeyboardInputComponent)
