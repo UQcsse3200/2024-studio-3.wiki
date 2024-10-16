@@ -173,3 +173,5 @@ X21 Y32 X70 G70 X50
 X12 X44 t21 c51 u71
 ```
 
+Here is a UML diagram which shows how the class works and the other classes it uses for it's functionality
+![mapLayout_uml_diagram](https://github.com/user-attachments/assets/fa8883b4-f411-4477-bdbe-6b401aeca3e7)
