@@ -256,6 +256,8 @@
 
 [Docket](https://github.com/UQcsse3200/2024-studio-3/wiki/Docket)
 
+[Docket Line Display](https://github.com/UQcsse3200/2024-studio-3/wiki/DocketLineDisplay)
+
 ## Troubleshooting
 
 [MacOS Setup Guide](MacOS-Setup-Guide)
