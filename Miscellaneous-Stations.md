@@ -3,9 +3,7 @@ This wiki page is to explain miscellaneous stations which don't fit under combin
 # Fire Extinguisher Handler Component
 
 The component allows for the player to interact with the station. If the player does not have a fire extinguisher, they are given it, and if they are already holding it, they put it back. 
-<p align="center">
-    <img src="https://github.com/user-attachments/assets/8b3c7ce3-c876-4d1c-ae35-72aebce700f8" alt="UML class (1)" width="600"/>
-</p>
+![image](https://github.com/user-attachments/assets/f9192db7-fbc2-4abd-a965-8f8845a2134b)
 
 The `handleFireExtinguisher()` function (and the function it calls) are responsible for determining if the player is holding a fire extinguisher and modifying the players inventory to match. 
 
