@@ -47,48 +47,8 @@ Steak
 ## Overview
 
 The submission component is the station where the player can submits an item which will be marked against the criteria given from the selected customer.
-This station used an animation to clearly identify where meals need to be submitted by the player. It's initialised to retrieve the ticketDetails class so that it can be called to compare against the items submitted by the player.
+This station used an animation to clearly identify where meals need to be submitted by the player. It's initialised to retrieve the ticketDetails class using the ServiceLocator so that it can be called to compare against the items submitted by the player.
  
-```java
-public void create() {
-    entity.getEvents().addListener("Station Interaction", this::handleInteraction);
-    bigTicket = ServiceLocator.getTicketDetails();
-}
-```
+Interactions with the station are handled in `handleInteraction()` by getting the first item in the players inventory and removing it (as well as it's display in the game). After this, it submits to an external function (`submitMeal`) which is where the item submitted by the player will be graded against the item that was wanted.
 
-Interactions with the station are handled by getting the first item in the players inventory and removing it as well as it's associated display, then submitting. 
-
-
-```java
-public void handleInteraction(InventoryComponent playerInventoryComponent, InventoryDisplay inventoryDisplay) {
-    if (playerInventoryComponent.isFull()) {
-        ItemComponent item = playerInventoryComponent.getItemFirst();
-        playerInventoryComponent.removeAt(0);
-        inventoryDisplay.update();
-        submitMeal(item);
-    }
-}
-```
-
-Then meal submission is handled by retrieving the big ticket info which is further explained in the ticket detail wiki page [here](https://github.com/UQcsse3200/2024-studio-3/wiki/Ticket-Details). As can be seen by the comments, the implementation of how certain edge-cases are still to be determined by other teams. 
-
-
-```java
-public void submitMeal(ItemComponent item) {
-    String[] bigTicketInfo = bigTicket.getCurrentBigTicketInfo();
-    if (bigTicketInfo[0] != null) {
-        logger.info(bigTicketInfo[0]); // order number ("5")
-        logger.info(bigTicketInfo[1]); // meal ("tomato soup")
-        logger.info(bigTicketInfo[2]); // time left ("32")
-
-        // Call to team 1's function with the big ticket info
-        //TBD(item, bigTicketInfo[0], bigTicketInfo[1], bigTicketInfo[2]);
-        // remove ticket
-        ServiceLocator.getDocketService().getEvents().trigger("removeOrder", -1); // removes the order from the orderaction list
-        ServiceLocator.getDocketService().getEvents().trigger("removeBigTicket"); // removes the order from the display list
-    } else {
-        logger.info("no ticket when submitting"); // team 1 can decide if they want to handle this edge case
-        return;
-    }
-}
-```
+How the item that was wanted by the customer can be determined is further discussed in the ticket detail wiki page [here](https://github.com/UQcsse3200/2024-studio-3/wiki/Ticket-Details). 
