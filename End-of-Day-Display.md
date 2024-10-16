@@ -45,4 +45,7 @@ Method
 UML UPDATED
 ![oo](https://github.com/user-attachments/assets/9623e72d-b1f1-4b85-99bf-e056732645c0)
 
+# **Sequence Diagram**
+![Sequence Diagram day](https://github.com/user-attachments/assets/eb6c9824-3b7d-4997-bf15-b7a2a551685e)
+
 
