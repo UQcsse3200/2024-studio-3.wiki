@@ -32,5 +32,7 @@ Multiple iterations were made to achieve this final logo. This was the one befor
 
 
 For the background, I originally set it to a photo found online:
+
 ![image](https://github.com/user-attachments/assets/e97d9dfe-5939-44c9-85ea-03f2c8d53b70)
+
 But I then decided to switch to a background in one of the cutscenes for cohesiveness. In order to add the background I created a `MainMenuBackground` class to set the elements for rendering similar to how the game screen background was done. This class was also tested by checking if the right functions are called and the right image is loaded in. This class had to be created in order for the buttons and logo to appear on top of the background. Initially I tried adding the image in the `MainMenuDisplay` class however this did not work even after spending a significant amount of time on it. 
