@@ -23,13 +23,13 @@ As mentioned previously, the score is dependent on the accuracy of the player's 
 # Scoring System Display
 The display for the scoring system uses HoverBoxComponent which tracks the customer's movements as they walk around the store. When the customers initially spawn in, the HoverBoxComponent displays the image of the meal they ordered above their head.
 
-![image](https://github.com/user-attachments/assets/bdf7acb5-9f62-4fb4-9e12-a3d6d1ebe675)
+![image](https://github.com/user-attachments/assets/aeb0f326-9824-46d8-8f9f-5bd0f89ad31c)
 
 After the player creates a meal and serves it to the customer, the HoverBoxComponent is updated, and the meal image is replaced with a face type (ranging from Angry, Frown, Neutral, Smiling, Happy) to display their satisfaction level with the meal that they received. 
 
-In the image below, a Happy Face is shown after the player submits the correct meal to the NPC.
+In the image below, a Smile Face is shown after the player submits the meal to the NPC.
 
-![image](https://github.com/user-attachments/assets/bc96cf8b-deae-45e7-b5ee-d329f2c69334)
+![image](https://github.com/user-attachments/assets/9b65d28e-cb25-4d94-9800-665445ee1750)
 
 # scoreMeal() Method
 The scoreMeal() method, which can be found in StationServingComponent.java, is responsible for calling compareLists() method from ScoreSystem to generate a score, determining the face type to be shown based on the score, and updating the HoverBoxComponent to display the face after the player serves their meal. It is also responsible for incrementing the gold amount the player has, which will be discussed in more detail below.
@@ -59,6 +59,8 @@ These values can be manually updated or programmed to reflect the game difficult
 When the order ticket of a particular customer has expired, the customer immediately leaves the store without paying for the meal as the player has not served a meal to the customer. It would therefore be justifiable to implement an update to the HoverBox Component to reflect the customer's dissatisfaction by changing the HoverBox to display an Angry Face as soon as their order ticket expires.
 
 The image below demonstrates a customer leaving the store empty-handed, which makes them upset.
+
+![image](https://github.com/user-attachments/assets/95b62e9e-c488-4654-94d4-8f15f93919ed)
 
 # Scoring System UML Class Diagram
 ![image](https://github.com/user-attachments/assets/fefa17a6-2780-4ccb-90ed-755d565efc56)
