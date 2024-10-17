@@ -26,7 +26,9 @@ Inspiration from Overcooked
 ![image](https://github.com/user-attachments/assets/c3941485-667c-498f-9a56-2526f33b9aa1)
 
 ### Implementation
-`PlayerStatsDisplay` - This file was modified by creating a container in a certain area and padding it to fit appropriately within the game area
+`PlayerStatsDisplay` - This file was modified by creating a container in a certain area and padding it to fit appropriately within the game area. We initially tried to use a sequence diagram to explain the different functions but realised it was not the right use of diagram. Instead we decided to go for flow charts as showed below. **'Bad diagram':**
+
+![playerStatsDisplay_addActors_diagram](https://github.com/user-attachments/assets/1223fbca-f480-427d-8038-842b0b3ad92a)
 
 ## Timer
 A simple if else statement controls the color of the time left before the day ends. The time has a white label at first, but as time passes by it becomes yellow when the time left is less than 150 seconds. Once the timer reaches less than a minute, it turns red.
