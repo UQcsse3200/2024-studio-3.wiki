@@ -110,7 +110,7 @@ Once activated, each upgrade class applies its unique effects, often modifying p
 
 # SONAR CLOUD AND CODE COVERAGE RESULT
 
-![after_all_tests](https://github.com/user-attachments/assets/6e445dc1-141c-4b50-b22a-37438b8e6513)
+![after_all_tests_cropped](https://github.com/user-attachments/assets/1d8e9c20-a477-4006-a079-31cd37131e80)
 
 
 # **Conclusion**
