@@ -143,6 +143,7 @@ Day 5 aims to truely test the players skills they have gained through playing th
 - Maze like path to servery to increase travel time and difficulty
 
 # Map text files
+## Initial implementation in sprint 3
 We created a `MapLayout` file which loads in the text file in the load function. It is being called in `ForestGameArea` which takes in the level when being initialised to load in the right map. We also create a `Map` class in order to return the arrays when load is being called and the spawning happens in ForestGameArea. We also created 5 .txt files, one for each level there are located in `images/map/....txt`. The load function reads every line of the file and checks with if statements based on the letters to know what needs to be loaded. These are added to arrays which are then accessed in `ForestGameArea` and spawned.
 The map for each level is loaded through a text file formatted as follows:
 (note: the row that the object begins at corresponds to the row of the file where the text is written)
@@ -184,3 +185,8 @@ X21 Y32 X70 G70 X50
 000
 X12 X44 t21 c51 u71
 ```
+
+This is a UML diagram describing the structure of our code:
+![mapLayout_uml_diagram](https://github.com/user-attachments/assets/70ec3e0f-8618-42bb-ab09-abcf614e3080)
+
+## Changes that have been made during sprint 4
