@@ -292,6 +292,20 @@
 
 [Ticket Details](Ticket-Details)
 
+[Test plan for RandomComboService](RandomComboService)
+
+[Test plan for LoanUpgrade](LoanUpgrade)
+
+[Test plan for UpgradesDisplay](UpgradesDisplay)
+
+[Test plan for RageUpgrade](RageUpgrade)
+
+[Test plan for SpeedBoostUpgrade](SpeedBoostUpgrade)
+
+[Test plan for DancePartyUpgrade](DancePartyUpgrade)
+
+[Test plan for ExtortionUpgrade](ExtortionUpgrade)
+
 ## Troubleshooting
 
 [MacOS Setup Guide](MacOS-Setup-Guide)
