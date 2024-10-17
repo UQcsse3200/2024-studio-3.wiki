@@ -58,17 +58,9 @@ Initially we trialed a first version seen below:
 ![image](https://github.com/user-attachments/assets/c72c525f-9e77-475b-9e23-c71a3993a7a4)
 However, we decided to use something that aligns with them a bit more. We decided to look online to find other images. 
 
-The icons used were taken from the website: https://pngtree.com/freepng/Recently-Download?sce=ma&id=2fd.
-Here is an example (the orange one used).
-![image](https://github.com/user-attachments/assets/22e7f87a-9ac4-4054-91cc-2d811427177c)
-
-The icons next to them were also taken from the same website.
-
+The icons used were taken from the website: https://pngtree.com/freepng/Recently-Download?sce=ma&id=2fd. The icons next to them were also taken from the same website.
 We initially considered this design, but did not like it and decided to go for the blue png.
 ![image](https://github.com/user-attachments/assets/3ba1be34-8cc4-4cd7-ad09-757cafcbd8c8)
-
-
-
 The icons/images present near the stats of the player are added to the table as images from the "Image" class.  Below is an example.
 
 ```
@@ -76,3 +68,5 @@ goldImage = new Image(ServiceLocator.getResourceService().getAsset("images/coin.
     goldContentsTable.add(goldImage).size(35).padRight(0).padLeft(10);
 ```
 
+Here is the orange one used
+![image](https://github.com/user-attachments/assets/22e7f87a-9ac4-4054-91cc-2d811427177c)
