@@ -55,6 +55,11 @@ Happy Face = +10 gold
 
 These values can be manually updated or programmed to reflect the game difficulty as the player progresses. The gold incrementation is done through the scoreMeal() method, which also updates the player UI to reflect the updated gold amount.
 
+# Angry Customer Logic
+When the order ticket of a particular customer has expired, the customer immediately leaves the store without paying for the meal as the player has not served a meal to the customer. It would therefore be justifiable to implement an update to the HoverBox Component to reflect the customer's dissatisfaction by changing the HoverBox to display an Angry Face as soon as their order ticket expires.
+
+The image below demonstrates a customer leaving the store empty-handed, which makes them upset.
+
 # Scoring System UML Class Diagram
 ![image](https://github.com/user-attachments/assets/fefa17a6-2780-4ccb-90ed-755d565efc56)
 
