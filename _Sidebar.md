@@ -17,6 +17,12 @@
 </details>
 
 <details>
+  <summary>HoverBox Component</summary>
+
+  * [HoverBox-Component](HoverBox-Component)
+</details>
+
+<details>
   <summary>Food Recipes</summary>
 
   * [Food Recipes]()
