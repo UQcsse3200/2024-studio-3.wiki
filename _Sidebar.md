@@ -17,12 +17,6 @@
 </details>
 
 <details>
-  <summary>HoverBox Component</summary>
-
-  * [HoverBox-Component](HoverBox-Component)
-</details>
-
-<details>
   <summary>Food Recipes</summary>
 
   * [Food Recipes]()
@@ -253,6 +247,8 @@
 [Fire Extinguisher Handler Component](Test-Plan-for-FireExtinguisherHandlerComponent)
 
 [Score System](https://github.com/UQcsse3200/2024-studio-3/wiki/Score-System-Component-Test-Plan)
+
+[HoverBox Component](https://github.com/UQcsse3200/2024-studio-3/wiki/HoverBox-Component-Test-Plan)
 
 [MainGameActions Create Docket Triggers](Test-Plan-for-MainGameActions-create-docket-triggers)
 
