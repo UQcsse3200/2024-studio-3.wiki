@@ -24,3 +24,11 @@ The `BenchLayout` class was deleted and the `BenchGenerator` class was used inst
 
 # Main Menu screen
 The main menu screen was modified during the third sprint. The logo was redesigned to match the theme of the game better. 
+![Logo](https://github.com/user-attachments/assets/5a0e6512-6467-4edd-b521-cc6d249cf0f2)
+
+Multiple iterations were made to achieve this final logo. This was the one I started with:
+![Logo](https://github.com/user-attachments/assets/cbdd9a49-d0d9-467c-844f-38979662f090)
+
+For the background, I originally set it to a photo found online:
+![image](https://github.com/user-attachments/assets/e97d9dfe-5939-44c9-85ea-03f2c8d53b70)
+But I then decided to switch to a background in one of the cutscenes for cohesiveness. In order to add the background I created a `MainMenuBackground` class to set the elements for rendering similar to how the game screen background was done. This class was also tested by checking if the right functions are called and the right image is loaded in. This class had to be created in order for the buttons and logo to appear on top of the background. Initially I tried adding the image in the `MainMenuDisplay` class however this did not work even after spending a significant amount of time on it. 
