@@ -26,8 +26,10 @@ The `BenchLayout` class was deleted and the `BenchGenerator` class was used inst
 The main menu screen was modified during the third sprint. The logo was redesigned to match the theme of the game better. 
 ![Logo](https://github.com/user-attachments/assets/5a0e6512-6467-4edd-b521-cc6d249cf0f2)
 
-Multiple iterations were made to achieve this final logo. This was the one I started with:
-![Logo](https://github.com/user-attachments/assets/cbdd9a49-d0d9-467c-844f-38979662f090)
+Multiple iterations were made to achieve this final logo. This was the one before the last iteration:
+
+![](https://raw.githubusercontent.com/UQcsse3200/2024-studio-3/583544141a404ca5e1185e256f72084749c747ef/source/core/assets/images/Logo.png)
+
 
 For the background, I originally set it to a photo found online:
 ![image](https://github.com/user-attachments/assets/e97d9dfe-5939-44c9-85ea-03f2c8d53b70)
