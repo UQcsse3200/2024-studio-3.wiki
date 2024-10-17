@@ -55,3 +55,7 @@
 * **Purpose**: Verify behavior when an invalid random choice is selected.
 * **Setup**: Override getSelectedUpgrade() to return an invalid choice and check that the result is handled appropriately.
 * **Expected**: An empty string ("") should be returned when an invalid random choice is made.
+
+
+![after_all_tests_cropped](https://github.com/user-attachments/assets/80ab36c9-1f07-4763-bde5-98ca835297c9)
+
