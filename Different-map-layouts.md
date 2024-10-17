@@ -198,3 +198,6 @@ We made sure that this integrated well with the rest of our code. We also polish
 
 ![Screenshot 2024-10-17 at 10 35 52 AM](https://github.com/user-attachments/assets/b42834ec-1889-4091-88b8-041ff8c94b30)
 
+### Improving the testing 
+In the `MapLayoutTest` class we have added some code that checks if the file loaded is read correctly. This is done by checking if the right functions are called using verify and spy as well as using the getters to see if the right level name is returned. We also checked if the different helper functions work properly by checking if the correct stations and bench tiles are created (to be spawned on the map). For the `BenchGeneratorTest` we simply made sure the benches were created properly by checking the array returned by the functions in that class.
+
