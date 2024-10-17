@@ -20,4 +20,4 @@ I’m thinking of refactoring the Bench class to improve how objects are placed 
 We added up doing that by using the `BenchGenerator` class and the `BenchLayout` classes. These classes handle generating a bench by using the previously created `Bench` class as well as uses `addAll` to add multiple bench tiles together. 
 
 ## Recent Modificaitons
-The `BenchLayout` class was deleted and the `BenchGenerator` class was used instead to spawn all benches. A couple of functions were added in order to create single bench tiles rather than whole columns and rows. 
+The `BenchLayout` class was deleted and the `BenchGenerator` class was used instead to spawn all benches. A couple of functions were added in order to create single bench tiles rather than whole columns and rows. The border was rewritten to be done more efficiently. Instead of using multiple images, a border tile png was created and was used multiple times along the map to create the border. This led to many pngs to not be used and more efficient rendering. This was done during sprint 3, this is the `newborder()` function in the `ForestGameArea` class.
