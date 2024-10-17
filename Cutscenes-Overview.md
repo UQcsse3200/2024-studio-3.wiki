@@ -1,3 +1,5 @@
+![Cutscene UML Diagram](https://i.ibb.co/xxxxx/image.png)
+
 # Debugging
 Each Cutscene implementation can be jumped to manually through the terminal. Use the command:
 
