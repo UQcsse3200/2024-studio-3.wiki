@@ -25,7 +25,10 @@ In addition to the automated tests, screen recordings will also be employed for 
 
 # MoralDayOne -> money laundering night 
 
-https://github.com/user-attachments/assets/56f21066-1c6d-4e18-a706-0922e4d0f7e2
+
+https://github.com/user-attachments/assets/14b4e68d-3a62-4c8c-90c3-ffdc830f0a70
+
+
 
 
 
