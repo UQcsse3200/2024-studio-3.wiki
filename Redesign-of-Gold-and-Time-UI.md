@@ -11,7 +11,7 @@ This wiki will outline the design decisions involved with the redesign of the go
 - Font of the new UI
 
 ### Justification
-The placement of the new UI would have to be somewhere that is still readable without compromising other gameplay features (e.g. top left and right of the gameplay region which is dedicated to orders). Additionally a box or image can be placed underneath the text to enhance the UI visually but also make each UI component identifiable. 
+The placement of the new UI would have to be somewhere that is still readable without compromising other gameplay features (e.g. top left and right of the gameplay region which is dedicated to orders). Additionally a box or image can be placed underneath the text to enhance the UI visually but also make each UI component identifiable. Originally these were simply texts that were on the left of the screen that were not displayed in an organised manner. Hence we decided to spend some time trying to make these components look better visually to make the game more enjoyable to play. 
 
 ### Inspiration
 Inspiration from Overcooked
@@ -31,6 +31,9 @@ Inspiration from Overcooked
 ![playerStatsDisplay_addActors_diagram](https://github.com/user-attachments/assets/1223fbca-f480-427d-8038-842b0b3ad92a)
 
 ## Timer
+
+Initially for the timer, we attempted to implement a progress bar. However, because the background is an image it was quite hard seeing it decrease over time and we weren't extremely satisfied with the look. We wanted to make something that gets the player's attention more. Hence we thought using the numerical time and adding some element of colour would grab the player's attention more.
+
 A simple if else statement controls the color of the time left before the day ends. The time has a white label at first, but as time passes by it becomes yellow when the time left is less than 150 seconds. Once the timer reaches less than a minute, it turns red.
 
 ![updateTimerColor_diagram](https://github.com/user-attachments/assets/868e2702-bcb7-455b-bfb5-5b5ffda0de8f)
@@ -51,10 +54,13 @@ TextureRegionDrawable goldBackground = new TextureRegionDrawable(
 ```
 
 ## Icons displayed near the stats
+Initially we trialed a first version seen below:
+![image](https://github.com/user-attachments/assets/c72c525f-9e77-475b-9e23-c71a3993a7a4)
+However, we decided to use something that aligns with them a bit more. We decided to look online to find other images. 
+
 The icons used were taken from the website: https://pngtree.com/freepng/Recently-Download?sce=ma&id=2fd.
-The photos chosen were:
+Here is an example (the orange one used).
 ![image](https://github.com/user-attachments/assets/22e7f87a-9ac4-4054-91cc-2d811427177c)
-![image](https://github.com/user-attachments/assets/5f97312c-480d-486f-a704-a200ffa901f5)
 
 The icons next to them were also taken from the same website.
 
