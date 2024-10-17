@@ -108,6 +108,11 @@ Once activated, each upgrade class applies its unique effects, often modifying p
 'Deactivate():' This will revert the changes back to its original states once the upgrade duration ends. 
 'Update():' Monitor all the states of upgrades and manage its duration and its effect.
 
+# SONAR CLOUD AND CODE COVERAGE RESULT
+
+![after_all_tests](https://github.com/user-attachments/assets/6e445dc1-141c-4b50-b22a-37438b8e6513)
+
+
 # **Conclusion**
 
 The upgrades system provides a way to modify player abilities and interactions within the game temporarily. Each upgrade class implements distinct effects and interacts seamlessly with other game components through event handling and the `ServiceLocator`.
