@@ -194,5 +194,7 @@ Some changes had to be made for MapLayout. The bench tiles were being spawned be
                 .setAsBoxAligned(new Vector2(1f, endY - startY + 1),
                         PhysicsComponent.AlignX.LEFT, PhysicsComponent.AlignY.BOTTOM));`
 
-We made sure that this integrated well with the rest of our code. We also polished our classes, and deleted BenchLayout (unused) and unused functions. We also deleted the code in TerrainFactory which was there prior to MapLayout when trying to load in the levels in there. 
+We made sure that this integrated well with the rest of our code. We also polished our classes, and deleted BenchLayout (unused) and unused functions. We also deleted the code in TerrainFactory which was there prior to MapLayout when trying to load in the levels in there. Finally, the map designs were modified to ensure that all elements are included. For example, here is level 5:
+
+![Screenshot 2024-10-17 at 10 35 52 AM](https://github.com/user-attachments/assets/b42834ec-1889-4091-88b8-041ff8c94b30)
 
