@@ -9,6 +9,6 @@ The recipe card provides the player a way to quickly check their recipes at a gl
 ### Visual Elements
 * **toggleVisibility()**: This method is to toggle the visibility of the recipe card and pause / unpause the game accordingly.
 ### Input Handling
-* **create()**: This overridden method listens for a key input (the "Enter" key) to toggle the visibility of the recipe card. When "0" is pressed during the game, the recipe card appears, pausing the game. Pressing "Enter" again hides the card and resumes the game.
+* **create()**: This overridden method listens for a key input (the "0" key) to toggle the visibility of the recipe card. When "0" is pressed during the game, the recipe card appears, pausing the game. Pressing "0" again hides the card and resumes the game.
 # UML Diagram
 ![image](https://github.com/user-attachments/assets/8b678104-63a6-44b7-82de-21714fcb2185)
