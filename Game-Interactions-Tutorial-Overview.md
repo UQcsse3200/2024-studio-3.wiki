@@ -7,13 +7,15 @@ The tutorial system is designed to help new players familiarise themselves with 
 ### UML
 
 The UML below details the relations between the different classes created to successfully implement the tutorial system. 
-![bLPBZzem4BxdLrXxocg5r5vpg7RfRbT8h8eQshj9PeErmOxi2O-Y_lVQuuGu148h8IUUxvlt3F1ea6kiDsLaFeIikEORbfNSc2T4BLOrmYnJCXM_WNqAAAMGW8SAcDAuLb54AcnPezA2bscc0UIpC5N93-mOCJPXrW-AZCrLKO1c9Jq8U1UIb-mrtx_o3R327YHEhI_c7D9jOGs1VifG](https://github.com/user-attachments/assets/b2bf250e-918b-46ee-9a1b-55b6c63f7ecf)
+![image](https://github.com/user-attachments/assets/1160f52f-b8ff-428e-942c-c3c34e39d28f)
+
 
 
 ### Sequence Diagram
 The sequence diagram below shows the order in which the tutorial is working and access data from different classes
 
-![nLLDRzim3BtxLn0-gOSbzno6UaqG15YoOicsGr4CciIcGcn9aEXy_Fl9bZT4XHCulVGeFJu-yf6oxprnHtLLPboGSV1OyXEwp8PB9PJbcc1J1q3nSYqSefugRqDC4h56jrS2lnh1GsW2BRIjgSCJ80eLWfJHlbTlWqVgKvlBuvnNc6Kn1Npwt5_Y1CA94xAxh1TlY6db4zWYd](https://github.com/user-attachments/assets/de61a65f-f138-47e2-b7b5-78909f95a568)
+![image](https://github.com/user-attachments/assets/c44a3fd6-d799-4897-abc5-43071fb9ebfb)
+
 
 
 ## Usage Summary
@@ -61,7 +63,12 @@ The design of the tutorial system focuses on being intuitive and non-intrusive. 
 2. **Movement Tutorial**: Instructs the player to use W/A/S/D keys to move, supported by an image of the controls.
 3. **Item Pickup Tutorial**: Instructs the player to press `E` to pick up items, with a visual aid for clarity.
 4. **Order Management Tutorial**: Teaches players to create orders and switch between them using `[ ]` keys.
-5. **Completion Step**: Ends the tutorial and transitions the player to the main game.
+5. **Chopping tutorial**:Explains player how to chop an item by using ket 'Q'.
+6.**Rage tutorial**:Introducing the rage mode and activate it by 'R'.
+7.**Rotate Tutorial**:Teach player how to switch items in hand by rotating through "K".
+8. **Merge Tutorial**: TEach player how to mergw items to make a meal by 'J'.
+9.**Completion Step**: Ends the tutorial and transitions the player to the main game.
+
 
 ## Design Justifications
 
