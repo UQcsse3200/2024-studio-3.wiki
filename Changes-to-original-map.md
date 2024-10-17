@@ -21,3 +21,6 @@ We added up doing that by using the `BenchGenerator` class and the `BenchLayout`
 
 ## Recent Modificaitons
 The `BenchLayout` class was deleted and the `BenchGenerator` class was used instead to spawn all benches. A couple of functions were added in order to create single bench tiles rather than whole columns and rows. The border was rewritten to be done more efficiently. Instead of using multiple images, a border tile png was created and was used multiple times along the map to create the border. This led to many pngs to not be used and more efficient rendering. This was done during sprint 3, this is the `newborder()` function in the `ForestGameArea` class.
+
+# Main Menu screen
+The main menu screen was modified during the third sprint. The logo was redesigned to match the theme of the game better. 
