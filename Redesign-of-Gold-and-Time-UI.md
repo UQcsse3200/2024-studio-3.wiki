@@ -26,7 +26,7 @@ Inspiration from Overcooked
 ![image](https://github.com/user-attachments/assets/c3941485-667c-498f-9a56-2526f33b9aa1)
 
 ### Implementation
-`PlayerStatsDisplay` - This file was modified by creating a container in a certain area and padding it to fit appropriately within the game area. We initially tried to use a sequence diagram to explain the different functions but realised it was not the right use of diagram. Instead we decided to go for flow charts as showed below. **'Bad diagram':**
+`PlayerStatsDisplay` - This file was modified by creating a container in a certain area and padding it to fit appropriately within the game area. We followed the same structure as the UI componenets which were originally in the game. We decided to make it more visually apealing by adding some colors and images. We also had to move them (using padding and centering). We initially tried to use a sequence diagram to explain the different functions but realised it was not the right use of diagram. Instead we decided to go for flow charts as showed below. **'Bad diagram':**
 
 ![playerStatsDisplay_addActors_diagram](https://github.com/user-attachments/assets/1223fbca-f480-427d-8038-842b0b3ad92a)
 
