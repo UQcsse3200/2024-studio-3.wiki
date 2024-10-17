@@ -30,7 +30,8 @@ These game states are saved using the fileloader class in a json file in the for
 ```
 # Improved Load Game UI
 ## Overview
-The Load Game UI underwent a series of enhancements to align with the overall theme of the game’s user interface while improving its visual appeal and functionality. These improvements were designed to offer a smoother and more aesthetically pleasing experience for players when interacting with saved games.
+The Load Game UI underwent a series of enhancements to align with the overall theme of the game’s user interface while improving its visual appeal and functionality. These improvements were designed to offer a smoother and more aesthetically pleasing experience for players when interacting with saved games. An example of how it should now look in game is below:
+<img width="1122" alt="image" src="https://github.com/user-attachments/assets/e1508096-86e5-4292-a860-c5abe1c4c3c8">
 
 ## Key Improvements
 ### Thematic Background
