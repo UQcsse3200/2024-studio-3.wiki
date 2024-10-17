@@ -1,4 +1,4 @@
-![Cutscene UML Diagram](https://i.ibb.co/xxxxx/image.png)
+![Cutscene UML Diagram](https://ibb.co/TW3pc1N)
 
 # Debugging
 Each Cutscene implementation can be jumped to manually through the terminal. Use the command:
