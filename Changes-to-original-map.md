@@ -1,13 +1,13 @@
-# Changes to original designs
 
-## Map size
+
+# Map size
 
 <img width="472" alt="Screenshot 2024-10-03 at 11 27 25 am" src="https://github.com/user-attachments/assets/3d33570f-c3a7-442b-9f6e-3a1d9b4303c1">
 <img width="477" alt="Screenshot 2024-10-03 at 11 27 34 am" src="https://github.com/user-attachments/assets/5c40b903-defe-436e-a041-cc2c83112aae">
 
 As you can see from the images above, we decided that it would be best to decrease the size of the map. This would be done by reducing the number of tiles. It was also decided that the front customer bench would be replaced by a longer vertical bench that completely covers the left side of the map to promote more flexible map designs. This was done by changing the size in `TerrainFactory`. We also changed the border in `ForestGameArea`. 
 
-## Order docket sizes
+# Order docket sizes
 
 <img width="80" alt="Screenshot 2024-10-03 at 11 43 52 am" src="https://github.com/user-attachments/assets/aa11665f-5df7-4b89-a9ab-6aee9f05e051">
 <img width="92" alt="Screenshot 2024-10-03 at 11 44 50 am" src="https://github.com/user-attachments/assets/8d8e0738-5a5b-4768-863e-1b7349b2be28">
