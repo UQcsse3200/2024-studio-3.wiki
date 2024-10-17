@@ -14,10 +14,10 @@ As you can see from the images above, we decided that it would be best to decrea
 
 To better accommodate the new map changes and addition of extra UI elements in the future, the original docket sizes were too large and needed to be smaller. This was implemented by modifying the tickets to be displayed more horizontal as seen in the images above where the listed ingredients are in the same row as opposed to being separate. This was done by modifying the png for pin line png and the `OrderSystem` (a few coordinates). 
 
-## Bench refactoring
+# Bench refactoring
 I’m thinking of refactoring the Bench class to improve how objects are placed on benches and to make the spawning of bench tiles more efficient. It would involve implementing a system where benches can hold one or more objects, with logic to manage their placement and visibility. Additionally, when spawning bench tiles, I want to optimize the process by making sure that benches are properly aligned with elements and don't overlap with other objects. This refactor would make the bench more dynamic. 
 
 We added up doing that by using the `BenchGenerator` class and the `BenchLayout` classes. These classes handle generating a bench by using the previously created `Bench` class as well as uses `addAll` to add multiple bench tiles together. 
 
-### Recent Modificaitons
+## Recent Modificaitons
 The `BenchLayout` class was deleted and the `BenchGenerator` class was used instead to spawn all benches. A couple of functions were added in order to create single bench tiles rather than whole columns and rows. 
