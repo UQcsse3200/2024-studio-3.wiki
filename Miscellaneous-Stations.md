@@ -20,5 +20,12 @@ Interacting with the Station Bin Component with `handleInteraction()` will remov
 
 <img src="https://github.com/user-attachments/assets/a17402d5-08d9-456d-8ef1-b5c4d87fe07c" width="600" alt="Your image description">
 
+# Dishwasher Component
+
+Dispenses Plates for use in Meal Creation, in a similar way to Ingredient stations. Dishwasher Stations are denoted by the plate on top and allows interactions through the 'E' button to add a PlateComponent to the player's inventory. 
+
+![Screenshot from 2024-10-17 14-21-09](https://github.com/user-attachments/assets/8b5a026a-be86-4866-8e7f-3fcce98123ad)
+
+![Screenshot from 2024-10-17 14-21-16](https://github.com/user-attachments/assets/7bf6d05c-61ef-4e30-bab1-b0d48d67c7a9)
 
 
