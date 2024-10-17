@@ -51,6 +51,18 @@ TextureRegionDrawable goldBackground = new TextureRegionDrawable(
 ```
 
 ## Icons displayed near the stats
+The icons used were taken from the website: https://pngtree.com/freepng/Recently-Download?sce=ma&id=2fd.
+The photos chosen were:
+![image](https://github.com/user-attachments/assets/22e7f87a-9ac4-4054-91cc-2d811427177c)
+![image](https://github.com/user-attachments/assets/5f97312c-480d-486f-a704-a200ffa901f5)
+
+The icons next to them were also taken from the same website.
+
+We initially considered this design, but did not like it and decided to go for the blue png.
+![image](https://github.com/user-attachments/assets/3ba1be34-8cc4-4cd7-ad09-757cafcbd8c8)
+
+
+
 The icons/images present near the stats of the player are added to the table as images from the "Image" class.  Below is an example.
 
 ```
