@@ -10,7 +10,7 @@ The completion status parameter of the scoring system works by retrieving the in
 
 Finally, all of the scores received from these variables are weighted evenly by taking the mean of all the scores combined. The mean score will determine the satisfaction level of the customer.
 
-To simplify the scoring, a scale of 1-5 is to be implemented alongside visual cues (such as an Angry Face for a score of 1 and a Grin Face for a score of 5). This is done by taking the 0 to 100 score and dividing it by 20. While the visual cues have not yet been completed in Sprint 2, the UI component required to display the feature has been made. The visual cues are currently replaced with text.
+To simplify the scoring, a scale of 1-5 is to be implemented alongside visual cues (such as an Angry Face for a score of 1 and a Grin Face for a score of 5). This is done by taking the 0 to 100 score and dividing it by 20. Depending on the score, a visual cue in the form of emotive faces, ranging from Angry to Happy, will be shown.
 
 ## Methods
 As mentioned previously, the score is dependent on the accuracy of the player's meal, the time it takes for the player to complete the meal, and the completion status of the meal's ingredients (whether it is cooked or chopped properly). Therefore, the ScoringSystem Component currently contains three methods:
