@@ -185,8 +185,14 @@ X21 Y32 X70 G70 X50
 000
 X12 X44 t21 c51 u71
 ```
-
+## Changes that have been made during sprint 4
 This is a UML diagram describing the structure of our code:
 ![mapLayout_uml_diagram](https://github.com/user-attachments/assets/70ec3e0f-8618-42bb-ab09-abcf614e3080)
 
-## Changes that have been made during sprint 4
+Some changes had to be made for MapLayout. The bench tiles were being spawned below the stations and hence were disrupting the functionality of the stations. This had to be fixed by optimising the case/if statement in our code as well as modifying each one of the text file to ensure a working design. This required some collaboration with the stations team in order to figure out the issue and debug it. Some issues were on our end and others were on theirs. Additionally, we had to change the MapLayout load function to optimise overall performance of the game. This was done in collaboration with team 2. We had to make sure that the entities were still spawning correctly after modifying this function. The helper functions were improved. We also had to tweak with the text files. The `BenchGenerator` class also had to be modified when optimising performance (done by team 2 who consulted us). This line of code was used (Changed by Alex from team 2):
+` b.addComponent(new ColliderComponent()
+                .setAsBoxAligned(new Vector2(1f, endY - startY + 1),
+                        PhysicsComponent.AlignX.LEFT, PhysicsComponent.AlignY.BOTTOM));`
+
+We made sure that this integrated well with the rest of our code. We also polished our classes, and deleted BenchLayout (unused) and unused functions. We also deleted the code in TerrainFactory which was there prior to MapLayout when trying to load in the levels in there. 
+
