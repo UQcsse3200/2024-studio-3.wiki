@@ -62,6 +62,7 @@ The icons used were taken from the website: https://pngtree.com/freepng/Recently
 We initially considered this design, but did not like it and decided to go for the blue png.
 
 ![image](https://github.com/user-attachments/assets/3ba1be34-8cc4-4cd7-ad09-757cafcbd8c8)
+
 The icons/images present near the stats of the player are added to the table as images from the "Image" class.  Below is an example.
 
 ```
