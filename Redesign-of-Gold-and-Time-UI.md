@@ -54,6 +54,7 @@ TextureRegionDrawable goldBackground = new TextureRegionDrawable(
 ```
 
 ## Icons displayed near the stats
+We moved the rage meter above the inventory box to create a better looking design for the game.
 Initially we trialed a first version seen below:
 ![image](https://github.com/user-attachments/assets/c72c525f-9e77-475b-9e23-c71a3993a7a4)
 However, we decided to use something that aligns with them a bit more. We decided to look online to find other images. 
