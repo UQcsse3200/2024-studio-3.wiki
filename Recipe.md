@@ -1,6 +1,6 @@
 # INTRODUCTION
 
-This documentation will describe the structure and also the components of the JSON configuration used to define all the recipes in our system. Each recipe is represented as an object that contains the dish name, ingredients, cooking station and also the making time of the dish. ‘DishFactory’ is a factory class that is responsible for creating cooking entities in the game. It loads and manages recipe configurations from the JSON file and provides a method to retrieve recipes based on ingredients provided. This factory handles two config classes which are ‘SingleStationRecipeConfig’ and ‘MultiStationRecipeConfig’.
+This documentation will describe the structure and also the components of the JSON configuration used to define all the recipes in our system. Each recipe is represented as an object that contains the dish name, ingredients, cooking station and also the making time of the dish. ‘DishFactory’ is a factory class that is responsible for creating cooking entities in the game. It loads and manages recipe configurations from the JSON file and provides a method to retrieve recipes based on ingredients provided. This factory handles two config classes which are ‘SingleStationRecipeConfig’ and also ‘MultiStationRecipeConfig’.
 
 ## Purpose
 The ‘DishFactory’ class loads the recipe configurations from a JSON file into appropriate Java classes and provides a method to retrieve these recipes. This class also included a getter method to get recipes when associated ingredient/s are given. 
